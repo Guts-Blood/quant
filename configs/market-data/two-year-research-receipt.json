@@ -1,0 +1,26 @@
+{
+  "window": [
+    "2024-11-20",
+    "2026-11-19"
+  ],
+  "sessions": 485,
+  "strict_replay_mode": true,
+  "parent": "cea41d9f9024784f37577862e555cb98df95ee8f2d97d73c56f2491cf946135c",
+  "input_supplements": {
+    "quotes": "d57e0bf6883a44f67813267d6ccd8713fea80578659a54a44e6ebdbf2d335b8b",
+    "sectors": "7495fc135330671c74366293b3d1581e23e5bad0e3774d980394d60cbb483dac",
+    "actions": "86d0c96dc629cf5c873d081acdaa9d31e00aa42b5a64c1e9785602f1367cbe98",
+    "benchmark": "b88befa77e4f5842aa2735fd17ec06de933dbaf9180385d9181ad2a5448ccb13",
+    "membership": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+    "deppon-pe": "1349d42b4df6ee6dc1b3cf22b6298aa0efc8dac67b2331f847bfb6574eee87c3"
+  },
+  "files": {
+    "datasets/two_year/panel.parquet": "3b54b21044df2420de95869161f8e4c48eac4963f4ebd864d2b43c32a54017a8",
+    "datasets/two_year/quality_statements.parquet": "b42f8ff303a63e4b81ee307eab1ec2770822ae7436ebb04d1fbaf5f6e05239e8",
+    "outputs/two-year-final/rankings/summary.csv": "81011a6098728e90ea12b427bbec3a0d559408e68cee4e4d1ed564fbc4b0478f",
+    "outputs/two-year-final/rankings/uncertainty.json": "6bf0c650220a206df8b790d3fd721284398e909f119724498a54e78369044c88",
+    "outputs/two-year-final/sensitivity/sensitivity.csv": "d4810c13ab5d80f7f2e917cfb50139d9daa3ea0fdd3703cfc0b281f8530be998",
+    "outputs/two-year-quality/summary.json": "10bf3db896918ce87ee250056c2353e4d176016cf014e44787804979b9a2b515",
+    "outputs/two-year-quality/coverage.csv": "54671d1c3c6305947575017843a982e3c7eacf5b4eed46fd68a9f9cd3b7afad8"
+  }
+}

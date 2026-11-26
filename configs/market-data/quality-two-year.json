@@ -1,0 +1,11 @@
+{
+  "start": "2024-11-20",
+  "end": "2026-11-19",
+  "periods_start": "2022-06-30",
+  "periods_end": "2026-09-30",
+  "availability": "Consolidated CNY statement rows retrieved from Eastmoney F10. Allow current vendor version only after the later of notice and update day. Enforce all dependencies, require the most recent known reporting period and discard filings older than 190 days.",
+  "primary_sort": "Within each nonfinancial industry, group positive E/P in thirds. Within each industry/third cell of >=6 complete comparable names, select top and bottom quality thirds; equally weight cell high-minus-low spreads. Next-open to 5th-following-open adjusted return, 20 sessions secondary.",
+  "portfolio": "Matched nonfinancial positive E/P, complete quality, 10 positions retained in top 20. Score by E/P or (2*E/P percentile+quality percentile)/3 in common pool. Daily signals, next open, frozen baseline costs and execution.",
+  "older_signal_sensitivity": "Before viewing returns, allow latest complete and already-updated TTM, capped at 550 calendar days from period end to signal. Separately disclose current-filing (190-day) coverage and historical age.",
+  "fixed_sector_extension": "Before inspecting the fixed-sector outputs, allocate 10 seats by sector size once from all first-signal eligible positive-profit nonfinancial names. Compare E/P vs 2:1 E/P and quality ranks inside each common-sample industry cheapest third (highest ceil(n/3) E/P). Preserve quota, top 2q retain rule and unfilled cash."
+}

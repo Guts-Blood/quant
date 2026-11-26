@@ -1,0 +1,17 @@
+{
+  "strategy_base": "value-lowvol-iv30.json",
+  "evaluation_start": "2024-11-20",
+  "evaluation_end": "2026-11-19",
+  "protocol": "historical-replay-v1",
+  "primary": "industry_value_minus_mean_of_five_paired_controls_net_return",
+  "industry_seats": "Fix 10 seats once, proportional to industry counts among eligible stocks at the close before the evaluation starts. Allocate integer quotas by the largest remainder, breaking ties by industry name. Hold empty seats in cash.",
+  "industry_selection": "Rank E/P within each industry's fixed quota q. Retain previous targets in the top 2q; refill with the strongest new scores. Preserve the 10% total-NAV target per seat.",
+  "industry_coverage": "All arms share the same industry-labelled eligible universe, including nonpositive PE with the lowest value rank. Report data coverage. Industry-missing securities cannot be silently assigned a sector.",
+  "matched_controls": "Create five separate portfolios using the same industry slots as the treated E/P names. At entry, choose ranks 1 through 5 respectively among the closest eligible non-treated peers by squared Euclidean distance in within-industry percentile ranks of market cap and trailing 20-session mean amount. Break ties by stock code, avoid duplicate controls within each portfolio. Retain each pair while eligible and in the same industry. Unfillable slots stay in cash.",
+  "leave_industry_out": "Repeat unrestricted E/P independently excluding each industry observed at the initial cutoff. For the fixed-quota treated/matched comparison, attribute each industry's net P&L and remove it without reallocating proceeds.",
+  "secondary": ["unrestricted_value", "unrestricted_lowvol", "unrestricted_value_lowvol", "fixed_industry_lowvol", "fixed_industry_value_lowvol"],
+  "cost_sensitivity": "Report explicit fees and execution slippage; recompute mark-to-market P&L holding the realized order path fixed at 0x and 2x costs and disclose this approximation.",
+  "matched_distance_candidates": [1, 2, 3, 4, 5],
+  "risk": ["net_return", "maximum_drawdown", "half_gross_turnover", "mean_exposure", "concentration", "quarterly_and_annual_returns"],
+  "benchmark": "H00905 close-to-close total return with separately reported first-close common anchor"
+}
