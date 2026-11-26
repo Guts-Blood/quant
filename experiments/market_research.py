@@ -56,7 +56,7 @@ def overlay(db, calendar, cfg):
     return result
 
 
-def shortlist(db, calendar, trade_days, cfg, common_start):
+def shortlist(db, calendar, trade_days, cfg, common_start, *, ranking="value_lowvol"):
     # Align every return, turnover and tradability observation to explicit exchange sessions.
     first = calendar.get_loc(trade_days[0])
     history = calendar[max(0, first - cfg["min_history"]) : calendar.get_loc(trade_days[-1]) + 1]
@@ -121,7 +121,13 @@ def shortlist(db, calendar, trade_days, cfg, common_start):
         if s.empty:
             previous_targets = []
             continue
-        s["score"] = (s.value.rank(pct=True, na_option="top") + s.lowvol.rank(pct=True)) / 2
+        value_rank = s.value.rank(pct=True, na_option="top")
+        lowvol_rank = s.lowvol.rank(pct=True)
+        s["score"] = {
+            "value": value_rank,
+            "lowvol": lowvol_rank,
+            "value_lowvol": (value_rank + lowvol_rank) / 2,
+        }[ranking]
         ordered = s.sort_values(["score", "stock_code"], ascending=[False, True]).index.tolist()
         ranks = {code: i for i, code in enumerate(ordered, 1)}
         keep = [code for code in previous_targets if ranks.get(code, np.inf) <= cfg["retain_rank"]]
@@ -155,7 +161,7 @@ def execution_bars(db, names, start, end):
     ).df()
 
 
-def run(db, manifest, digest, *, start, end, out, mode):
+def run(db, manifest, digest, *, start, end, out, mode, ranking="value_lowvol"):
     cfg = json.loads(CONFIG.read_text())
     common = preflight(db, start, end)
     calendar = pd.DatetimeIndex(
@@ -185,7 +191,7 @@ def run(db, manifest, digest, *, start, end, out, mode):
     if mode == "compare" and not schedule.valid.eq(True).any():
         reasons.append("no_prior_warmed_fixed_time_iv30_on_requested_signals")
     candidates = (
-        shortlist(db, calendar, trade_days, cfg, common["common_start"])
+        shortlist(db, calendar, trade_days, cfg, common["common_start"], ranking=ranking)
         if has_execution
         else pd.DataFrame(columns=CANDIDATE_COLUMNS)
     )
@@ -276,6 +282,7 @@ def run(db, manifest, digest, *, start, end, out, mode):
     report = {
         "status": "ok" if not effective.empty else "unavailable",
         "mode": mode,
+        "ranking": ranking,
         "reasons": reasons,
         "snapshot": manifest["snapshot"],
         "manifest_sha256": digest,
@@ -307,6 +314,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("mode", choices=["baseline", "compare"])
     p.add_argument("snapshot", type=Path)
+    p.add_argument("--ranking", choices=["value_lowvol", "value", "lowvol"], default="value_lowvol")
     p.add_argument("--start", type=date.fromisoformat, required=True)
     p.add_argument("--end", type=date.fromisoformat, required=True)
     p.add_argument("--out", type=Path, required=True)
@@ -323,7 +331,7 @@ def main():
     ):
         stage = Path(tmp) / "run"
         stage.mkdir()
-        report = run(db, manifest, digest, start=a.start, end=a.end, out=stage, mode=a.mode)
+        report = run(db, manifest, digest, start=a.start, end=a.end, out=stage, mode=a.mode, ranking=a.ranking)
         if a.out.exists():
             if (
                 not (a.out / "run.json").is_file()

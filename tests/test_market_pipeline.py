@@ -13,7 +13,7 @@ except ModuleNotFoundError as exc:
     raise unittest.SkipTest("Install .[market] for portable data tests") from exc
 import pandas as pd
 
-from experiments.market_research import CONFIG, overlay, run
+from experiments.market_research import CONFIG, overlay, run, shortlist
 from experiments.market_snapshot import manifest_bytes
 from experiments.market_store import pack_run, restore
 from experiments.option_capture import CST, collect, observation
@@ -143,6 +143,25 @@ def sample(db, dates):
 
 
 class MatchedResearchTests(unittest.TestCase):
+    def test_single_factor_rankings_share_the_frozen_universe(self):
+        dates = pd.bdate_range("2024-01-01", periods=65)
+        cfg = json.loads(CONFIG.read_bytes())
+        with duckdb.connect() as db:
+            sample(db, dates)
+            db.execute("""CREATE OR REPLACE VIEW execution AS
+                SELECT date,stock_code,
+                (1-2*(i%2))*(600500-CAST(stock_code AS INT))*0.00001 AS adj_return,
+                true AS tradable FROM daily JOIN trading_calendar USING (date)""")
+            groups = {
+                signal: shortlist(db, dates, dates[-1:], cfg, dates[0], ranking=signal)
+                for signal in ("value", "lowvol", "value_lowvol")
+            }
+            self.assertEqual(groups["value"].symbol.tolist(), [str(600000+n) for n in range(10)])
+            self.assertEqual(groups["lowvol"].symbol.tolist(), [str(600000+n) for n in range(11,1,-1)])
+            default = shortlist(db, dates, dates[-1:], cfg, dates[0])
+            pd.testing.assert_frame_equal(default, groups["value_lowvol"])
+            self.assertTrue(set(default.symbol) <= {str(600000+n) for n in range(12)})
+
     def test_prior_only_session_window_and_three_matched_arms(self):
         dates = pd.bdate_range("2024-01-01", periods=140)
         cfg = json.loads(CONFIG.read_bytes())
