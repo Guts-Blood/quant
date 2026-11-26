@@ -1,0 +1,38 @@
+{
+  "study_id": "csi500-ep-forward-v1",
+  "registered_at": "2026-11-26T16:51:52+08:00",
+  "timezone": "Asia/Shanghai",
+  "first_signal_date": "2026-11-27",
+  "signal_time": "16:00",
+  "ranking_source_commit": "7cebaaf",
+  "initial_cash": 100000,
+  "seats": {
+    "公用事业": 1,
+    "医药生物": 1,
+    "国防军工": 1,
+    "基础化工": 1,
+    "有色金属": 1,
+    "机械设备": 1,
+    "电力设备": 1,
+    "电子": 1,
+    "计算机": 1,
+    "非银金融": 1
+  },
+  "arms": [
+    "industry_value",
+    "match_1",
+    "match_2",
+    "match_3",
+    "match_4",
+    "match_5"
+  ],
+  "source_sha256": {
+    "configs/market-data/ranking-two-year.json": "be887261e1e158de999e782fe0838109536bc15efb128bfb0870bae79ca4332b",
+    "configs/market-data/value-lowvol-iv30.json": "3d044bd3551fb4c9922ba255078619e53d54cd3e4825b3b63ad519a7c1db1b08",
+    "outputs/two-year-final/rankings/industry-seats.csv": "ea5dd5948b7638ee7fb6de61974ca9413a2cb0baafe0db44e6eae58f165d3e54"
+  },
+  "metric": "Cumulative after-cost return of industry_value minus the average of the five independent equal-initial-capital control returns; no annualization of partial periods.",
+  "paper_only": true,
+  "policy": "Six independent cash books at inception. Only signals actually captured and sealed after the market close and by 16:00 Shanghai can enter the primary series, from the next exchange session open. No retrospective backfill. From first entry, continue marking all holdings on missed-signal days with no new orders. Record missed captures and incomplete settlements; never omit a loss or treat missing data as zero.",
+  "monthly": "Net performance, paired return spread, both exposures and their difference, biggest sector contribution, cumulative returns after excluding that sector, costs, missing sessions and reconciliation status."
+}

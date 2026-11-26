@@ -323,7 +323,9 @@ class MarketTape:
         )
 
 
-def replay(arm, targets, tape, dates, cfg, execution_mode):
+def replay(arm, targets, tape, dates, cfg, execution_mode, *, sizing_tape=None):
+    if sizing_tape is None:
+        sizing_tape = tape
     days = list(targets)
     book = Book(D(str(cfg["initial_cash"])))
     prev_nav = book.cash
@@ -341,7 +343,7 @@ def replay(arm, targets, tape, dates, cfg, execution_mode):
     for day in days:
         day_index = dates.get_loc(day)
         prior = dates[day_index - 1]
-        target = set(targets[day])
+        target = None if targets[day] is None else set(targets[day])
         day_pnl = Counter()
         sectors = {}
         opening_holdings = dict(book.holdings)
@@ -437,10 +439,12 @@ def replay(arm, targets, tape, dates, cfg, execution_mode):
             if pay <= day.date().isoformat():
                 book.cash += book.receivables.pop(pay)
         planned = []
-        for code in sorted(target | set(book.holdings)):
+        # A missed forward signal preserves positions while the close is still marked.
+        planned_codes = [] if target is None else sorted(target | set(book.holdings))
+        for code in planned_codes:
             qty = 0
             if code in target:
-                bar = tape.get(prior, code)
+                bar = sizing_tape.get(prior, code)
                 if bar is None:
                     raise ValueError(
                         f"Selected name lacks sizing close: {prior} {code}"
@@ -459,7 +463,7 @@ def replay(arm, targets, tape, dates, cfg, execution_mode):
         fees = traded = slippage = D(0)
         for order in sorted(planned, key=lambda o: (o.side != "sell", o.code)):
             code = order.code
-            bar, prev = tape.get(day, code), tape.get(prior, code)
+            bar, prev = tape.get(day, code), sizing_tape.get(prior, code)
             if (
                 order.side == "buy"
                 and code not in book.holdings
