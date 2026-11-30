@@ -153,6 +153,24 @@ def changes_from_pdf(path):
     return removed, added
 
 
+def periodic_summary(notice, flat):
+    """Identify a dated press summary that can be corroborated by the formal sample list."""
+    if notice.get('enclosureList') or not re.fullmatch(r'中证指数公司公布.+指数样本定期调整方案', notice['title']):
+        return None
+    timing = re.findall(r'定期调整方案将于(?:(20\d{2})年)?(\d{1,2})月(\d{1,2})日(?:收市后|收盘后)(?:正式)?生效', flat)
+    samples = re.findall(r'中证500指数更换(\d+)只样本[，,]([^。；;]+?)等调入指数', flat)
+    if len(timing) != 1 or len(samples) != 1:
+        return None
+    published = date.fromisoformat(notice['publishDate'])
+    year, month, day = timing[0]
+    close = date(int(year or published.year), int(month), int(day))
+    if close < published:
+        return None
+    effective = xcals.get_calendar('XSHG').date_to_session(close + timedelta(days=1), direction='next')
+    count, examples = samples[0]
+    return (close, str(effective.date()), int(count), set(examples.split('、')))
+
+
 def announced(day, source_day, src):
     """Validate every in-scope constituent notice, including interim notices omitting 500 from their titles."""
     cutoff = min(source_day, day) - timedelta(days=45)
@@ -169,6 +187,7 @@ def announced(day, source_day, src):
     if len(records) != response['total'] or len(set(r['id'] for r in records)) != len(records):
         raise ValueError('Incomplete or duplicate CSI bulletin pages')
     events = []
+    summaries = []
     for row in records:
         title = row['title']
         if '三板' in title or (row['theme'] != '指数调样' and ('规则' in title or '编制方案' in title)):
@@ -185,6 +204,12 @@ def announced(day, source_day, src):
         if when and max(when) < source_day:
             continue
         affected = bool(re.search(r'中证500(?![一-龥]{0,6}(?:红利|低波))',flat) or '000905' in flat)
+        summary = periodic_summary(notice, flat) if affected and row.get('noticeType') == 'news' else None
+        if summary:
+            close, effective, count, examples = summary
+            if close >= source_day:
+                summaries.append((key, notice['publishDate'], effective, count, examples))
+            continue
         removed, added = set(), {}
         files = []
         for i, attachment in enumerate(notice.get('enclosureList', [])):
@@ -215,6 +240,13 @@ def announced(day, source_day, src):
             effective = cal.date_to_session(effective+timedelta(days=1), direction='next').date()
         events.append({'id':key,'published_on':notice['publishDate'],'effective_date':str(effective),
                        'removed':sorted(removed),'added':dict(sorted(added.items())),'source_files':files})
+    for key, published, effective, count, examples in summaries:
+        matches = [event for event in events if event['published_on'] == published
+                   and event['effective_date'] == effective and len(event['removed']) == count
+                   and examples.issubset(set(event['added'].values())) and event['source_files']]
+        if len(matches) != 1:
+            raise ValueError(f'CSI 500 summary {key} requires one corroborating formal adjustment')
+        matches[0].setdefault('corroborating_notices', []).append(key)
     return sorted(events,key=lambda x:(x['effective_date'],x['id'])), len(records)
 
 
