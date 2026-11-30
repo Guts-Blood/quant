@@ -27,7 +27,7 @@ def display(rows, query):
             print(f"{field}  {value}")
     else:
         for row in matches:
-            print(f"{row['编号']:<12} {row['阶段']} · {row['研究']}（{row['周期']}）")
+            print(f"{row['编号']:<12} {row['策略线']} · {row['阶段']} · {row['研究']}（{row['周期']}）")
         print(f"共 {len(matches)} 项")
 
 
