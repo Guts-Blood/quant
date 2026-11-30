@@ -1,0 +1,62 @@
+{
+  "protocol_frozen_on": "2026-11-30",
+  "study": "T-SUE",
+  "question": "Do Shanghai/Shenzhen tech stocks keep drifting after quarterly profit surprises, and does the spread concentrate around the next disclosures?",
+  "inputs": {
+    "build": "datasets/public-sue/build",
+    "builder": "experiments/tech_sue_data.py",
+    "prices": "Hugging Face CryUshio/ashare-market-base@5ca4d8ce0ba25a395684e3baf250d4a1a603fdb9, unadjusted; returns from ex-date reference prices using Eastmoney RPT_SHAREBONUS_DET",
+    "filings": "Eastmoney RPT_LICO_FN_CPD, parent net profit year-to-date with release time EITIME",
+    "industries": "Shenwan monthly baselines; a session uses the latest baseline dated before it"
+  },
+  "universe": {
+    "tech_l1": ["S27", "S71", "S72", "S73"],
+    "placebo": "all other level-1 industries except S48 banks and S49 non-bank financials",
+    "liquidity_window": 20,
+    "min_mean_amount": 30000000,
+    "min_listed_sessions": 250,
+    "exclude_st": true,
+    "eligibility_session": "the session before the first tradable session"
+  },
+  "events": {
+    "first_tradable_session": "first session whose 09:30 open is after max(EITIME, NOTICE_DATE 00:00)",
+    "release_time_tolerance_days": [-2, 1],
+    "first_entry": "2021-07-01",
+    "tradable_entry": "a bar exists on the first tradable session and the open is below the up limit",
+    "min_group_size": 30
+  },
+  "signals": {
+    "sue": {"window": 8, "min_periods": 4, "role": "primary"},
+    "sue_price": {"definition": "seasonal quarter change in parent net profit divided by float market cap on the eligibility session", "role": "robustness"},
+    "announcement_return": {"before": 1, "after": 1, "entry": "session after the window", "role": "robustness"}
+  },
+  "grouping": "terciles of each signal within universe and report period",
+  "labels": {
+    "benchmark": "equal-weight return of eligible stocks in the same Shenwan level-1 industry",
+    "entry_session": "open-to-close excess return",
+    "later_sessions": "close-to-close excess return",
+    "horizons": [5, 20, 60],
+    "concentration_horizon": 120,
+    "announcement_window": [-1, 1]
+  },
+  "portfolio": {
+    "signal": "sue",
+    "long_rule": "SUE at or above the 2/3 quantile of the same universe's SUEs that became tradable in the previous 365 calendar days; at least 100 prior SUEs",
+    "hold_sessions": 60,
+    "weights": "equal across active positions each session; rebalancing between entries and exits is not charged",
+    "costs_bps": {"buy": 8.1, "sell": 13.1},
+    "double_cost": true,
+    "benchmark": "equal-weight eligible tech universe, gross of costs",
+    "suspended_sessions": "zero return until the stock trades again"
+  },
+  "holdout": {
+    "start": "2026-01-01",
+    "rule": "events tradable on or after the start are reported separately; no rule or parameter was chosen with them"
+  },
+  "simplifications": [
+    "No lot size, minimum commission or volume participation cap in the portfolio account.",
+    "Distributions missing from RPT_SHAREBONUS_DET are not supplemented; band-breaking moves without a known action are left missing.",
+    "Eastmoney keeps one value per report period; restated figures can replace first-published ones. Published YoY growth is compared with stored values as a diagnostic.",
+    "Performance forecasts and express reports issued before formal reports are not events in this pilot."
+  ]
+}

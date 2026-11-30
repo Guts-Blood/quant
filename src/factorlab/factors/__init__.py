@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 
 from ..data.panel import prepare_panel
+from .earnings import announcement_return, standardized_unexpected_earnings
 from .price_volume import (
     low_beta,
     low_downside_volatility,
@@ -37,6 +38,15 @@ CATALOG = {
                "hypothesis": "Lottery-like stocks with extreme recent daily gains later underperform."},
     "value": {"columns": ("pe_ttm",), "function": earnings_yield,
               "hypothesis": "Higher positive trailing earnings yield predicts returns."},
+    # Event factors: called on one symbol's quarterly filings or announcement window, not via compute().
+    "sue": {"columns": ("parent_netprofit_ytd",), "basis": "fiscal_quarter",
+            "function": standardized_unexpected_earnings,
+            "hypothesis": "Prices underreact to quarterly profit changes that are large "
+                          "relative to their own history."},
+    "announcement_return": {"columns": ("industry_excess_return",), "basis": "announcement",
+                            "function": announcement_return,
+                            "hypothesis": "The first price reaction to a periodic report "
+                                          "continues in the same direction."},
 }
 
 
@@ -51,6 +61,9 @@ def compute(panel: pd.DataFrame, name: str, *, calendar: Iterable,
     if name not in CATALOG:
         raise ValueError(f"unknown factor {name!r}; choose from {sorted(CATALOG)}")
     spec = CATALOG[name]
+    if spec.get("basis", "session") != "session":
+        raise ValueError(f"{name} uses {spec['basis']} inputs; call CATALOG[{name!r}]['function'] "
+                         "on one symbol's series instead of compute()")
     columns = tuple(spec["columns"])
     aligned = prepare_panel(panel, calendar=calendar, required=columns)
     outputs = []
@@ -79,4 +92,4 @@ def compute(panel: pd.DataFrame, name: str, *, calendar: Iterable,
 
 __all__ = ["CATALOG", "compute", "reversal", "momentum", "low_volatility", "low_beta",
            "low_downside_volatility", "low_idiosyncratic_volatility", "low_max_return",
-           "earnings_yield"]
+           "earnings_yield", "standardized_unexpected_earnings", "announcement_return"]
