@@ -39,4 +39,4 @@ python -m experiments.research_workbench --search '科技认知差 待数据'
 
 ### 离线 HTML
 
-用浏览器打开 [workbench.html](workbench.html) 可搜索、筛选、关注研究并记笔记。右上角「下载工作台」会将当前关注、笔记和全部研究依据一起保存为单个 HTML 文件。关注与笔记保存在浏览器或下载副本中。正式研究阶段仍由分支台账维护。修改台账或依据文档后，在仓库根目录运行 `python -m experiments.build_research_html` 更新内嵌快照。
+用浏览器打开 [workbench.html](workbench.html)，首页可按主题比较两年费后收益与回撤、低波留出期、科技公告和短线场景，并查看原始研究依据。下方完整台账支持搜索、筛选、关注和笔记。右上角「下载工作台」会将当前关注、笔记和全部研究依据一起保存为单个 HTML 文件。关注与笔记保存在浏览器或下载副本中。正式研究阶段仍由分支台账维护。修改台账或依据文档后，在仓库根目录运行 `python -m experiments.build_research_html` 更新内嵌快照。
