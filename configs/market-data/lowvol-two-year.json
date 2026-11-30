@@ -1,0 +1,63 @@
+{
+  "study": "V-LOWVOL",
+  "stage": 1,
+  "protocol": "lowvol-risk-measures-v1",
+  "protocol_frozen_on": "2026-11-30",
+  "frozen_before_results": "Written before any panel data was loaded for this study; no replay data existed on the authoring machine.",
+  "strategy_base": "value-lowvol-iv30.json",
+  "replay_base": "ranking-two-year.json",
+  "evaluation_start": "2024-11-20",
+  "evaluation_end": "2026-11-19",
+  "selection_end": "2025-12-31",
+  "holdout": "Sessions after selection_end. Metrics are reported for every arm, but the chosen arm is fixed by selection_rule using selection-period metrics only.",
+  "market_factor": "H00905 close-to-close total return from the replay benchmark.parquet; must cover every panel session including warmup.",
+  "measures": {
+    "vol20": {"factor": "lowvol", "parameters": {"window": 20}},
+    "vol60": {"factor": "lowvol", "parameters": {"window": 60}},
+    "beta60": {"factor": "lowbeta", "parameters": {"window": 60}},
+    "downside60": {"factor": "lowdownside", "parameters": {"window": 60}},
+    "idio60": {"factor": "lowidio", "parameters": {"window": 60}},
+    "max20": {"factor": "lowmax", "parameters": {"window": 20, "top": 5}}
+  },
+  "measure_inputs": "Daily adj_return as return; every window must be complete (no missing session inside it). Scores are negated so higher always means safer.",
+  "pool": "Eligible names of historical-replay-v1 (CSI 500 member, tradable, non-ST, 61 complete sessions, 20-session mean amount >= 30m CNY, industry and positive market cap known) that also have every measure on the signal date. Within-industry percentile ranks are recomputed on this common pool each signal date.",
+  "industry_seats": "Fix 10 seats once, proportional to industry counts in the common pool at the close before evaluation_start, by largest remainder. Every arm uses the same seats; empty seats stay in cash.",
+  "arms": {
+    "ep": "Within-industry E/P percentile, nonpositive PE ranked last. Baseline.",
+    "risk_<measure>": "Within-industry safety percentile only. Diagnostic of the measure's standalone portfolio.",
+    "blend_<measure>": "Mean of within-industry E/P and safety percentiles.",
+    "filter_<measure>": "Drop names whose within-industry safety percentile is <= filter_share, then rank the rest by E/P."
+  },
+  "filter_share": 0.25,
+  "selection_and_retention": "Within each industry seat count q, retain previous targets still in the top 2q of the arm's ordering, refill with the strongest new names; 10% NAV target per seat; signals at the close, orders at the next open with the frozen execution and cost rules of strategy_base.",
+  "incumbent": "blend_vol20",
+  "selection_rule": {
+    "period": "selection",
+    "candidates": "All blend_* and filter_* arms except the incumbent.",
+    "max_drawdown": "Strictly shallower than the incumbent.",
+    "sharpe": "Strictly higher than the incumbent.",
+    "net_return_tolerance": 0.02,
+    "net_return": "At least the incumbent's selection-period net return minus net_return_tolerance.",
+    "tie_break": "Highest selection-period Sharpe, then arm name.",
+    "fallback": "Keep the incumbent when no candidate qualifies."
+  },
+  "sharpe": "Mean daily NAV return divided by its sample standard deviation, times sqrt(242); zero risk-free rate.",
+  "loss_share": "Share of securities held in the period whose summed net P&L in that period is negative.",
+  "risk_prediction": {
+    "horizon": 20,
+    "labels": {
+      "future_volatility": "Sample standard deviation of adj_return over the 20 sessions after the signal close; scored as its negative.",
+      "future_drawdown": "Maximum drawdown of the compounded adj_return path over the same 20 sessions, starting at the signal close."
+    },
+    "ic": "Within each signal date and industry, convert the safety score and label to percentile ranks and demean; pool the products across industries into one correlation per date. Positive means the measure ranks future risk correctly.",
+    "bootstrap": {"block_sessions": 20, "draws": 5000, "seed": 20261126}
+  },
+  "return_prediction": {
+    "horizons": [5, 20],
+    "label": "Next open to the open after the horizon, ex-rights adjusted, as in two_year_inference.",
+    "role": "Secondary; a low-risk leg is not required to rank returns."
+  },
+  "cost_sensitivity": "Report explicit fees and slippage and the fixed-order-path 0x and 2x cost approximations, as in historical-replay-v1.",
+  "industry_attribution": "Report net P&L by industry for every arm and the net return after removing the top-contributing industry without reallocation.",
+  "failures": "Write every arm and both periods, including arms that fail the rule; never drop rejected variants from the outputs."
+}

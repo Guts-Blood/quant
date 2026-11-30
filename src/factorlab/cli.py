@@ -32,7 +32,7 @@ def main(argv=None):
         if args.command == "factors":
             from .factors import CATALOG
             for name, spec in CATALOG.items():
-                print(f"{name}: {spec['hypothesis']} [input: {spec['column']}]")
+                print(f"{name}: {spec['hypothesis']} [input: {', '.join(spec['columns'])}]")
             return 0
         if args.command == "backtest":
             from .backtest.window import run_command

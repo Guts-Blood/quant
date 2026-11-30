@@ -7,18 +7,35 @@ import numpy as np
 import pandas as pd
 
 from ..data.panel import prepare_panel
-from .price_volume import low_volatility, momentum, reversal
+from .price_volume import (
+    low_beta,
+    low_downside_volatility,
+    low_idiosyncratic_volatility,
+    low_max_return,
+    low_volatility,
+    momentum,
+    reversal,
+)
 from .value import earnings_yield
 
 # New factors add a formula and metadata; execution and account state stay outside.
 CATALOG = {
-    "reversal": {"column": "adj_close", "function": reversal,
+    "reversal": {"columns": ("adj_close",), "function": reversal,
                  "hypothesis": "Recent price changes partially reverse."},
-    "momentum": {"column": "adj_close", "function": momentum,
+    "momentum": {"columns": ("adj_close",), "function": momentum,
                  "hypothesis": "Intermediate trends persist beyond recent noise."},
-    "lowvol": {"column": "return", "function": low_volatility,
+    "lowvol": {"columns": ("return",), "function": low_volatility,
                "hypothesis": "Lower realized volatility earns a relative premium."},
-    "value": {"column": "pe_ttm", "function": earnings_yield,
+    "lowbeta": {"columns": ("return", "market_return"), "function": low_beta,
+                "hypothesis": "Lower market beta limits drawdowns more than it lowers returns."},
+    "lowdownside": {"columns": ("return",), "function": low_downside_volatility,
+                    "hypothesis": "Smaller losses on down days persist and cushion drawdowns."},
+    "lowidio": {"columns": ("return", "market_return"), "function": low_idiosyncratic_volatility,
+                "hypothesis": "Lower idiosyncratic volatility avoids single-name blowups and "
+                              "earns a premium over high-volatility names."},
+    "lowmax": {"columns": ("return",), "function": low_max_return,
+               "hypothesis": "Lottery-like stocks with extreme recent daily gains later underperform."},
+    "value": {"columns": ("pe_ttm",), "function": earnings_yield,
               "hypothesis": "Higher positive trailing earnings yield predicts returns."},
 }
 
@@ -34,20 +51,22 @@ def compute(panel: pd.DataFrame, name: str, *, calendar: Iterable,
     if name not in CATALOG:
         raise ValueError(f"unknown factor {name!r}; choose from {sorted(CATALOG)}")
     spec = CATALOG[name]
-    column = spec["column"]
-    aligned = prepare_panel(panel, calendar=calendar, required=(column,))
+    columns = tuple(spec["columns"])
+    aligned = prepare_panel(panel, calendar=calendar, required=columns)
     outputs = []
     for symbol, group in aligned.groupby("symbol", sort=True):
         history = group.set_index("date")
-        values = spec["function"](history[column], **dict(parameters or {}))
-        values = values.where(history["observed"] & history[column].notna())
+        present = history[list(columns)].notna().all(axis=1)
+        values = spec["function"](*(history[c] for c in columns), **dict(parameters or {}))
+        values = values.where(history["observed"] & present)
         if np.isinf(values.to_numpy()).any():
             raise ValueError(f"nonfinite output from {name}")
         reason = pd.Series("", index=history.index, dtype="object")
         reason.loc[values.isna()] = "insufficient_history_or_missing_window"
-        reason.loc[history[column].isna()] = "missing_input"
+        reason.loc[~present] = "missing_input"
         if name == "value":
-            reason.loc[history[column].notna() & (history[column] <= 0)] = "nonpositive_pe"
+            pe = history[columns[0]]
+            reason.loc[pe.notna() & (pe <= 0)] = "nonpositive_pe"
         reason.loc[~history["observed"]] = "missing_observation"
         outputs.append(pd.DataFrame({
             "date": history.index, "symbol": symbol, "factor": name,
@@ -58,4 +77,6 @@ def compute(panel: pd.DataFrame, name: str, *, calendar: Iterable,
     ).reset_index(drop=True)
 
 
-__all__ = ["CATALOG", "compute", "reversal", "momentum", "low_volatility", "earnings_yield"]
+__all__ = ["CATALOG", "compute", "reversal", "momentum", "low_volatility", "low_beta",
+           "low_downside_volatility", "low_idiosyncratic_volatility", "low_max_return",
+           "earnings_yield"]

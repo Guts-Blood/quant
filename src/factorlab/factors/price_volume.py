@@ -56,3 +56,71 @@ def low_volatility(returns: pd.Series, window: int = 20) -> pd.Series:
     if (values.dropna() < -1.0).any():
         raise ValueError("simple returns cannot be smaller than -1")
     return (-values.rolling(window, min_periods=window).std(ddof=1)).rename("value")
+
+
+def _returns(series: pd.Series) -> pd.Series:
+    values = _values(series)
+    if (values.dropna() < -1.0).any():
+        raise ValueError("simple returns cannot be smaller than -1")
+    return values
+
+
+def _jointly_observed(*series: pd.Series) -> list[pd.Series]:
+    """Validate return inputs and blank every session where any input is missing."""
+    values = [_returns(item) for item in series]
+    index = values[0].index
+    if any(not item.index.equals(index) for item in values[1:]):
+        raise ValueError("factor inputs must share one index")
+    present = pd.concat(values, axis=1).notna().all(axis=1)
+    return [item.where(present) for item in values]
+
+
+def low_beta(returns: pd.Series, market: pd.Series, window: int = 60) -> pd.Series:
+    """Negative rolling OLS slope on the market return over complete joint windows."""
+    window = _window(window, "window", minimum=3)
+    stock, index = _jointly_observed(returns, market)
+    rolling = index.rolling(window, min_periods=window)
+    variance = rolling.var(ddof=1)
+    covariance = stock.rolling(window, min_periods=window).cov(index, ddof=1)
+    return (-covariance / variance.where(variance > 0)).rename("value")
+
+
+def low_downside_volatility(returns: pd.Series, window: int = 60) -> pd.Series:
+    """Negative root mean square of returns below zero (semideviation, divisor n)."""
+    window = _window(window, "window", minimum=2)
+    downside = _returns(returns).clip(upper=0.0)
+    mean_square = (downside**2).rolling(window, min_periods=window).mean()
+    return (-np.sqrt(mean_square)).rename("value")
+
+
+def low_idiosyncratic_volatility(returns: pd.Series, market: pd.Series,
+                                 window: int = 60) -> pd.Series:
+    """Negative residual standard deviation of a rolling one-factor market regression.
+
+    The residual variance uses n - 2 degrees of freedom (intercept and slope).
+    """
+    window = _window(window, "window", minimum=4)
+    stock, index = _jointly_observed(returns, market)
+    stock_var = stock.rolling(window, min_periods=window).var(ddof=1)
+    index_var = index.rolling(window, min_periods=window).var(ddof=1)
+    covariance = stock.rolling(window, min_periods=window).cov(index, ddof=1)
+    explained = covariance**2 / index_var.where(index_var > 0)
+    residual = (stock_var - explained).clip(lower=0.0) * (window - 1) / (window - 2)
+    return (-np.sqrt(residual)).rename("value")
+
+
+def low_max_return(returns: pd.Series, window: int = 20, top: int = 5) -> pd.Series:
+    """Negative mean of the largest daily returns in each complete window."""
+    window = _window(window, "window")
+    top = _window(top, "top")
+    if top > window:
+        raise ValueError("top must not exceed window")
+    values = _returns(returns)
+    raw = values.to_numpy()
+    result = np.full(len(raw), np.nan)
+    if len(raw) >= window:
+        windows = np.lib.stride_tricks.sliding_window_view(raw, window)
+        complete = ~np.isnan(windows).any(axis=1)
+        largest = np.sort(windows, axis=1)[:, -top:].mean(axis=1)
+        result[window - 1:] = np.where(complete, -largest, np.nan)
+    return pd.Series(result, index=values.index, name="value")
