@@ -324,6 +324,39 @@ def stats(returns: pd.Series) -> dict:
             "max_drawdown": (wealth / wealth.cummax() - 1).min()}
 
 
+def account_tables(sample, rows, codes, sessions, cfg, holdout, out):
+    """Long and short SUE accounts per universe, written to CSV, with split and yearly summaries."""
+    accounts, account_rows = {}, []
+    bench = {u: benchmark(rows, sessions, u) for u in ("tech", "placebo")}
+    for universe in ("tech", "placebo"):
+        for side in ("long", "short"):
+            frame, count = portfolio(sample, rows, codes, sessions, cfg, universe, side)
+            frame["benchmark"] = bench[universe].reindex(frame.date).to_numpy()
+            accounts[(universe, side)] = frame
+            frame.to_csv(out / f"account_{universe}_{side}.csv", index=False)
+            for split, mask in (("all", frame.date >= frame.date.min()), ("selection", frame.date < holdout),
+                                ("holdout", frame.date >= holdout)):
+                part = frame[mask]
+                for kind in ("gross", "net", "net_double", "benchmark"):
+                    rec = {"universe": universe, "side": side, "split": split, "series": kind,
+                           "positions_opened": count, "mean_positions": part.positions.mean()}
+                    rec.update(stats(part[kind]))
+                    if kind != "benchmark":
+                        active = part[kind] - part.benchmark
+                        rec["active_annual"] = active.mean() * 252
+                        rec["information_ratio"] = active.mean() / active.std() * np.sqrt(252) if active.std() else np.nan
+                    account_rows.append(rec)
+    yearly = []
+    for (universe, side), frame in accounts.items():
+        for year, part in frame.groupby(frame.date.dt.year):
+            rec = {"universe": universe, "side": side, "year": year}
+            for kind in ("net", "benchmark"):
+                rec[f"{kind}_total"] = (1 + part[kind]).prod() - 1
+            yearly.append(rec)
+    yearly = pd.DataFrame(yearly)
+    return pd.DataFrame(account_rows), yearly
+
+
 def run(build: Path, out: Path):
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     out.mkdir(parents=True, exist_ok=True)
@@ -357,35 +390,7 @@ def run(build: Path, out: Path):
         spread20_mean=("spread20", "mean"), spread60_mean=("spread60", "mean")).reset_index()
     conc = concentration(samples["sue"], events, excess, excess_oc, codes, cfg)
 
-    accounts, account_rows = {}, []
-    bench = {u: benchmark(rows, sessions, u) for u in ("tech", "placebo")}
-    for universe in ("tech", "placebo"):
-        for side in ("long", "short"):
-            frame, count = portfolio(samples["sue"], rows, codes, sessions, cfg, universe, side)
-            frame["benchmark"] = bench[universe].reindex(frame.date).to_numpy()
-            accounts[(universe, side)] = frame
-            frame.to_csv(out / f"account_{universe}_{side}.csv", index=False)
-            for split, mask in (("all", frame.date >= frame.date.min()), ("selection", frame.date < holdout),
-                                ("holdout", frame.date >= holdout)):
-                part = frame[mask]
-                for kind in ("gross", "net", "net_double", "benchmark"):
-                    rec = {"universe": universe, "side": side, "split": split, "series": kind,
-                           "positions_opened": count, "mean_positions": part.positions.mean()}
-                    rec.update(stats(part[kind]))
-                    if kind != "benchmark":
-                        active = part[kind] - part.benchmark
-                        rec["active_annual"] = active.mean() * 252
-                        rec["information_ratio"] = active.mean() / active.std() * np.sqrt(252) if active.std() else np.nan
-                    account_rows.append(rec)
-    account_summary = pd.DataFrame(account_rows)
-    yearly = []
-    for (universe, side), frame in accounts.items():
-        for year, part in frame.groupby(frame.date.dt.year):
-            rec = {"universe": universe, "side": side, "year": year}
-            for kind in ("net", "benchmark"):
-                rec[f"{kind}_total"] = (1 + part[kind]).prod() - 1
-            yearly.append(rec)
-    yearly = pd.DataFrame(yearly)
+    account_summary, yearly = account_tables(samples["sue"], rows, codes, sessions, cfg, holdout, out)
 
     monthly = rows[rows.universe.eq("tech")].assign(month=lambda d: d.date.dt.to_period("M"))
     month_end = monthly.groupby("month").session_index.max()

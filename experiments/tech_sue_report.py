@@ -22,13 +22,14 @@ def period_label(stamp: pd.Timestamp) -> str:
     return f"{stamp.year} {PERIOD_NAMES[stamp.month]}"
 
 
-def event_paths(run: Path, build: Path, cfg: dict, pre: int = 5, post: int = 60):
+def event_paths(run: Path, build: Path, cfg: dict, pre: int = 5, post: int = 60, events: pd.DataFrame | None = None):
     sessions, rows, _ = load_panel(build, cfg)
     codes = pd.Index(sorted(rows.code.unique()))
     n = len(sessions)
     excess = dense(rows, codes, n, "excess")
     excess_oc = dense(rows, codes, n, "excess_oc")
-    events = pd.read_csv(run / "events.csv", dtype={"code": str}, parse_dates=["period"], low_memory=False)
+    if events is None:
+        events = pd.read_csv(run / "events.csv", dtype={"code": str}, parse_dates=["period"], low_memory=False)
     sample = assign_terciles(events, "sue", cfg)
     sample = sample[sample.split.eq("selection")]
     offsets = np.arange(-pre, post + 1)
@@ -395,7 +396,8 @@ function render() {
   for (const u in P.series) for (const t in P.series[u]) all.push(...P.series[u][t].values);
   const dom = [Math.min(...all), Math.max(...all)];
   const xLabel = (v) => v === -0.5 ? "第 0 日开盘（入场）" : v === x[0] ? "第 " + v + " 日收盘（起点）" : "第 " + v + " 日收盘";
-  const tiers = [["top", "SUE 最高三分之一", "最高组", "var(--series-1)"], ["middle", "中间三分之一", "中间组", "var(--neutral)"], ["bottom", "SUE 最低三分之一", "最低组", "var(--series-2)"]];
+  const N = DATA.signalName || "SUE";
+  const tiers = [["top", N + " 最高三分之一", "最高组", "var(--series-1)"], ["middle", "中间三分之一", "中间组", "var(--neutral)"], ["bottom", N + " 最低三分之一", "最低组", "var(--series-2)"]];
   for (const [u, id, title] of [["tech", "path-tech", "科技股"], ["placebo", "path-placebo", "非科技、非金融股"]]) {
     lineChart(document.getElementById(id), {
       title: title + "：公告前后累计行业超额收益", x: x, height: 290, endLabels: true, yDomain: dom,
@@ -405,7 +407,7 @@ function render() {
       markers: [{ x: -0.5, label: "开盘入场" }],
     });
   }
-  barChart(document.getElementById("bars"), { title: "科技 SUE 各报告期 60 日价差", items: DATA.bars, key: "s60", name: "60 日价差（高组减低组）", height: 260 });
+  barChart(document.getElementById("bars"), { title: DATA.barsTitle || "科技 SUE 各报告期 60 日价差", items: DATA.bars, key: "s60", name: "60 日价差（高组减低组）", height: 260 });
   const A = DATA.account, idx = A.dates.map((_, i) => i);
   const yearTicks = []; let yr = null;
   A.dates.forEach((d, i) => { const y = d.slice(0, 4); if (y !== yr) { yr = y; if (i > 15) yearTicks.push({ x: i, label: y }); } });
@@ -413,8 +415,8 @@ function render() {
   lineChart(document.getElementById("wealth"), {
     title: "科技组合累计收益", x: idx, height: 300, endLabels: true,
     series: [
-      { name: "SUE 最高组（费后）", short: "最高组费后", color: "var(--series-1)", values: A.top },
-      { name: "SUE 最低组（费后）", short: "最低组费后", color: "var(--series-2)", values: A.bottom },
+      { name: (DATA.signalName || "SUE") + " 最高组（费后）", short: "最高组费后", color: "var(--series-1)", values: A.top },
+      { name: (DATA.signalName || "SUE") + " 最低组（费后）", short: "最低组费后", color: "var(--series-2)", values: A.bottom },
       { name: "科技等权（毛收益）", short: "科技等权", color: "var(--neutral)", values: A.bench },
     ],
     yFormat: (v) => pct(v, 0), valueFormat: (v) => pct(v, 1), xLabel: (v, i) => A.dates[i],

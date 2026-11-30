@@ -1,0 +1,67 @@
+{
+  "protocol_frozen_on": "2026-11-30",
+  "study": "T-PREANN",
+  "question": "Do tech stocks keep drifting after the first preliminary profit disclosure of a report period (performance forecast or express report), and does the spread arrive when the formal report later confirms it?",
+  "parent_protocol": "configs/market-data/tech-sue-pilot.json; universe, labels, portfolio, costs and holdout are unchanged",
+  "inputs": {
+    "build": "datasets/public-sue/build",
+    "preann": "datasets/public-sue/preann",
+    "builder": "experiments/tech_preann_data.py",
+    "forecasts": "Eastmoney RPT_PUBLIC_OP_NEWPREDICT, indicator 004 (parent net profit), by notice date",
+    "express": "Eastmoney RPT_FCI_PERFORMANCEE, parent net profit, by notice date",
+    "release_times": "Eastmoney announcement list (financial-report category), display and entry times"
+  },
+  "universe": {
+    "tech_l1": ["S27", "S71", "S72", "S73"],
+    "placebo": "all other level-1 industries except S48 banks and S49 non-bank financials",
+    "liquidity_window": 20,
+    "min_mean_amount": 30000000,
+    "min_listed_sessions": 250,
+    "exclude_st": true,
+    "eligibility_session": "the session before the first tradable session"
+  },
+  "events": {
+    "first_disclosure": "per stock and report period, the earliest forecast or express report whose availability precedes the formal report's; later forecasts, revisions and express reports after a forecast are not events",
+    "value": "forecast: midpoint of the amount range, a one-sided range uses its given bound; without amounts, prior-year same period x (1 + midpoint growth) when the prior-year value is positive, otherwise missing. express: reported parent net profit",
+    "availability": "later of display and entry time of a matched announcement (same stock, same notice date, 业绩预告 or 业绩快报 in the category or title); an unmatched record is available at 15:00 on its notice date",
+    "first_tradable_session": "first session whose 09:30 open is after availability",
+    "first_entry": "2021-07-01",
+    "min_group_size": 30
+  },
+  "signals": {
+    "sue": {"window": 8, "min_periods": 4, "role": "primary", "definition": "SUE with the disclosed year-to-date value in place of the formal one; history from formal filings released before the disclosure"},
+    "sue_price": {"definition": "implied seasonal quarter change divided by float market cap on the eligibility session", "role": "robustness"},
+    "announcement_return": {"before": 1, "after": 1, "entry": "session after the window", "role": "robustness"},
+    "family_split": "forecast-only and express-only events reported separately"
+  },
+  "grouping": "terciles of each signal within universe and report period, both families pooled",
+  "labels": {
+    "benchmark": "equal-weight return of eligible stocks in the same Shenwan level-1 industry",
+    "entry_session": "open-to-close excess return",
+    "later_sessions": "close-to-close excess return",
+    "horizons": [5, 20, 60],
+    "concentration_horizon": 120,
+    "announcement_window": [-1, 1],
+    "confirmation_events": "every later formal report, forecast and express report of the same stock; the same-period formal report is also reported alone"
+  },
+  "portfolio": {
+    "signal": "sue",
+    "long_rule": "implied SUE at or above the 2/3 quantile of the same universe's implied SUEs that became tradable in the previous 365 calendar days; at least 100 prior values",
+    "hold_sessions": 60,
+    "weights": "equal across active positions each session; rebalancing between entries and exits is not charged",
+    "costs_bps": {"buy": 8.1, "sell": 13.1},
+    "double_cost": true,
+    "benchmark": "equal-weight eligible tech universe, gross of costs",
+    "suspended_sessions": "zero return until the stock trades again"
+  },
+  "holdout": {
+    "start": "2026-01-01",
+    "rule": "events tradable on or after the start are reported separately; no rule or parameter was chosen with them"
+  },
+  "decision_rule": "Advance only if, in the selection period, the tech implied-SUE top-minus-bottom spread at 20 or 60 sessions has t >= 2 across report periods, AND over 120 sessions the part of the spread inside later disclosure windows is positive and its share of the spread is at least three times the windows' share of holding days. Otherwise close the earnings-announcement branch of line 2.",
+  "simplifications": [
+    "Same account simplifications as the T-SUE pilot: no lot size, minimum commission or volume cap; rebalancing between entries and exits is free.",
+    "Forecast revisions are not separate events; if the vendor kept only a revised forecast, its notice date is treated as the first disclosure.",
+    "Formal-filing history comes from the vendor's single stored value per period, which restatements can overwrite."
+  ]
+}
