@@ -1,6 +1,6 @@
 # 因子与板块研究工作台
 
-[打开研究台账](studies.csv) · [季度组合实验](quarterly.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
+[打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [季度组合实验](quarterly.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
 在台账上方的搜索框输入「前瞻运行」「待数据」「季度」或行业名，即可定位相关研究。每行都有最近核验日期、证据、下一步和推进条件。要记录进展，在 GitHub 打开台账后点铅笔，修改对应行并提交到 `research` 分支。更新状态时一并填写新证据、日期和下一步；提交历史保留每次判断。首页的导航按研究主题组织，状态以台账为准。
 
@@ -25,3 +25,7 @@
 python -m experiments.research_workbench --search '季度 待数据'
 .venv/bin/python -m experiments.research_workbench --ep-status
 ```
+
+### 离线 HTML
+
+用浏览器打开 [workbench.html](workbench.html) 可搜索、筛选、关注研究并记笔记。右上角「下载工作台」会将当前关注、笔记和全部研究依据一起保存为单个 HTML 文件。关注与笔记保存在浏览器或下载副本中。正式研究阶段仍由分支台账维护。修改台账或依据文档后，在仓库根目录运行 `python -m experiments.build_research_html` 更新内嵌快照。

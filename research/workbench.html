@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FactorLab · 因子研究工作台</title>
+<style>
+:root {
+  --paper: #f6f5ef;
+  --ink: #1d2821;
+  --quiet: #58645b;
+  --line: #d7dbce;
+  --green: #154934;
+  --light: #e5eddb;
+  --orange: #bd542e;
+  --white: #fffef9;
+  --mono: "IBM Plex Mono", Consolas, monospace;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    15px/1.6 Inter,
+    "PingFang SC",
+    "Microsoft YaHei",
+    system-ui,
+    sans-serif;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  background: transparent;
+  border: 0;
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #d9824d;
+  outline-offset: 2px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+header {
+  background: #172c22;
+  color: #fff;
+}
+header > div,
+main {
+  width: min(1440px, 100%);
+  margin: auto;
+  padding: 0 clamp(16px, 3.7vw, 62px);
+}
+header > div {
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header strong {
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+.mark {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 4px);
+  gap: 3px;
+  align-items: end;
+  margin-right: 10px;
+  height: 19px;
+}
+.mark i {
+  background: #d2e39c;
+  height: 8px;
+}
+.mark i:nth-child(2) {
+  height: 13px;
+}
+.mark i:last-child {
+  height: 18px;
+}
+.branch {
+  margin-left: 15px;
+  border-left: 1px solid #53675c;
+  padding-left: 14px;
+  color: #c3cdbb;
+  font: 12px var(--mono);
+}
+.download {
+  color: white;
+  border: 1px solid #728679;
+  border-radius: 6px;
+  padding: 6px 13px;
+}
+.download:hover {
+  background: #334b3e;
+}
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  padding: 32px 0 24px;
+}
+.intro h1 {
+  font-size: clamp(29px, 3.5vw, 50px);
+  line-height: 1.18;
+  letter-spacing: -0.055em;
+}
+.intro p {
+  margin-top: 8px;
+  color: var(--quiet);
+}
+.date {
+  font: 13px var(--mono);
+  color: var(--quiet);
+  white-space: nowrap;
+}
+.views {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.view {
+  padding: 16px 17px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  min-width: 0;
+}
+.view b {
+  font: 600 clamp(24px, 2.4vw, 36px) / 1 var(--mono);
+  margin-left: auto;
+  letter-spacing: -2px;
+}
+.view[aria-pressed="true"] {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
+}
+.view:hover:not([aria-pressed="true"]) {
+  background: #ecf0e4;
+}
+.view span {
+  font-weight: 650;
+}
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 19px 0 16px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  padding: 0 12px;
+  flex: 1;
+  min-width: 180px;
+}
+.search svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+.search input {
+  min-width: 0;
+  width: 100%;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+}
+.filters select,
+.secondary {
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 6px;
+  padding: 8px;
+}
+.reset {
+  color: var(--quiet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(310px, 0.9fr) minmax(0, 1.35fr);
+  gap: 16px;
+  align-items: start;
+  padding-bottom: 34px;
+}
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  overflow: hidden;
+}
+.listhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 17px;
+  border-bottom: 1px solid var(--line);
+}
+h2 {
+  font-size: 19px;
+}
+.count,
+.meta,
+.minor {
+  color: var(--quiet);
+  font-size: 12px;
+}
+.rows {
+  max-height: 665px;
+  overflow: auto;
+}
+.row {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.row:last-child {
+  border-bottom: 0;
+}
+.row:hover {
+  background: #f1f3eb;
+}
+.row[aria-pressed="true"] {
+  background: var(--light);
+  box-shadow: inset 4px 0 var(--green);
+}
+.rowtop,
+.detailtop,
+.footline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.code {
+  font: 12px var(--mono);
+  letter-spacing: 0.035em;
+  color: var(--quiet);
+}
+.row strong {
+  display: block;
+  font-size: 16px;
+  padding: 4px 0;
+}
+.badge {
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: #e9eae4;
+  color: #4e584d;
+}
+.b-live {
+  background: #d7ebdc;
+  color: #1a5534;
+}
+.b-wait {
+  background: #f7e9ce;
+  color: #765018;
+}
+.b-stop {
+  background: #efe2dc;
+  color: #854f3d;
+}
+.detail {
+  padding: clamp(16px, 2vw, 30px);
+}
+.detail h2 {
+  font-size: clamp(24px, 2.25vw, 36px);
+  line-height: 1.35;
+  margin: 13px 0 6px;
+  letter-spacing: -0.045em;
+}
+.meta {
+  margin-bottom: 21px;
+}
+.fav {
+  color: var(--green);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 3px 11px;
+  font-size: 13px;
+}
+.fav[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+.block {
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+.block h3,
+.next h3 {
+  font-size: 13px;
+  color: var(--quiet);
+  margin-bottom: 5px;
+}
+.next {
+  background: #edf2e4;
+  border-left: 3px solid var(--green);
+  padding: 12px 14px;
+  margin: 3px 0 12px;
+}
+.next h3 {
+  color: var(--green);
+}
+.source {
+  font-weight: 650;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding: 6px 0;
+}
+.notes {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.notes label {
+  font-weight: 650;
+}
+.notes textarea {
+  display: block;
+  width: 100%;
+  min-height: 62px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px;
+  background: #fafaf4;
+  resize: vertical;
+  margin: 7px 0;
+}
+.footline {
+  flex-wrap: wrap;
+}
+.empty {
+  padding: 22px;
+  color: var(--quiet);
+}
+.tag {
+  color: var(--orange);
+}
+.context {
+  color: var(--green);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.context button {
+  border-bottom: 1px dotted var(--green);
+  color: var(--green);
+  padding: 0 2px;
+}
+.notice {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #172c22;
+  color: white;
+  border-radius: 6px;
+  padding: 8px 15px;
+  z-index: 4;
+}
+.notice:empty {
+  display: none;
+}
+dialog {
+  width: min(780px, 94vw);
+  max-height: 84vh;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0;
+  color: var(--ink);
+  background: var(--white);
+}
+dialog::backdrop {
+  background: #15251abe;
+}
+.dialoghead {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: #edf2e4;
+}
+.doc {
+  padding: 20px;
+  overflow-wrap: anywhere;
+}
+.doc h3 {
+  margin: 14px 0 5px;
+}
+.doc p {
+  margin: 6px 0;
+}
+.doc pre {
+  white-space: pre-wrap;
+  background: #f3f4ec;
+  padding: 8px;
+}
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.doc td,
+.doc th {
+  border: 1px solid var(--line);
+  padding: 5px;
+  text-align: left;
+}
+.tablewrap {
+  overflow-x: auto;
+}
+.doc code {
+  font-family: var(--mono);
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 820px) {
+  .workspace {
+    grid-template-columns: minmax(225px, 0.75fr) minmax(0, 1.25fr);
+  }
+  .view {
+    padding: 12px 10px;
+    gap: 5px;
+  }
+  .filters select {
+    max-width: 140px;
+  }
+}
+@media (max-width: 650px) {
+  header > div {
+    height: 51px;
+  }
+  .intro {
+    padding: 22px 0 14px;
+    align-items: start;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .intro p {
+    font-size: 13px;
+  }
+  .views {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .view {
+    padding: 10px 12px;
+  }
+  .workspace {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .rows {
+    max-height: 248px;
+  }
+  .filters {
+    padding: 12px 0;
+  }
+  .search {
+    flex-basis: 100%;
+  }
+  .filters select {
+    max-width: 31%;
+    min-width: 0;
+    font-size: 13px;
+  }
+  .branch {
+    margin-left: 9px;
+    padding-left: 9px;
+  }
+  .detail {
+    scroll-margin-top: 8px;
+  }
+  .row {
+    padding: 8px 12px;
+  }
+  .date {
+    font-size: 12px;
+  }
+}
+</style></head><body>
+<header><div><div><strong><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>FactorLab</strong><span class="branch">research</span></div><button id="download" class="download">↓ 下载工作台</button></div></header>
+<main><section class="intro"><div><h1>因子研究工作台</h1><p>中证 500 · 因子实验、季度组合与板块归因</p></div><span id="snapshot" class="date"></span></section>
+<nav class="views" id="views" aria-label="研究视图"></nav>
+<section class="filters" aria-label="筛选研究"><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 6 6"></path></svg><input id="query" type="search" aria-label="搜索研究" placeholder="搜索因子、板块或研究编号"></label><select id="stage" aria-label="研究阶段"></select><select id="period" aria-label="持仓周期"></select><select id="sector" aria-label="板块"></select><button id="reset" class="reset">重置</button></section>
+<div id="context" class="context" hidden></div>
+<div class="workspace"><section class="panel"><div class="listhead"><h2>研究台账</h2><span id="count" class="count" aria-live="polite"></span></div><div class="rows" id="rows"></div></section>
+<section class="panel detail" id="detail" aria-label="研究详情" tabindex="-1"></section></div></main>
+<dialog id="dialog"><div class="dialoghead"><b>研究依据</b><button class="secondary" id="close">关闭</button></div><article class="doc" id="doc"></article></dialog>
+<div id="notice" class="notice" role="status"></div><noscript>请启用 JavaScript 以筛选研究和查看详情。</noscript>
+<script type="application/json" id="dataset">{"rows": [{"编号": "EP-FWD", "研究": "行业内盈利收益率 E/P", "领域": "个股", "阶段": "前瞻运行", "周期": "日频", "最近核验": "2026-11-30", "已知证据": "11-27 首个正式信号封存，498/500 只可选；截至本次核对有 0 个已结算日。", "下一步": "读首笔模拟成交与月末日结，核对六账仓位。", "推进条件": "以到账回执核对费后配对差及去掉最大行业后的差额。", "依据（仓库相对路径）": "docs/EP_FORWARD.md"}, {"编号": "IV30", "研究": "510500 隐含波动率仓位", "领域": "仓位", "阶段": "采集核验", "周期": "日频", "最近核验": "2026-11-30", "已知证据": "有采集工作流；19 日试点没有有效仓位比较日。", "下一步": "统计按固定时点采到且通过双翼报价条件的有效日期。", "推进条件": "至少积累 126 个先行有效观测，再对照原仓位与固定 95% 仓位。", "依据（仓库相对路径）": "docs/EXECUTION_PILOT.md"}, {"编号": "Q-A", "研究": "A 行业内中期动量", "领域": "个股", "阶段": "待回测", "周期": "季度", "最近核验": "2026-11-30", "已知证据": "已设计 126 至 21 日的价格窗口；尚无季度组合回执。", "下一步": "核验历史成分、行业、复权与退市，冻结首版并跑净值。", "推进条件": "交付可对账的共同基线、21/42/63 日收益路径。", "依据（仓库相对路径）": "research/quarterly.md"}, {"编号": "Q-B", "研究": "B 盈利预测持续上修", "领域": "个股", "阶段": "待数据", "周期": "季度", "最近核验": "2026-11-30", "已知证据": "尚未核实可按原发布日期还原的分析师预测历史。", "下一步": "抽查同一分析师、公司与财年的多个版本，制作覆盖表。", "推进条件": "版本、发布时间与覆盖通过后才登记 B 的回测。", "依据（仓库相对路径）": "research/quarterly.md"}, {"编号": "Q-C", "研究": "C 动量与盈利上修等权", "领域": "组合", "阶段": "待依赖", "周期": "季度", "最近核验": "2026-11-30", "已知证据": "已设计 A/B 各占 50%；依赖两种信号的共同可评分池。", "下一步": "在同池重跑 A 与 B，再比较 C−A、C−B。", "推进条件": "留出期、双倍成本和行业剔除后核验上修增量。", "依据（仓库相对路径）": "research/quarterly.md"}, {"编号": "Q-D", "研究": "D 现金流质量过滤", "领域": "组合", "阶段": "待依赖", "周期": "季度", "最近核验": "2026-11-30", "已知证据": "已有历史质量研究；这个季度规格尚未回测。", "下一步": "在 C 的非金融共同样本中剔除应计项最高的 20%。", "推进条件": "比较 D 和同池 C 的净增量、回撤、换手与行业依赖。", "依据（仓库相对路径）": "research/quarterly.md"}, {"编号": "VALUE-VOL", "研究": "全池 E/P、低波与等权组合", "领域": "个股", "阶段": "已回测", "周期": "日频", "最近核验": "2026-11-30", "已知证据": "两年累计费后分别 +17.86%、−4.19%、+24.58%。", "下一步": "沿用作风格对照，与季度组合比较同期收益和共同回撤。", "推进条件": "更换持仓频率或资金时先按相同执行条件重算。", "依据（仓库相对路径）": "docs/TWO_YEAR_RESEARCH.md"}, {"编号": "QUALITY", "研究": "现金流质量与便宜股", "领域": "个股", "阶段": "观察", "周期": "日频", "最近核验": "2026-11-30", "已知证据": "固定行业增量 +5.96 个百分点；扣除公用事业后 −2.03 个百分点。", "下一步": "先补原始财报、版本和新鲜度，做同行同估值档检验。", "推进条件": "确认增量跨行业、跨期后再考虑增加研究权重。", "依据（仓库相对路径）": "docs/QUALITY_TWO_YEAR.md"}, {"编号": "REV-2", "研究": "弱市放量超跌反转", "领域": "场景", "阶段": "观察", "周期": "2 日", "最近核验": "2026-11-30", "已知证据": "371 对，费后领先 2.82 个百分点；双倍成本后仅领先 0.27 个百分点。", "下一步": "保留拒单、换手与分期结果，评估新时段成本。", "推进条件": "重新立项前解释双倍成本下信号账户的亏损。", "依据（仓库相对路径）": "research/evidence.md"}, {"编号": "BREAK-5", "研究": "强势板块放量突破", "领域": "板块场景", "阶段": "归档", "周期": "5 日", "最近核验": "2026-11-30", "已知证据": "717 对，两年信号账户费后 −40.47%，落后同行 15.35 个百分点。", "下一步": "保留为行业热度与个股突破的失败对照。", "推进条件": "仅在有新机制与预设的独立检验期时重开。", "依据（仓库相对路径）": "research/sectors.md"}, {"编号": "PEAD-5", "研究": "盈利改善公告与小幅高开", "领域": "事件", "阶段": "归档", "周期": "5 日", "最近核验": "2026-11-30", "已知证据": "原 69 对公告开盘后五日毛差 −0.36 个百分点；小反应真实竞价账户 −1.12%。", "下一步": "保留无预告、公告时钟、竞价与可成交样本口径。", "推进条件": "新的持有期或盈利预期定义另行登记。", "依据（仓库相对路径）": "research/evidence.md"}, {"编号": "PEAD-HOLD", "研究": "盈利改善且开盘强势维持", "领域": "事件", "阶段": "观察", "周期": "5 日", "最近核验": "2026-11-30", "已知证据": "快照组费后 +7.72%；电力设备贡献 6836 元；同样强势的同行双边成交仅 8 对。", "下一步": "若立项，先登记未来四个财报季的匹配与退出规则。", "推进条件": "至少 20 个入场日、30 对双边成交，再审费后增量与集中度。", "依据（仓库相对路径）": "research/evidence.md"}, {"编号": "SECTOR-ATTR", "研究": "非银金融、公用事业、电力设备的行业归因", "领域": "板块", "阶段": "持续复核", "周期": "跨周期", "最近核验": "2026-11-30", "已知证据": "分别对应 E/P、现金流质量和公告强势维持的最大行业贡献。", "下一步": "使用各自匹配账户分解仓位差、行业贡献及去行业损益。", "推进条件": "每次新回执按本策略本金和实际持仓单独核对。", "依据（仓库相对路径）": "research/sectors.md"}, {"编号": "SECTOR-ROT", "研究": "行业相对强弱与上涨覆盖面", "领域": "板块", "阶段": "待立项", "周期": "季度", "最近核验": "2026-11-30", "已知证据": "新建议；尚无独立轮动净值或前瞻登记。", "下一步": "核验历史行业成分与权重，预先固定行业排名与最小样本。", "推进条件": "与等行业权重组合及剔除最大行业后的结果比较。", "依据（仓库相对路径）": "research/sectors.md"}, {"编号": "DCF", "研究": "反向 DCF 候选估值", "领域": "个股估值", "阶段": "试点", "周期": "候选复核", "最近核验": "2026-11-30", "已知证据": "12 家候选中 1 家做过试算；组合增量未验证。", "下一步": "补候选当时可得的估值桥接输入与压力假设。", "推进条件": "冻结原名单，同期检验加估值筛选后的增量。", "依据（仓库相对路径）": "docs/EXECUTION_PILOT.md"}, {"编号": "STYLE-EXT", "研究": "价值低波加入动量或反转", "领域": "组合", "阶段": "待立项", "周期": "短中期", "最近核验": "2026-11-30", "已知证据": "旧路线图提出 60 日跳过 5 日的动量与 5 日反转，尚无该扩展的结果回执。", "下一步": "待季度主线交付后再排优先级。", "推进条件": "分别在同一基线上只加一个信号，比较费后增量和换手。", "依据（仓库相对路径）": "docs/FACTOR_EXPERIMENTS.md"}], "docs": {"docs/EP_FORWARD.md": "# 中证 500 行业内 E/P 前瞻检验\n\n2026-11-26 上海时间 16:51 登记。六个独立纸面账户各从 100,000 元现金开始。检验的问题是，在固定行业、市值与流动性相近、执行与费用一致的条件下，优先选择盈利收益率高的公司，能否持续获得费后超额收益。[历史研究](TWO_YEAR_RESEARCH.md) · [预登记规则](../configs/market-data/ep-forward.json)\n\n## 信号、交易和漏采\n\n- 沿用历史研究 `7cebaaf` 的十个行业，各一个席位。主组合按行业内 E/P 选股，五组对照分别使用同行业内按总市值和近 20 日均成交额百分位匹配的同业。\n- 工作日 15:05 上海时间启动，按上交所日历跳过休市。收盘后采集原始行情、估值、成分公告和行业标签。到 16:00，输入及最终信号均须已实收并封存。历史补采仅可用于预热。2026-11-27 是首个允许封存的信号日，11-30 开盘是最早模拟成交时点。\n- 对照和主组合均按次一交易日开盘、整手、容量、涨跌停、停牌、滑点、佣金和税费执行。公司行动按公告条款处理。漏信号日保留现有持仓，继续计算损益。未能核对的结算列为待处理，修复后从最早缺日顺序结算。\n- 首日演练覆盖 500 只成分，收盘价跨源一致，497 只有资格参与排名，六组各生成 10 只候选。当日 16:56 才首次取得完整截面。演练与正式账本分别留存，正式样本自零开始。\n- 11-26 申万行业源返回 503，主口径使用最近的 10-22 归档。与当日东方财富一级行业逐股核对，有 495 只一致，5 只存在差异。各日分类来源和差异见成分回执。使用中的 XSHG 交易日历覆盖到 2026-12-31，跨年运行前需按正式公布的交易日历更新。\n\n## 读数与复核\n\n主指标为行业内 E/P 账户费后收益减去五个等初始资金对照的合计净值收益。按月及自登记起分别报告，同时列出双方实际股票仓位、显性费用和滑点。按持仓净损益归属行业，报告贡献最大的行业，以及扣除该行业贡献后的费后差额（按原持仓归因，不重新分配资金）。首个不完整月只报告实际观测天数和未年化收益。\n\n首次封存、首次成交、异常及月末在研究线程报告。日常运行的信号回执和六组模拟交易留在研究环境。以下命令在仓库根目录运行。\n\n```sh\n.venv/bin/python -m experiments.ep_forward_daily\n.venv/bin/python -m experiments.ep_forward_ledger status --db datasets/ep_forward/ledger.sqlite3\n.venv/bin/python -m experiments.ep_forward_report --as-of 2026-11-30\n```\n\n数据位于 `datasets/ep_forward/`。其中 `context/` 和 `market/` 留存带时间和哈希的原始资料，`snapshots/` 留存正式信号输入，`runs/` 留存操作回执，`execution/` 留存结算依据，`rehearsals/` 留存演练。正式信号与日结存在 `ledger.sqlite3`，`backups/` 按事件链标识保留本地一致性备份。日常任务发现已登记的账本缺失会停止并报告，以便恢复原账本。\n", "docs/EXECUTION_PILOT.md": "# 中证 500 执行数据试点\n\n版本 `2026-11-25-pilot-v1` 可独立恢复。原始价、估值和执行表覆盖 2023-09-07 至 2024-01-05 的 80 个交易日。前 61 日供信号预热，后 19 日用于持仓回放。此次发布是限定窗口的子版本。需要父版 1,338 个交易日的研究继续使用 `2026-11-25-v1`。[Git 清单](../configs/market-data/2026-11-25-pilot-v1.json) · [Drive 发布清单](https://drive.google.com/file/d/1-cXYMmwklXsYrGv0xPIlG6DahZHLj3m4/view)\n\n## 股票执行与数据口径\n\n逐日保留调样前后两份名单的并集，共 550 只，44,000 行。按公告在 2023-12-11 开盘切换 50 对成分。两个截面来自父版，逐日以第二个来源的成分标记交叉核对。每个交易日有 500 个不同成分，跨表主键均唯一。停牌无交易记录时，独立来源的成员标记也可能缺失。每个源文件的提交与 SHA-256、逐日覆盖和逐股缺口保存在版本中的 `reference-…-execution-audit.zip`。[证券与数据源配置](../configs/market-data/execution-pilot.json) · [调样公告报道](https://www.cnfin.com/gs-lb/detail/20231124/3970957_1.html)\n\n| 字段 | 本版口径 |\n|---|---|\n| 行情与可交易状态 | BaoStock 日分区，不复权人民币元，成交量为股、成交额为元。逐日校验 549 只股票的原始收盘。九号公司 CDR 用第二来源的原始价和正成交量确认交易。12 个停牌证券日保留原始收盘，成交量额为零。 |\n| 复权收益与价带 | 收盘价除以当日除权参考前收再减一，小数收益，使用交易所参考价精度。成交和持仓估值用未复权价。按此时期主板、风险警示、科创板和创业板规则计算上下限，按分四舍五入。窗口全部是常规价带，所有原始日内高低价均在带内。 |\n| 估值与暴露 | PE 用当日总市值除以供应商历史行的滚动净利润。12 个停牌证券日缺 PE。每个持仓输出当日市值、申万行业字段与 NAV 权重。估值和行业来自事后取得的历史版本，行业分类修订的完整时点链待补。 |\n| 公司行动 | 用参考前收变化与实施分红登记逐日对齐。两份实施公告核实到元/股及支付日。32 个现金分配缺原公告支付日，另有 3 个送转事件，逐项标记。持仓遇到此类事件，整组回放给出不可用回执。 |\n| 基准 | `benchmark.parquet` 和运行目录的 `benchmark.csv` 保留 H00905 中证 500 全收益指数同日收盘与相对上一交易日收盘的收益。股票组合从首个可执行开盘建仓，首日指数收益包含前收至开盘。 |\n\n本窗口 190 条候选记录，37 笔委托全部成交，费用 198.37 元。初始 100,000 元，期末 100,022.63 元。每日用成交数量、成交价、分项费用、分红支付和原始收盘价独立重算现金、应收款、股数及净值。专项验收还包括 688289 调出后的 200 股估值和 52.44 元分红、603816 停牌拒单、002195 涨停拒单。原有 600160 两笔固定验收的期末净值为 99,985.14 元。[专项回放](../experiments/check_execution_window.py)\n\n## 510500 与财报\n\n沿用 15:01 上海时间、2% 连续复利年利率、最长 300 秒报价年龄。固定日与盘中原始批次分别重算。2026-11-25 固定批次实收 124/124 份，52 份通过正双边过滤。12 月到期看跌/看涨两翼为 3/7 档，次年 3 月为 1/10 档。远月有效看跌档数低于 3，IV30 缺值。该次固定采集有两批原始尝试。历史 19 日窗口内，有效信号、触发和共同可调仓日均为 0。新采集入口使用 XSHG 交易日历，等待 15:01 后请求行情，启动晚于观察点 60 秒记漏采，每次不可用最多再试一批。程序为每批生成 ZIP 和 SHA-256，回执保留实际可用时间及按到期日划分的两翼。工作流在北京时间 14:35 请求 runner，GitHub 的排队延迟会记入回执。固定观察由默认分支上的工作流启动。当前锁定交易日历截至 2026-12-31，越界时报错。[采集入口](../experiments/scheduled_options.py) · [工作流](../.github/workflows/capture-510500.yml)\n\n`statement_facts` 提供净利润、经营现金流、总资产及 DCF 桥接所需的报表项目。每行记录公告、时间精度、保守可用时间、实际采集时间、修订、单位、期间口径和原报表行。仅知公告日期时，次日上海时间 00:00 生效。字段后缀区分瞬时、单季、年内累计和 TTM；本批原始流量以单季及累计披露入库。同一截止时点可从累计数推导单季和过去四季，每项结果保留带正负号的原始期间及修订号。缺期时保留缺值，全池盈利质量覆盖仍待扩充。贵州茅台 2022 年合并净利润在两次年度披露中的版本为 65,375,136,766.75 元与 65,376,039,957.88 元。这里追踪已收集的披露版本；中间公告需逐份补齐。[原始财报行与文档定位](../configs/market-data/pilot-disclosures.json)\n\n反向 DCF 针对 2023-12-08 冻结名单里的隧道股份，股价 5.40 元乘股本核对至 169.78 亿元市值。按已披露借款、债券、租赁、现金等价物、少数股东权益及单列投资，桥接至经营企业价值 343.76 亿元。9 个月收入年化，5 年核心经营利润率取同期口径。贴现率等假设是回溯敏感性分析的设定。求解器在 −50% 至 +100% 的增长搜索区间内未找到变号根。+3% 与 −3% 收入增长情景分别得到 196.73 亿元和 212.43 亿元。后者较高与增长需要再投资、收缩时模型不释放资本有关。这里覆盖 12 家候选公司中的 1 家、190 条公司/信号日中的 1 条。[情景和估算依据](../configs/market-data/pilot-dcf.json) · [三季报](https://static.cninfo.com.cn/finalpage/2023-10-28/1218181863.PDF)\n\n## 在干净目录验收\n\n使用 Python 3.12，在仓库根目录执行。恢复读取团队 Drive 文件夹，本子版本各逻辑文件均小于 10 MiB。已下载对应 Drive 对象时，也可用 `market_snapshot --archive 本地对象目录 --manifest 清单 --out 目标 --catalog`。\n\n```bash\npython -m pip install -c configs/market-data/requirements.txt -e '.[market]'\nv=2026-11-25-pilot-v1\nsnap=\"datasets/market/$v\"\nstore='research,root_folder_id=1WG-gCvQdpq17iSszhUAre3vFVK2dF_GF:'\npython -m experiments.market_store restore \"$store\" \"$snap\" --manifest \"configs/market-data/$v.json\" --catalog\npython -m experiments.check_market_replay \"$snap/market.duckdb\"\npython -m experiments.check_execution_window \"$snap\"\npython -m experiments.market_research baseline \"$snap\" --start 2023-12-11 --end 2024-01-05 --out outputs/pilot-baseline\npython -m experiments.market_research compare \"$snap\" --start 2023-12-11 --end 2024-01-05 --out outputs/pilot-compare\npython -m experiments.market_version audit-options \"$snap\"\npython -m experiments.market_statements asof \"$snap\" 600519 '2023-04-03T16:00:00+08:00' --mode public\npython -m experiments.market_statements asof \"$snap\" 600519 '2024-04-08T16:00:00+08:00' --mode public\npython -m experiments.market_statements asof \"$snap\" 600519 '2024-04-08T16:00:00+08:00' --mode public --flows\npython -m experiments.pilot_dcf \"$snap\" outputs/pilot-baseline outputs/pilot-dcf.json\n```\n\n从源重建采用配置中的三个固定 Git 提交。将它们分别克隆至本地，以下按参数顺序传入仓库目录。父目录提供原清单及继承文件，两个被完整替换的大行情、估值文件可留在冷存储。构建器对父清单做固定哈希校验，核对每一份实际使用的归档，并从 Git 对象读取源文件。重复构建时复用本次采集时间，可逐字节比较子版本清单。\n\n```bash\npython -m experiments.execution_window datasets/market/2026-11-25-v1 \\\n  \"datasets/rebuilt/$v\" /path/to/ashare-daily /path/to/stock_data /path/to/a-stock-history \\\n  --collected-at '2026-11-25T17:39:22+08:00'\ncmp \"configs/market-data/$v.json\" \"datasets/rebuilt/$v/manifest.json\"\n```\n\n发布时在独立目录回读了全部数据，另从三个固定 Git 来源重新构建出同一份清单。清单 SHA-256 为 `5aa5ebf185073c0f5dfc29e091adeead00dad08837de919acfe32988b3932811`。执行样例、固定与盘中期权审计、财报修订截面和候选 DCF 附注打包归档。[验收样例回执](https://drive.google.com/file/d/1Nfe0BwItxVYSfvbqpp-rFGBVzMZ3BPfv/view)\n", "docs/FACTOR_EXPERIMENTS.md": "# 中证 500 因子研究｜下一轮实验计划\n\n**先回答两个问题：价值＋低波的费后表现由谁贡献？在同样便宜的公司里，盈利有更多现金流支撑的公司，后续表现是否更好？** 同期积累 510500 的 IV30，用于单独检验仓位决策。反向 DCF 从少量候选的前瞻记录开始。\n\n2024-11-20 至 2026-11-19 的 485 日实验已完成，包括分行业估值对照、全池三组基线与盈利质量验证。[两年结果及复现](TWO_YEAR_RESEARCH.md)\n\n### 首轮执行结果\n\n`2026-11-25-pilot-v1` 的 61 个交易日用于信号预热，其后 19 个交易日（2023-12-11 至 2024-01-05）用于费后回放。三组共用历史成分、入池筛选、留仓规则、10 万元初始资金和次日开盘成交规则。等权指 E/P 与低波的排名分数各占一半，组合依同一规则选股。每组每日均核对了现金、应收款、股票市值及净值。510500 IV30 仓位对照在此窗口仍为 0 个有效比较日。[试点口径和恢复步骤](EXECUTION_PILOT.md)\n\n| 排序 | 19 日费后收益 | 最大回撤 | 成交笔数 | 费用（元） | 首日收盘至期末费后收益 |\n|---|---:|---:|---:|---:|---:|\n| 盈利收益率 E/P | +3.6556% | −2.4026% | 26 | 133.44 | +2.2032% |\n| 20 日低波 | −0.8207% | −3.6924% | 51 | 297.72 | −1.3397% |\n| E/P 与低波等权 | +0.0226% | −4.0632% | 37 | 198.37 | −0.5650% |\n\n中证 500 全收益指数（H00905）在对应 19 个交易日累计 −3.9308%，包含建仓首日前收至开盘的变化。最后一列统一从 12 月 11 日收盘计量，同期指数为 −5.0851%。E/P 组净赚 3,655.56 元，煤炭股 600348 贡献 1,658.92 元，银行股合计贡献 1,499.95 元。两者合占该组净利润的 86.4%。扩窗时保留原规则，同时做行业内排名对照，检验领先能否在其他时期重复。\n\n盈利质量覆盖按前一交易日 16:00 的历史成分统计。19 个信号日共 9,500 个成分证券日，其中 8,693 个可归为非金融，涉及 505 家公司。银行和非银金融占 801 个证券日，另有 6 个缺行业分类。行业标签取自快照的历史行，分类修订的完整时点链仍待补全。\n\n| 19 个信号日的非金融样本 | 公司数 | 证券日数 |\n|---|---:|---:|\n| 非金融成分股 | 505 | 8,693 |\n| 供应商历史财报行有净利润 | 498 | 8,579 |\n| 归档公告有当期经营现金流、净利润和期末资产 | 1 | 19 |\n| 可由当时已公开版本计算完整质量分数 | 0 | 0 |\n\n供应商快照缺少所需的现金流、总资产绝对额与完整修订历史。唯一部分覆盖的隧道股份已有 2023 年前三季度累计流量及期末资产。按本次累计数算法，还需要 2022 年前三季度和 2022 年全年两项累计流量，以及 2022 年三季度末总资产。先补齐这一例，核对两项 TTM 与平均资产，再按预先冻结的非金融名单分行业扩面。全 80 日的 36,445 个非金融证券日同样无完整分数，当前无法估计质量因子的预测能力或费后贡献。\n\n#### 复现两项研究\n\n恢复试点快照后，从仓库根目录运行以下命令，首次复现可用下列新目录。三个排序共用同一份冻结配置，输出各自的候选、订单、逐日净值和对账表。汇总程序另外生成逐股、逐行业损益和持仓重合度。财报覆盖程序输出全窗口的逐证券日记录和 19 个信号日的按日、按行业汇总。\n\n```bash\npilot=datasets/market/2026-11-25-pilot-v1\nfor ranking in value lowvol value_lowvol\ndo\n  python -m experiments.market_research baseline \"$pilot\" --ranking \"$ranking\" \\\n    --start 2023-12-11 --end 2024-01-05 --out \"outputs/ranking-replay/$ranking\"\ndone\npython -m experiments.summarize_ranking_comparison outputs/ranking-replay\npython -m experiments.quality_coverage \"$pilot\" outputs/quality-replay\n```\n\n## 共同对照\n\n沿用 11 月 25 日冻结的基线。股票池取当日中证 500 成分，按正盈利 E/P 和过去 20 个交易日复权收益的低波分数等权排名。沿用 61 日历史、20 日均成交额 3,000 万元、ST 与交易状态过滤，目标 10 只，原候选仍在前 20 名时优先保留。起始资金 10 万元，16:00 信号截止，下一交易日开盘按相同费用、整手与成交容量约束执行。[完整配置](../configs/market-data/value-lowvol-iv30.json) · [候选与成交实现](../experiments/market_research.py)\n\n每个对照固定股票池、共同可评分样本、日期、调仓节奏、资金和费用。单列全样本结果及因缺值被排除的比例。预测层看逐日 Rank IC（因子排序与未来收益排序的相关性）、分组收益和年度稳定性；组合层看费后超额、最大回撤、换手、费用、实际仓位和拒单。费后超额统一与同日期的中证 500 全收益基准比较。\n\n## 第一轮：用真实成交约束拆解已有因子\n\n| 实验 | 对照设计 | 看完结果要作的决定 |\n|---|---|---|\n| 1. 复现并拆解价值＋低波 | 用同一执行面板分别跑 E/P、20 日低波、二者等权。核对组合实际买到了哪些股票，按年度、行业和市值分层看贡献。 | 若优势集中在单一年份或一次行业押注，先解释暴露。基线能逐日对账后，再认定后续实验的增量。 |\n| 2. 动量与反转分别能增加多少信息 | 在基线上分别加入 60 日跳过最近 5 日的动量、5 日反转。建议首轮把基线分数和新增因子分别转成截面百分位，按预先固定的同一权重混合，例如 2:1。两次实验各只加一个因子。 | 比较新增排序信息、持仓重合、换手及费后指标。若毛收益改善被交易成本吃掉，记录原因并结束该规格。 |\n| 3. 盈利质量能否改善便宜股筛选 | 先做非金融公司。以过去四季经营现金流减同期净利润，再除以期初、期末平均总资产，高值排前。先在相近 E/P 的股票中分组，再在同一批有完整财报的股票上比较原基线与加入质量分数的组合。 | 检查效应能否跨年度、行业重复，费后贡献能否保留。同时列出剔除金融股和财报缺失造成的覆盖损失，再决定是否扩大全池。 |\n\n**首份交付**是实验 1 的逐日对账和三组费后对照。执行表可用后，也可同步准备实验 2 的价格窗口。**首个新因子选实验 3**，待历史公告与修订通过验收后开始。建议首轮以次日开盘起未来 5 个交易日的收益做主排序标签，20 日作持有期敏感性检查；多日标签重叠时使用不重叠子样本或按时间分块估计不确定性。\n\n## 两项并行研究\n\n### 4. 510500 IV30 能否改善仓位决策\n\n固定选股名单、调仓日和费用，沿用三组：原目标仓位、固定 95% 目标仓位、IV30 达到此前 252 个交易日第 80 百分位时将原目标乘以 0.75。阈值至少需要此前 126 个有效固定时点观测。开始比较后，遇到中间缺值时三组共同持有并继续估值。[冻结规则](../configs/market-data/value-lowvol-iv30.json) · [共同日期处理](../experiments/market_research.py)\n\n先报告有效日、触发日和实际平均仓位，再比较费后收益与回撤。如果动态组的平均仓位明显低于固定 95% 组，另作匹配平均仓位的归因分析，判断改善有多少来自择时。当前可开展的工作是采集与质量监控。\n\n### 5. 反向 DCF 能否改善候选取舍\n\n先在冻结名单中按预先约定的顺序选取少量经营现金流可解释的非金融公司。每次在决策日前记录股价隐含的收入增速、由独立经营证据支持的可实现增速和压力情景，同时记录折现率、利润率或再投资假设改变时结论是否翻转。保存原名单及其哈希，也保留缺资料、无解、多解的案例。[候选附注接口](../experiments/shortlist_dcf.py)\n\n第一阶段只记录 DCF 会改变哪些取舍。事前写明判断、替补或留现金规则、比较期限，再跟踪原名单与模拟调整名单的费后差异，同时对照后续披露的经营结果。若判断对小幅假设变化敏感或可覆盖公司太少，继续用作个案研究。\n\n## 从历史回放到前瞻验证\n\n- **模型顺序**：先跑固定等权排名。等出现可重复的新增信息，再用同一输入和持有期比较等权与正则化线性模型。按时间滚动训练，选参只使用当时的训练和验证数据。\n- **容量复核**：基线可成交后，按原协议在 10 万、30 万、50 万元三档使用同一成交参与率，检查实际成交比例、流动性拒单、换手、费用和预计退出天数。[容量实验协议](../experiments/legacy_pilot/risk_expectations_protocol_v1.json)\n- **保留或停止的依据**：实验开始前冻结方向、参数、窗口、主指标和比较组，并登记失败结果。2022–2026 年已看过的历史用于回放；新实验各自冻结后才开始累计前瞻证据。首轮报告逐项给出「进入前瞻验证／继续补数据／停止」及原因，附数据版本、配置、回执、对照表与持仓明细。[实验记录约定](RESEARCH.md)\n", "docs/QUALITY_TWO_YEAR.md": "# 两年盈利质量历史回放\n\n从 2024-11-20 至 2026-11-19 的 485 个交易日，非金融正盈利股票已有 184,115 个证券日可重建一份账龄不超过 550 天的质量分数，占共同入选条件下 195,350 个证券日的 94.25%。公司日的报告期末至信号日中位间隔为 439 天。当前供应商版本全部依赖可用的最新一期、账龄上限 190 天时，覆盖降至 56,059 个证券日，148 个信号日有候选，首次为 2026-04-13。\n\n## 同一股票池的费后比较\n\n价值分数取正盈利 E/P，质量分数取（TTM 合并经营现金流净额减 TTM 合并净利润）除以过去四个季度期初、期末总资产的均值。两项均按当日截面排名，组合混合比例为价值 2、质量 1。沿用 10 万元、10 只股票、次日开盘等试点配置。下表为账龄上限 550 天的两年累计结果。\n\n| 选股范围 | E/P | E/P 加质量 | 增量 |\n|---|---:|---:|---:|\n| 全部共同合格样本 | +11.72% | +49.76% | +38.03 个百分点 |\n| 固定行业名额，在各行业当日最便宜三分之一中选股 | +26.12% | +32.09% | +5.96 个百分点 |\n\n固定行业方案从首个信号日非金融正盈利公司行业分布分配席位，十个行业各一席。两组全期日均目标占用均为 9.99 席。价值组的 E/P 分位平均 86.32%，加质量组为 83.83%。后者费用 4,463.72 元、模型滑点 3,379 元，前者分别为 3,495.52 元及 2,031 元。按 10 万元本金计，固定行业方案的增量利润为 5,964.98 元，其中公用事业贡献 7,995.10 元。扣除该行业已实现及盯市损益、空余资金留现金的归因差为 −2.03 个百分点。2025 年的固定行业增量为 −8.02 个百分点，2026 年截至 11 月 19 日为 +9.58 个百分点。\n\n最新财报的 190 天规格有 337 个信号日全池为空。其固定行业组两年累计收益从 −15.33% 提高到 −1.39%，有效持仓集中于 2026 年，无法据此判断 2025 年适用性。两种规格共八个组合都通过严格的逐日账本核对，实际持仓公司行动只涉及已知支付日的现金分红。持仓未触发零碎股折现和陈旧估值。\n\n## 同行业、相近估值的预测能力\n\n每日在同一行业内按 E/P 三等分；对至少六只质量可评分股票的格子，比较质量最高和最低三分之一。组别由信号日信息确定，标签从次日开盘至其后第 5 或第 20 个交易日开盘，格子等权。计算的是毛收益差，标签使用除权参考价，缺少可交易进出价格的证券日剔除。跨日不确定性取 40 日循环分块、2,000 次重采样。账龄上限 550 天时，5 日高减低平均 **+0.036%**（477 个信号日，95% 区间 −0.122% 至 +0.194%）；20 日平均 **−0.051%**（462 日，−0.754% 至 +0.630%）。两年全池组合差异还包含行业与持仓结构的影响。\n\n## 数据边界和复现\n\n三张合并财报取自东方财富数据中心的 `RPT_F10_FINANCE_GINCOME`、`GCASHFLOW` 和 `GBALANCE` 同系列报表。快照包含过去 687 只成分公司的 35,586 行人民币报表记录。从年内累计值推算 TTM 时，逐个组成字段检查来源标记的公告和更新时间，以两者较晚者的次日生效。最新供应商行可能已覆盖早期版本，收集时间是 2026-11-26。迟到的版本和过期报告影响可评分样本。使用巨潮原件交叉核对 24 家公司的 219 个财务字段，其中 40 个最新供应商值与原件当期值的差额超过原披露精度。并表口径变化仍可能影响跨期质量分数，逐笔对账在 `issuer-crosscheck.csv`。\n\n两个脚本分别缓存逐次数据请求与输入哈希，并将覆盖、逐日信号、组合流水、行业损益和分组收益写入输出目录。从仓库根目录运行以下命令。\n\n```bash\npython -m experiments.two_year_statements datasets/market/2026-11-25-v1 datasets/two_year\npython -m experiments.two_year_quality datasets/two_year outputs/two-year-quality\n```\n\n[冻结配置](../configs/market-data/quality-two-year.json) · [逐季原件清单](../configs/market-data/quality-2023q3-filings.json) · [回放与分组计算](../experiments/two_year_quality.py)\n", "docs/TWO_YEAR_RESEARCH.md": "# 中证 500 两年因子验证\n\n2024-11-20 至 2026-11-19 共 485 个交易日。首个信号取 2024-11-19 收盘。E/P（正盈利收益率）通过了本轮同行业对照，建议冻结规格，开始跟踪未来新信号。盈利质量的收益增量依赖公用事业与财报可用口径，建议保留研究权重。\n\n## 主要结果\n\n| 历史组合 | 两年累计费后收益 | 最大回撤 |\n|---|---:|---:|\n| 行业内 E/P，首日固定十个行业名额 | +28.09% | −18.51% |\n| 同行业、相近市值和流动性的五组对照 | 平均 +9.82% | 各组 −19.40% 至 −27.98% |\n| 全池 E/P | +17.86% | −15.39% |\n| 全池 20 日低波 | −4.19% | −21.02% |\n| 全池 E/P 与低波排名等权 | +24.58% | −11.96% |\n| 中证 500 全收益指数 H00905 | +8.34% | — |\n\n主比较预先固定十个行业各一个席位。每只高 E/P 股票在同行业按总市值与近 20 日平均成交额的截面百分位匹配最近的五个同业，组成五个有各自账本的对照。原始数据来自历史供应商版本。每组从 10 万元开始，收盘生成信号，下一交易日开盘交易，按 100 股整手、前一日成交量 1% 容量、滑点、最低佣金、过户费与卖出印花税模拟。指数首日收益包含前收至开盘，组合从开盘开始建仓。改用首个收盘至期末同一计量起点，行业内 E/P 为 +26.76%，指数为 +7.34%。[选股规则](../configs/market-data/ranking-two-year.json) · [费用与持仓参数](../configs/market-data/value-lowvol-iv30.json)\n\nE/P 比匹配均值多赚 18.27 个百分点。前一年多赚 11.75 个百分点，后一年 E/P 自身亏损 3.80%，对照亏损 9.53%。9 个日历季度中 6 个领先，两端为不完整季度。十个行业无银行或煤炭席位。非银金融贡献最多，按已实现交易去掉该行业损益，剩余行业合计仍领先 7.54 个百分点。把本金升至 30 万、50 万元重新撮合，差额分别为 18.84、17.96 个百分点，50 万元时实际股票仓位差缩小至 0.90 个百分点。\n\n在全部合格股票中检验行业内部排序，5 日和 20 日平均 Rank IC 分别为 0.037、0.056。用 20 个交易日为块做 5,000 次配对重抽，行业内 E/P 相对五个等初始资本对照组合的日均对数收益差为 +3.17 基点，95% 区间为 −2.37 至 +8.72 基点。配对组共享股票及行情，两年只有一条市场路径。前瞻检验应沿用同一比较规则并单列各行业贡献。\n\n## 盈利质量\n\n在相同非金融样本上比较 E/P 与「2 份 E/P 排名、1 份质量排名」。质量分数是过去四季经营现金流减同期合并净利润，除以期初、期末平均总资产。能覆盖两年的版本允许使用距期末不超过 550 天的财报，已用信号中位账龄为 439 天。若要求最新一期且账龄不超过 190 天，485 个信号日仅 148 日有分数，143 日有至少 10 只。\n\n| 两年可评分共同样本 | E/P | E/P 加质量 | 费后增量 |\n|---|---:|---:|---:|\n| 直接在全体候选中选股 | +11.72% | +49.76% | +38.03 个百分点 |\n| 固定行业名额，在各行业最便宜三分之一中选股 | +26.12% | +32.09% | +5.96 个百分点 |\n\n以上差额按未四舍五入的净值计算。限制行业与估值后，10 万元组合的增量为 5,964.98 元，其中公用事业贡献 7,995.10 元。按原持仓扣除该行业损益后，差额变为 −2.03 个百分点。高质量组相对低质量组的未来 5 日平均收益差为 +0.036%，20 日为 −0.051%，两个分块区间均覆盖零。近期财报覆盖不足与行业集中是暂缓提高权重的直接原因。[两年质量覆盖、版本审计及分组检验](QUALITY_TWO_YEAR.md)\n\n试点另取回 30 家公司共 91 份公告，核验合并报表和修订，20 家可在历史试点按一致口径计算。隧道股份 2023Q3 追溯并表，无法直接把旧报表拼成可比分数；其 2022 年度同份年报分数为 0.54692%。南玻 A 的 2023Q3 分数为 0.4541%。[逐项计算和原公告页码](QUALITY_FILING_PILOT.md)\n\n## 样本与回放核对\n\n- 已校验 485 × 500 个成分证券日的行情、E/P、行业及总市值。纳入预热期时共有 557 日。中航电测换码跨日持仓连续；德邦股份缺失 PE 的成员日以当时已披露利润及当日市值重建。\n- 用三次各 50 对正式调样公告修正了 33 个交易日的月末生效偏差，共替换 1,650 个成分证券日。申万行业按历史变动记录，行业归档截至 2026-10-22，之后沿用最后已知分类；截在 10-23 收盘时主组合领先 15.87 个百分点。\n- 42 个估值、低波及敏感性组合共 20,370 个组合日对账到分，包括实际持仓涉及的 227 个现金分红证券日及 2 个送转证券日。使用税前每股分配。机构持仓或个人持有期的股息税差异需另行建模。\n- 财报供应商的历史版本会被覆盖。每个输入只从其公告日、更新日两者较晚者的次日使用。交叉核对 24 家公司 219 个供应商字段，有 40 个与选定原公告值的差异超过原披露精度。两年结果属于历史重建，读数应结合公告原件试点判断。\n\n## 复现\n\n使用项目的市场依赖，复核公告附件还需 Poppler 的 pdftotext，以及 Python 的 xlrd 与 openpyxl。先按研究说明恢复父快照。行情源固定为 Git 仓库 yangyangzhao0211/ashare-daily 的提交 0025c1e4f94b3603f1ba763d06ee1462595cc3f6。把行情仓库的本地路径传给报价脚本。[父快照说明](MARKET_RESEARCH.md) · [行情上游版本](https://github.com/yangyangzhao0211/ashare-daily/tree/0025c1e4f94b3603f1ba763d06ee1462595cc3f6)\n\n```bash\nparent=datasets/market/2026-11-25-v1\nsource=datasets/two_year\npython -m experiments.two_year_quotes /path/to/ashare-daily \"$parent\" \"$source\"\npython -m experiments.two_year_membership \"$parent\" \"$source\"\npython -m experiments.two_year_sectors \"$parent\" \"$source\"\npython -m experiments.deppon_valuation \"$parent\" \"$source\"\npython -m experiments.two_year_actions \"$parent\" \"$source\"\npython -m experiments.two_year_panel \"$parent\" \"$source\"\npython -m experiments.two_year_statements \"$parent\" \"$source\"\npython -m experiments.two_year_rankings \"$source/panel.parquet\" \"$source/benchmark.parquet\" outputs/replay-two-year/rankings --mode strict\npython -m experiments.two_year_sensitivity \"$source/panel.parquet\" \"$source/benchmark.parquet\" outputs/replay-two-year/rankings outputs/replay-two-year/sensitivity\npython -m experiments.two_year_inference \"$source/panel.parquet\" outputs/replay-two-year/rankings\npython -m experiments.two_year_quality \"$source\" outputs/replay-two-year/quality\n```\n\n本次回放的输入输出指纹见[版本回执](../configs/market-data/two-year-research-receipt.json)。原始响应缓存保存在 datasets/two_year；供应商此后更新同一历史记录时，用当次缓存和指纹复验。主运行明细在 outputs/two-year-final，质量明细在 outputs/two-year-quality。\n", "research/evidence.md": "# 研究证据索引\n\n[返回工作台](README.md) · [研究台账](studies.csv)\n\n### E/P、低波与质量\n\n历史窗口为 2024-11-20 至 2026-11-19，共 485 个交易日。行业内 E/P 两年费后 +28.09%，五组匹配同业平均 +9.82%，差 +18.27 个百分点。全池 E/P、20 日低波、二者排名等权分别为 +17.86%、−4.19%、+24.58%。历史匹配账户的日均对数收益差分块区间跨零。质量组固定行业后的增量 +5.96 个百分点，扣除公用事业后为 −2.03 个百分点。[两年报告](../docs/TWO_YEAR_RESEARCH.md) · [质量覆盖审计](../docs/QUALITY_TWO_YEAR.md)\n\n正式 E/P 账本截至 2026-11-30 上海收盘前只有 11-27 的封存事件；500 只成分中 498 只合资格。主组合与五个对照均已选出候选，已结算日数为零。11-30 是首个可能产生模拟成交的交易日，当时尚无日结收益。研究环境的首份回执为 `datasets/ep_forward/runs/2026-11-27/152132778345-run.json`。后续复核使用原账本。[前瞻规则及月报命令](../docs/EP_FORWARD.md)\n\n### 短期场景与盈利公告\n\n以下为同一两年行情窗口的历史模拟摘要。各实验的资金均为独立账户，表内「百分点」表示对应账户收益之差。\n\n| 研究 | 已核结果 | 局限或决策 |\n|---|---|---|\n| 2 日恐慌放量反转 | 371 对，信号账户 +2.02%，对照 −0.80%，费后差 +2.82 个百分点。双倍成本后信号账户 −5.07%，差收窄至 +0.27 个百分点。 | 第二时段落后对照 0.56 个百分点。保留成本敏感性记录。 |\n| 5 日板块强势突破 | 717 对，信号账户 −40.47%，对照 −25.12%，差 −15.35 个百分点。 | 两个时段均落后；归档本规格。 |\n| 首次盈利改善公告 | 无已知定量预告的改善与中性公告配对，69 对开盘前平均相对跳空 +1.35 个百分点，开盘后五日毛差 −0.36 个百分点。 | 跟踪公告时钟；已预告后再超预期的可配对事件不足。 |\n| 小幅高开后买入 | 864 个正向候选中，严格竞价可分组 422 个、覆盖 52 个事件日。小反应组的独立账户费后 −1.12%；更长时段的开盘快照组为 −2.55%。 | 当时相对行业上涨 0 至不足 1 个百分点即买的规则归档。 |\n| 竞价强且 09:35 维持 | 初始相对行业至少 +2 个百分点且 09:35 守住强度。快照组合 130 个候选、70 笔买入，累计费后 +7.72%。同日同行且同样走强的普通股只配成 15 对，两边均成交的 8 对中，公告股合计落后 1,653 元。 | 属于事后探索。若另立前瞻，建议固定四个财报季并登记成交机会和同行对照。 |\n\n研究环境中可按下列相对路径核验原始汇总。Git 分支保存可读摘要与来源指纹，完整行情和逐笔账本留在原研究目录。\n\n| 证据 | 研究环境中的文件 |\n|---|---|\n| 两个场景的普通与双倍成本 | `outputs/scenario-factors-20261128/{base,double-cost}/results.json` |\n| 首次盈利消息 | `outputs/pead-first-news-20261128/README.md` |\n| 竞价覆盖与小反应账户 | `outputs/pead-intraday-20261128/results/coverage.csv`、`execution/standalone-auction/summary.csv`（相对同一实验目录） |\n| 同样走强的无公告同行对照 | `outputs/pead-intraday-20261128/results/momentum-peer-snapshot/diagnostic-summary.csv` |\n| 最大行业及公告月份 | `outputs/pead-intraday-20261128/results/confirm-snapshot/ordinary-peer/hold_concentration.csv` |\n\n[本次核对文件的 SHA-256](sources.sha256)\n\n### 风险覆盖与估值工具\n\n510500 IV30 工作流已有运行记录。2026-11-25 固定时点批次因远月看跌翼报价不足而缺值，19 日试点有 0 个有效比较日。计算仓位分位数至少需要此前 126 个有效固定时点观测；任务运行成功与当日 IV30 可计算分别核验。反向 DCF 已在 12 家候选中的 1 家做过桥接试算，尚无组合增量检验。[IV30 与 DCF 试点](../docs/EXECUTION_PILOT.md) · [期权采集记录](https://github.com/Guts-Blood/quant/actions/workflows/capture-510500.yml)\n", "research/quarterly.md": "# 三个月持仓组合\n\n[返回工作台](README.md) · [查看最新阶段与待办](studies.csv)\n\n**要回答的问题**是盈利预测上修能否给行业内中期动量带来额外的费后收益，以及现金流质量过滤是否值得增加。以下为研究设计。到 2026-11-30 收盘前，分支里尚无这一组 63 日组合的运行回执。\n\n| 顺序 | 如何选股 | 首个交付 | 据什么推进 |\n|---|---|---|---|\n| A 行业内动量 | 每月末用约 126 至 21 个交易日前的价格区间计算收益，在当时同行业内排序。 | 同期成分、历史行业、退市与公司行动覆盖表；随后交付 A 的月度候选、成交、净值和回撤。 | 先确认排名只用决策时点可得输入、每一批持仓的费用和净值能对账。 |\n| B 盈利预测上修 | 对同一分析师、公司和目标财年比较最近 60 个交易日的预测。记录上调、下调、更新人数与幅度。 | 带原发布日期、预测值、版本、分析师和财年标识的样例，以及按月、按行业的覆盖表。 | 能复原历史版本后冻结最低覆盖门槛并跑 B。财年切换、分析师进出不能产生虚假上修。 |\n| C 动量＋上修 | 在共同可评分池内，将 A、B 的行业内百分位各赋 50% 权重。 | 对同日期和同可评分池重跑 A、B，与 C 成对比较。 | 主要看 C 减 A 的留出期费后增量，另看 C 减 B、双倍成本及行业归因。若新增信息消失，保留较简单的模型。 |\n| D 现金流质量过滤 | 在 C 的非金融可评分样本中，过滤同行业应计项最高的 20%。应计项取过去四季净利润减经营现金流，再除以平均总资产。 | 同一非金融样本的 C 和 D 组合，披露缺失财报数量与账龄。 | 比较收益、回撤和换手；逐个剔除最大贡献行业和月份，检查改善是否集中。 |\n\n**共同执行。** 中证 500 当期成分，收盘生成信号、次日开盘按费用和容量撮合；本金分三份，每月轮换一份，目标持仓约 63 个交易日。冻结首版配置时写清三个月到期与交易日错位、行业权重、持股数、缺值及拒单处理。E/P 是单列的既有参照。\n\n**共同评估。** 先看 21、42、63 日收益路径，再看整笔资金费后收益、相对中证 500 全收益指数的超额、信息比率、最大回撤、换手和实际仓位。报告相对 E/P 的收益相关性和共同回撤。现有已核行情窗口有 485 个交易日，仅约八段互不重叠的季度样本。争取补足 8–10 年历史，登记已看过的时段，把未用于选择模型的连续时期留作检验。\n\n**旧动量规格单独留档。** 旧路线图还提过 60 日跳过最近 5 日的动量及 5 日反转。季度 A 用的是另一信号窗口；旧示例配置和已完成的两日反转均不能计作 A 的回测。[旧实验计划](../docs/FACTOR_EXPERIMENTS.md)\n", "research/sectors.md": "# 板块研究\n\n[返回工作台](README.md) · [查看研究台账](studies.csv)\n\n### 三个需要在组合层回答的问题\n\n| 板块 | 已看到的现象 | 下次复核 |\n|---|---|---|\n| 非银金融 | 两年行业内 E/P 相对匹配均值领先 18.27 个百分点。非银金融贡献最多，静态扣除后仍领先 7.54 个百分点。 | 在 E/P 前瞻月报列出行业净损益、实际仓位、对照和去掉最大行业后的收益差。 |\n| 公用事业 | 固定行业名额后，历史 E/P 加质量较 E/P 多赚 5.96 个百分点。扣掉公用事业贡献后为 −2.03 个百分点。 | 在新鲜财报共同样本复核；季度 D 与 C 的比较使用同一非金融股票池。 |\n| 电力设备 | 盈利公告「强势维持」快照账户总净利 7,716 元，电力设备贡献 6,836 元。剔除后余 880 元；双倍成本下剔除后亏 553 元。 | 同日、同行、同样走强的无公告股票作对照，单列双边都成交的损益。 |\n\n剔除行业采用原持仓的静态归因，资金不重新配置。三行来自不同策略与账户，其贡献不宜合计。[E/P 与质量的两年报告](../docs/TWO_YEAR_RESEARCH.md) · [事件与场景研究证据](evidence.md)\n\n### 行业走强时买突破股\n\n已有 5 日场景回测要求行业近 5 日收益中位数至少 2%、至少 60% 成分股上涨，再选成交额放大且突破 20 日收盘高点的股票。717 对候选中，策略账户两年费后 −40.47%，同样放量却未突破的同行对照 −25.12%。按当前规格归档。[回测摘要](evidence.md)\n\n### 行业轮动提案\n\n**待立项。** 可以单独检验「近一季相对收益强、上涨覆盖面广的行业，下季是否继续领先」。先用历史上当时可见的行业成分构建行业组合，核验行业变更、权重和小行业样本数，再冻结排名与调仓规则。对照采用相同成分、相同费用和执行时点的等行业权重组合，另外报告剔除最大贡献行业后的差额。季度 A 在行业内部选股，行业轮动则直接改动板块权重，两笔账分开评价。\n"}}</script>
+<script type="application/json" id="saved">{}</script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const model = JSON.parse($("dataset").textContent),
+  rows = model.rows;
+const embedded = JSON.parse($("saved").textContent);
+const original = document.documentElement.cloneNode(true);
+const sourceKey = "依据（仓库相对路径）";
+const storageKey = "FactorLab:workbench:v1:" + location.pathname;
+let personal = embedded,
+  durable = true;
+try {
+  const v = localStorage.getItem(storageKey);
+  if (v) personal = JSON.parse(v);
+} catch {
+  durable = false;
+}
+if (!personal || typeof personal !== "object" || Array.isArray(personal))
+  personal = {};
+const sectors = {
+  非银金融: ["EP-FWD", "SECTOR-ATTR"],
+  公用事业: ["QUALITY", "SECTOR-ATTR"],
+  电力设备: ["PEAD-HOLD", "SECTOR-ATTR"],
+};
+const sectorStudies = new Set([
+  "BREAK-5",
+  "SECTOR-ROT",
+  ...Object.values(sectors).flat(),
+]);
+const views = [
+  ["all", "全部研究", () => true],
+  ["quarter", "季度组合", (r) => /^Q-[ABCD]$/.test(r["编号"])],
+  ["sectors", "板块研究", (r) => sectorStudies.has(r["编号"])],
+  ["saved", "我的关注", (r) => Boolean(personal[r["编号"]]?.star)],
+];
+let view = "all",
+  selected = rows[0]["编号"],
+  timer;
+const node = (tag, text, cls) => {
+  const e = document.createElement(tag);
+  if (text !== undefined) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+};
+function button(text, action, cls) {
+  const b = node("button", text, cls);
+  b.onclick = action;
+  return b;
+}
+function note(msg) {
+  $("notice").textContent = msg;
+  clearTimeout(timer);
+  timer = setTimeout(() => ($("notice").textContent = ""), 2600);
+}
+function remember() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(personal));
+    durable = true;
+  } catch {
+    durable = false;
+  }
+}
+function configureSelect(id, title, options) {
+  const select = $(id);
+  select.add(new Option(title, ""));
+  for (const v of options) select.add(new Option(v, v));
+  select.onchange = render;
+}
+function badge(value) {
+  const cls = ["前瞻运行", "持续复核", "采集核验"].includes(value)
+    ? "b-live"
+    : value.startsWith("待")
+      ? "b-wait"
+      : value === "归档"
+        ? "b-stop"
+        : "";
+  return node("span", value, "badge " + cls);
+}
+function filterRows(def) {
+  const terms = $("query")
+    .value.toLocaleLowerCase()
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  return rows.filter(
+    (r) =>
+      def[2](r) &&
+      (!$("stage").value || r["阶段"] === $("stage").value) &&
+      (!$("period").value || r["周期"] === $("period").value) &&
+      (!$("sector").value || sectors[$("sector").value].includes(r["编号"])) &&
+      terms.every((t) =>
+        [
+          ...Object.values(r),
+          ...Object.keys(sectors).filter((s) => sectors[s].includes(r["编号"])),
+        ]
+          .join(" ")
+          .toLocaleLowerCase()
+          .includes(t),
+      ),
+  );
+}
+function clearFilters() {
+  for (const id of ["query", "stage", "period", "sector"]) $(id).value = "";
+}
+function switchView(id) {
+  view = id;
+  clearFilters();
+  render();
+}
+function renderViews() {
+  const group = $("views");
+  group.replaceChildren();
+  for (const def of views) {
+    const b = button("", () => switchView(def[0]), "view");
+    b.append(
+      node("span", def[1]),
+      node("b", String(rows.filter(def[2]).length).padStart(2, "0")),
+    );
+    b.setAttribute("aria-pressed", String(view === def[0]));
+    group.append(b);
+  }
+}
+function drawDetail(r) {
+  const d = $("detail");
+  d.replaceChildren();
+  if (!r) {
+    d.append(node("p", "请调整筛选条件，或从全部研究中关注项目。", "empty"));
+    return;
+  }
+  const id = r["编号"],
+    p = personal[id] || {},
+    top = node("div", undefined, "detailtop");
+  const bookmark = button(
+    p.star ? "★ 已关注" : "☆ 关注",
+    () => {
+      personal[id] = { ...personal[id], star: !personal[id]?.star };
+      remember();
+      render();
+      note(durable ? "关注列表已更新" : "已更新；下载工作台可保留关注");
+    },
+    "fav",
+  );
+  bookmark.setAttribute("aria-pressed", String(Boolean(p.star)));
+  top.append(node("span", id, "code"), bookmark);
+  d.append(top, node("h2", r["研究"]));
+  const meta = node("div", undefined, "meta");
+  meta.append(
+    badge(r["阶段"]),
+    document.createTextNode(
+      "　" + r["领域"] + " · " + r["周期"] + "　｜　核验 " + r["最近核验"],
+    ),
+  );
+  d.append(meta);
+  for (const [field, cls] of [
+    ["下一步", "next"],
+    ["已知证据", "block"],
+    ["推进条件", "block"],
+  ]) {
+    const part = node("div", undefined, cls);
+    part.append(node("h3", field), node("p", r[field]));
+    d.append(part);
+  }
+  d.append(button("查看研究依据 ↗", () => openDoc(r[sourceKey]), "source"));
+  const section = node("div", undefined, "notes"),
+    label = node("label", "我的研究笔记");
+  label.htmlFor = "comment";
+  const input = node("textarea");
+  input.id = "comment";
+  input.maxLength = 4000;
+  input.placeholder = "记录待核验的数据、问题或决策…";
+  input.value = typeof p.note === "string" ? p.note : "";
+  const hint = node(
+    "span",
+    durable
+      ? "笔记保存在此浏览器。下载工作台可带走笔记。"
+      : "当前浏览器限制保存。下载工作台可带走笔记。",
+    "minor",
+  );
+  input.oninput = () => {
+    personal[id] = { ...personal[id], note: input.value };
+    remember();
+    hint.textContent = durable
+      ? "已保存到此浏览器 · 下载可带走笔记"
+      : "已暂存 · 下载工作台可带走笔记";
+  };
+  section.append(label, input, hint);
+  d.append(section);
+}
+function render() {
+  renderViews();
+  const def = views.find((d) => d[0] === view),
+    list = filterRows(def);
+  if (!list.some((r) => r["编号"] === selected))
+    selected = list[0]?.["编号"] || "";
+  $("count").textContent = list.length + " 项";
+  const parent = $("rows");
+  parent.replaceChildren();
+  for (const r of list) {
+    const id = r["编号"];
+    const b = button(
+      "",
+      () => {
+        selected = id;
+        render();
+        if (matchMedia("(max-width:650px)").matches) {
+          $("detail").focus({ preventScroll: true });
+          $("detail").scrollIntoView({ block: "start" });
+        }
+      },
+      "row",
+    );
+    b.setAttribute("aria-pressed", String(id === selected));
+    const t = node("div", undefined, "rowtop");
+    t.append(
+      node("span", id + (personal[id]?.star ? " ★" : ""), "code"),
+      badge(r["阶段"]),
+    );
+    b.append(
+      t,
+      node("strong", r["研究"]),
+      node("span", r["领域"] + " · " + r["周期"], "minor"),
+    );
+    parent.append(b);
+  }
+  if (!list.length)
+    parent.append(
+      node(
+        "p",
+        view === "saved"
+          ? "当前视图没有匹配的关注项目。"
+          : "没有符合条件的研究。",
+        "empty",
+      ),
+    );
+  const c = $("context");
+  c.replaceChildren();
+  c.hidden = !["quarter", "sectors"].includes(view);
+  if (!c.hidden) {
+    const quarter = view === "quarter";
+    c.append(
+      document.createTextNode(quarter ? "季度组合 · " : "板块研究 · "),
+      button(
+        quarter
+          ? "查看 A–D 的共同执行与评估口径"
+          : "查看行业贡献、剔除结果与轮动提案",
+        () =>
+          openDoc(quarter ? "research/quarterly.md" : "research/sectors.md"),
+      ),
+    );
+  }
+  drawDetail(list.find((r) => r["编号"] === selected));
+}
+function openDoc(path) {
+  const body = $("doc");
+  body.replaceChildren(node("p", path, "code"));
+  const lines = model.docs[path].split("\n");
+  let table = null,
+    fence = null;
+  const clean = (s) =>
+    s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*|\x60/g, "");
+  for (const line of lines) {
+    if (/^\x60{3}/.test(line)) {
+      if (fence) {
+        fence = null;
+      } else {
+        fence = node("pre", "");
+        body.append(fence);
+      }
+      continue;
+    }
+    if (fence) {
+      fence.textContent += line + "\n";
+      continue;
+    }
+    if (line.startsWith("|")) {
+      if (/^\|[ :|-]+\|$/.test(line)) continue;
+      const head = !table;
+      if (!table) {
+        table = node("table");
+        const w = node("div", undefined, "tablewrap");
+        w.append(table);
+        body.append(w);
+      }
+      const tr = node("tr");
+      for (const cell of line.replace(/^\||\|$/g, "").split("|"))
+        tr.append(node(head ? "th" : "td", clean(cell.trim())));
+      table.append(tr);
+      continue;
+    }
+    table = null;
+    if (!line.trim()) continue;
+    const h = /^(#+)\s+(.*)/.exec(line);
+    body.append(
+      node(h ? (h[1].length === 1 ? "h2" : "h3") : "p", clean(h ? h[2] : line)),
+    );
+  }
+  $("dialog").showModal();
+  $("dialog").scrollTop = 0;
+}
+$("close").onclick = () => $("dialog").close();
+$("dialog").onclick = (e) => {
+  if (e.target === $("dialog")) {
+    const b = $("dialog").getBoundingClientRect();
+    if (
+      e.clientX < b.left ||
+      e.clientX > b.right ||
+      e.clientY < b.top ||
+      e.clientY > b.bottom
+    )
+      $("dialog").close();
+  }
+};
+$("download").onclick = () => {
+  const copy = original.cloneNode(true);
+  copy.querySelector("#saved").textContent = JSON.stringify(
+    personal,
+  ).replaceAll("<", "\\u003c");
+  const blob = new Blob(["<!doctype html>\n", copy.outerHTML], {
+    type: "text/html;charset=utf-8",
+  });
+  const url = URL.createObjectURL(blob),
+    a = document.createElement("a");
+  a.href = url;
+  a.download = "FactorLab-研究工作台.html";
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+};
+configureSelect("stage", "全部阶段", new Set(rows.map((r) => r["阶段"])));
+configureSelect("period", "全部周期", new Set(rows.map((r) => r["周期"])));
+configureSelect("sector", "全部板块", Object.keys(sectors));
+$("query").oninput = render;
+$("reset").onclick = () => switchView("all");
+$("snapshot").textContent =
+  "台账快照 / " +
+  rows
+    .map((r) => r["最近核验"])
+    .sort()
+    .at(-1);
+render();
+</script></body></html>
