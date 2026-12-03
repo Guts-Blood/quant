@@ -10,11 +10,14 @@ from .data.panel import prepare_panel
 from .factors.price_volume import _window
 
 
-def membership_mask(panel: pd.DataFrame, events: pd.DataFrame, *, signal_time="16:00", availability_mode="public"):
+def membership_mask(panel: pd.DataFrame, events: pd.DataFrame, *, signal_time="16:00",
+                    availability_mode="public", effective_dates=None):
     """Use immutable membership events, including separately dated removals.
 
     Each event has symbol, effective_date, available_at, is_member and source_id.
     An exit announced later cannot remove a security from an earlier snapshot.
+    effective_dates optionally maps each signal session to the session of execution.
+    Publication and ingestion are still checked at the signal close.
     """
     required = {"symbol", "effective_date", "available_at", "is_member", "source_id"}
     if not isinstance(events, pd.DataFrame) or not events.columns.is_unique or not required.issubset(events):
@@ -49,7 +52,8 @@ def membership_mask(panel: pd.DataFrame, events: pd.DataFrame, *, signal_time="1
     result = pd.Series(False, index=panel.index)
     for day, group in panel.groupby("date", sort=True):
         cutoff = signal_cutoffs([day], signal_time).iloc[0]
-        known = history[(history.effective_date <= day) & (history.available_at <= cutoff)]
+        effective = day if effective_dates is None else effective_dates[day]
+        known = history[(history.effective_date <= effective) & (history.available_at <= cutoff)]
         if availability_mode == "observed":
             known = known.loc[known.ingested_at <= cutoff]
         latest = known.sort_values(["symbol", "effective_date", "available_at"], kind="stable")

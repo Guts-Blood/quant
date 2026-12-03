@@ -58,7 +58,7 @@ def signal_cutoffs(dates, clock="16:00"):
     return (values.dt.tz_localize("Asia/Shanghai") + offset).dt.tz_convert("UTC")
 
 
-def load_inputs(spec: dict, *, base_dir: str | Path) -> ResearchData:
+def load_inputs(spec: dict, *, base_dir: str | Path, as_of=None) -> ResearchData:
     """Load declared historical inputs, never infer an earlier ingestion time.
 
     Paths are relative to the experiment configuration. Public mode uses declared
@@ -84,6 +84,11 @@ def load_inputs(spec: dict, *, base_dir: str | Path) -> ResearchData:
     if not needed.issubset(panel.columns):
         raise ValueError(f"daily panel requires {sorted(needed)}")
     panel["date"] = pd.to_datetime(panel.date, errors="raise")
+    price_calendar = calendar
+    if as_of is not None:
+        # Keep the full exchange calendar for the next open, but consume only known bars.
+        panel = panel.loc[panel.date <= as_of].copy()
+        price_calendar = calendar[calendar <= as_of]
     for flag in ("is_st", "tradable"):
         panel[flag] = _booleans(panel[flag], flag)
     numeric = [column for column in ("adj_close", "adj_open", "close", "open", "return",
@@ -91,7 +96,7 @@ def load_inputs(spec: dict, *, base_dir: str | Path) -> ResearchData:
                "cash_per_share") if column in panel]
     for column in numeric:
         panel[column] = pd.to_numeric(panel[column], errors="raise").astype(float)
-    aligned = prepare_panel(panel, calendar=calendar, required=numeric)
+    aligned = prepare_panel(panel, calendar=price_calendar, required=numeric)
     if (panel.adj_close.dropna() <= 0).any() or (panel.amount.dropna() < 0).any():
         raise ValueError("prices must be positive and amount nonnegative")
     if "return" not in panel:
