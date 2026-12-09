@@ -2,6 +2,8 @@
 
 [打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [线 1：低波＋价值](value.md) · [线 2：科技认知差](tech.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
+[近年 A 股论文带来的三个日频选题](recent-a-share-factor-ideas.md)整理了日内与隔夜收益、注销式回购兑现和龙虎榜机构席位。同行报喜已暂停。
+
 [两项日频假设的首轮实测](daily-pilots-first-round.md)并列展示缩量抗跌、同行报喜的结果和反例。两项都暂缓实盘。
 
 [日频因子选题](daily-factor-hypotheses.md) 收录三类机制、五个候选信号，可从公告、日线和调样名单检验。此前的[低频选股提案](low-frequency-proposals.md)保留中国公开因子的跨市场证据和季度、半年度对照。
