@@ -1,0 +1,21 @@
+{
+  "selection": "2022Q1–2024Q4",
+  "later_periods": "2025Q1–2026Q3, already observed calendar history",
+  "universe": [
+    "S27",
+    "S71",
+    "S72",
+    "S73"
+  ],
+  "scope": "SH/SZ A shares, Shenwan level 2 from the latest archived monthly snapshot strictly before fiscal period end; maximum one signal per industry-period; issuers grouped before seeing labels",
+  "source": "Eastmoney parent-net-profit guidance with two numeric bounds; earliest retained guidance only if preceding express/formal and no known same-date ambiguity. Later formal and express reports establish disclosure clocks but do not supply a lead signal.",
+  "signal": "First two distinct issuers giving bounded guidance after or on period end but within 60 days. Use all tied on the second issuer's notice date, median symmetric change (forecast midpoint - prior-year YTD)/(abs(midpoint)+abs(prior-year YTD)); higher predicts earnings improvement. Delay guidance availability to 16:00 on calendar day after later of their notice dates. Absolute profit and loss changes are retained.",
+  "target": "All other members still silent at the signal: earliest known date among any guidance (even unscorable), express or formal. Conservatively subtract one calendar day from notice date when screening target silence. Exclude missing same-period or previous-year formal values from scoring and count them.",
+  "baselines": "Same-period prior-year net profit (zero surprise) and industry median prior-year same-season symmetric net profit change from already released formal observations. Peer forecast = 0.5 industry history + 0.5 peer signal; no fitted parameters. Prior-period labels use currently stored historical filings and are not original-publication vintages.",
+  "placebo": "At same signal timestamp use median across available guidance values of each OTHER technology level-2 industry with at least two distinct preannouncers, then take the median across those industries; pair on same target rows.",
+  "metrics": "MAE in bounded surprise units, positive versus nonpositive classification accuracy, early/later period results, matched placebo. Price diagnostic: same first session opening to closing gross raw price change with next open strictly after signal; exclude target news by entry using conservative clock. Same-day returns do not represent a T+1-executable strategy.",
+  "decision": "Only deepen if later-period MAE beats own industry-history baseline and matched other-industry placebo; additionally require price/execution evidence before promotion.",
+  "primary_signal": "Both first two bounded guides (including every simultaneous tie) must improve in the same direction; the primary good-news test requires ALL to be positive. Mixed or flat cohorts are diagnostic only.",
+  "execution_probe": "Next-open minimum round-lot order per target or same-L1 other-L2 silent control; case horizons 1 or 20 trading sessions. For 20 sessions, clear at next tradable open after own disclosure, T+1 earliest; idle cash earns zero to common horizon. Shanghai time, actual EITIME when available in [-2,+1] days of notice; otherwise 16:00 on recorded date. At opening, require non-ST, prior 20-bar mean turnover >= CNY30m, 1% prior session volume, tradable and below upper band; exits cannot sell at lower band and retry up to four sessions past scheduled expiry. Commission 3 bp per side/minimum CNY5, transfer 0.1bp per side, sale tax 5bp and 5bp slippage per side. Cohorts with any unresolved buy holding or empty eligible arm excluded from table; report counts. Use equal eligible-order returns per cohort, including cash for rejected orders.",
+  "coverage_sensitivity": "After inspecting coverage of the strict previous-year baseline, repeat with nearest same fiscal quarter in the prior 1–3 years with at least three complete historical issuers, requiring both announcement and UPDATE_DATE of both operands before cutoff. Keep strict 1-year results separately. No coefficient or signal changed."
+}

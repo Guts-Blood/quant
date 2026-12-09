@@ -1,0 +1,31 @@
+{
+  "horizon_sessions": 1,
+  "attempted_cohorts": 92,
+  "paired_resolved_cohorts": 89,
+  "quarter_count": 13,
+  "quarter_cluster_bootstrap_95": [
+    -0.0018089386280503452,
+    0.001672779880349273
+  ],
+  "positive_net_spread_count": 42,
+  "target_mean": -0.009375955768839523,
+  "control_mean": -0.009449224085147192,
+  "mean_paired_spread": 7.326831630766848e-05,
+  "median_paired_spread": -0.0004316901273117811,
+  "order_counts_including_unresolved_cohorts": {
+    "target_eligible": 6825,
+    "target_bought": 6816,
+    "target_sold": 6816,
+    "target_delayed": 2,
+    "target_early": 0,
+    "control_eligible": 23115,
+    "control_bought": 23085,
+    "control_sold": 23082,
+    "control_delayed": 20,
+    "control_early": 0
+  },
+  "quotes_first": "2023-08-01",
+  "quotes_last": "2026-10-22",
+  "quotes_digest": "1c73ccaf8472d796454123101764950b143e54e2a3dfc43db4098272ba8529f4",
+  "cohorts_sha256": "3d794dbefe3cd82038f415008b0f4c9dd579bdba5093086528b2db859f3d28e6"
+}
