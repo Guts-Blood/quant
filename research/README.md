@@ -2,6 +2,8 @@
 
 [打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [线 1：低波＋价值](value.md) · [线 2：科技认知差](tech.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
+[十个 A 股因子候选方向](ten-daily-factor-directions.md)整理了每个方向的可检验预测、反例和数据门槛，供挑选下一轮课题。
+
 [近年 A 股论文带来的三个日频选题](recent-a-share-factor-ideas.md)整理了日内与隔夜收益、注销式回购兑现和龙虎榜机构席位。同行报喜已暂停。
 
 [两项日频假设的首轮实测](daily-pilots-first-round.md)并列展示缩量抗跌、同行报喜的结果和反例。两项都暂缓实盘。
