@@ -164,7 +164,8 @@ def local_receipts(cutoff):
     records = []
     for row in rows:
         path = row["依据（仓库相对路径）"]
-        if not path.startswith("research/broad-pilots/"):
+        parts = Path(path).parts
+        if len(parts) < 3 or parts[0] != "research" or parts[1] == "hypotheses":
             continue
         revision = subprocess.check_output(["git", "log", "-1", "--format=%H %cI", "--", path],
                                            cwd=ROOT, text=True).strip()

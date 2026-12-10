@@ -1,0 +1,107 @@
+{
+  "years": {
+    "2021-05-31": {
+      "selected": 120,
+      "located_pdf": 117,
+      "complete": 111,
+      "industries_selected": 26,
+      "industries_complete": 24,
+      "issuer_pool": 471,
+      "nonpositive_current_profit": 11,
+      "negative_current_cfo": 7
+    },
+    "2022-05-31": {
+      "selected": 120,
+      "located_pdf": 119,
+      "complete": 108,
+      "industries_selected": 29,
+      "industries_complete": 29,
+      "issuer_pool": 460,
+      "nonpositive_current_profit": 12,
+      "negative_current_cfo": 13
+    },
+    "2023-05-31": {
+      "selected": 120,
+      "located_pdf": 119,
+      "complete": 110,
+      "industries_selected": 28,
+      "industries_complete": 27,
+      "issuer_pool": 456,
+      "nonpositive_current_profit": 10,
+      "negative_current_cfo": 16
+    },
+    "2024-05-31": {
+      "selected": 120,
+      "located_pdf": 120,
+      "complete": 113,
+      "industries_selected": 29,
+      "industries_complete": 29,
+      "issuer_pool": 458,
+      "nonpositive_current_profit": 13,
+      "negative_current_cfo": 15
+    },
+    "2025-05-30": {
+      "selected": 120,
+      "located_pdf": 120,
+      "complete": 113,
+      "industries_selected": 29,
+      "industries_complete": 29,
+      "issuer_pool": 459,
+      "nonpositive_current_profit": 19,
+      "negative_current_cfo": 15
+    },
+    "2026-05-29": {
+      "selected": 120,
+      "located_pdf": 120,
+      "complete": 114,
+      "industries_selected": 29,
+      "industries_complete": 29,
+      "issuer_pool": 463,
+      "nonpositive_current_profit": 10,
+      "negative_current_cfo": 13
+    }
+  },
+  "pdf_files": 715,
+  "status": {
+    "verified": 669,
+    "parse_unresolved": 46,
+    "fallback_missing": 5
+  },
+  "original_archives": {
+    "eastmoney": 584,
+    "cninfo": 131
+  },
+  "restatement_declaration": {
+    "unknown": 363,
+    "declared_no": 233,
+    "declared_yes": 69,
+    "statement_restated": 4
+  },
+  "prior_vs_last_original": {
+    "identical": 303,
+    "no_comparison": 287,
+    "difference": 79
+  },
+  "latest_vendor_retrospective_only": {
+    "current_profit": {
+      "available": 669,
+      "agree_within_two_fen": 550,
+      "opposite_same_absolute": 0
+    },
+    "current_cfo": {
+      "available": 669,
+      "agree_within_two_fen": 614,
+      "opposite_same_absolute": 0
+    },
+    "prior_profit": {
+      "available": 669,
+      "agree_within_two_fen": 659,
+      "opposite_same_absolute": 0
+    },
+    "prior_cfo": {
+      "available": 669,
+      "agree_within_two_fen": 669,
+      "opposite_same_absolute": 0
+    }
+  }
+}

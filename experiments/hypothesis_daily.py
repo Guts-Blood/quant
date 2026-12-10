@@ -108,7 +108,14 @@ def scan():
         print(f"当日日报已封存  {DAILY / (str(day) + '.json')}")
         return
     last = datetime.fromisoformat(days[-1]["cutoff"]) if days else now
-    start = max(now - timedelta(days=7), min(last, now - timedelta(hours=72)))
+    start = min(last, now - timedelta(hours=72))
+    if days:
+        failed = {r["source"] for r in days[-1]["coverage"] if r["status"] == "error"}
+        for source in failed:
+            last_success = next((d["cutoff"] for d in reversed(days) if any(
+                r["source"] == source and r["status"] == "ok" for r in d["coverage"])), None)
+            start = min(start, datetime.fromisoformat(last_success) if last_success else now - timedelta(days=7))
+    start = max(now - timedelta(days=7), start)
     coverage, records = collect_sources(now, start, RAW)
     seen = {k for report in days for k in report["seen"]}
     for key, obs in records.items():

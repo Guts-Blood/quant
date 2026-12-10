@@ -54,7 +54,20 @@ def budget_lot(code, budget, close):
     return q // 100 * 100
 
 
-def simulate(arm, targets, tape, action_map, days, multiple, cfg, era):
+def simulate(
+    arm,
+    targets,
+    tape,
+    action_map,
+    days,
+    multiple,
+    cfg,
+    era,
+    *,
+    seat_counts=None,
+    unsubscribed_rights=(),
+    round_partial_lots=False,
+):
     book = Book(decimal(cfg["initial_cash"]))
     last_marks = {}
     locked = Counter()
@@ -109,7 +122,9 @@ def simulate(arm, targets, tape, action_map, days, multiple, cfg, era):
                         book.sellable[code] += whole
                     else:
                         locked[(code, listing)] += whole
-                    fractional_cash = money((entitlement - whole) * decimal(row.preclose))
+                    fractional_cash = money(
+                        (entitlement - whole) * decimal(row.preclose)
+                    )
                     book.cash += fractional_cash
                     if fractional_cash:
                         details.append(
@@ -121,6 +136,8 @@ def simulate(arm, targets, tape, action_map, days, multiple, cfg, era):
                             )
                         )
                     details.append((date, code, "share_allocation", float(entitlement)))
+            elif (date, code) in unsubscribed_rights:
+                details.append((date, code, "rights_not_subscribed", 0.0))
             elif (
                 row.preclose > 0 and abs(float(last_marks[code]) - row.preclose) > 0.005
             ):
@@ -137,15 +154,23 @@ def simulate(arm, targets, tape, action_map, days, multiple, cfg, era):
         if date in targets:
             names = set(targets[date])
             pending = set(book.holdings) - names
-            budget = prev_nav * decimal(cfg["target_investment"]) / cfg["positions"]
+            seats = cfg["positions"] if seat_counts is None else seat_counts[date]
+            budget = prev_nav * decimal(cfg["target_investment"]) / max(1, seats)
             for code in sorted(names):
                 ref = prior.get(code)
                 if ref is None or not ref.close > 0:
                     continue
                 target = budget_lot(code, budget, ref.close)
                 diff = target - before.get(code, 0)
-                if diff:
-                    ticket.append((code, "buy" if diff > 0 else "sell", abs(diff)))
+                quantity = abs(diff)
+                if (
+                    round_partial_lots
+                    and not code.startswith("68")
+                    and (diff > 0 or target > 0)
+                ):
+                    quantity = (quantity // 100) * 100
+                if quantity:
+                    ticket.append((code, "buy" if diff > 0 else "sell", quantity))
         for code in sorted(pending):
             ticket.append((code, "sell", book.holdings[code]))
         traded = ZERO
@@ -174,7 +199,7 @@ def simulate(arm, targets, tape, action_map, days, multiple, cfg, era):
             elif (
                 side == "buy"
                 and code not in book.holdings
-                and len(book.holdings) >= cfg["positions"]
+                and len(book.holdings) >= seats
             ):
                 fill = {"reason": "position_cap"}
             elif side == "buy" and row is not None and row.is_st:
