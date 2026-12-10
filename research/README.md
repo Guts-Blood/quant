@@ -2,7 +2,7 @@
 
 [打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [线 1：低波＋价值](value.md) · [线 2：科技认知差](tech.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
-从因子解释收益，或从科技新闻推演资产影响时，用同一张研究卡登记每一环的预测、反例和原件。两种入口、黄金案例和首批数据需求见[投资假设检验方案与模板](assumption-verification.md)。
+从因子解释收益，或从科技新闻推演资产影响时，用同一张研究卡登记每一环的预测、反例和原件。进入离线工作台的「假设检验」可查看两类研究卡，按历史日期查询原件的命令见目录首页。[研究目录与证据查询](hypotheses/README.md) · [方案、黄金案例与模板](assumption-verification.md)
 
 [五类机制与十个广义因子](broad-factor-directions.md)是当前选题入口，每项可在大量股票之间作日常比较。[此前的十个事件方向](ten-daily-factor-directions.md)保留具体场景、反例和原始公告。
 
