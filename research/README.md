@@ -2,7 +2,7 @@
 
 [打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [线 1：低波＋价值](value.md) · [线 2：科技认知差](tech.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
-[十个 A 股因子候选方向](ten-daily-factor-directions.md)整理了每个方向的可检验预测、反例和数据门槛，供挑选下一轮课题。
+[五类机制与十个广义因子](broad-factor-directions.md)是当前选题入口，每项可在大量股票之间作日常比较。[此前的十个事件方向](ten-daily-factor-directions.md)保留具体场景、反例和原始公告。
 
 [近年 A 股论文带来的三个日频选题](recent-a-share-factor-ideas.md)整理了日内与隔夜收益、注销式回购兑现和龙虎榜机构席位。同行报喜已暂停。
 
