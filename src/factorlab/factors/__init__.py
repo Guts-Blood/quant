@@ -7,6 +7,10 @@ import numpy as np
 import pandas as pd
 
 from ..data.panel import prepare_panel
+from .broad import (
+    capital_efficiency_change, cash_conversion_persistence, industry_price_delay,
+    normalized_earnings_yield, operating_margin_improvement, trend_continuity,
+)
 from .earnings import announcement_return, standardized_unexpected_earnings
 from .price_volume import (
     low_beta,
@@ -38,6 +42,34 @@ CATALOG = {
                "hypothesis": "Lottery-like stocks with extreme recent daily gains later underperform."},
     "value": {"columns": ("pe_ttm",), "function": earnings_yield,
               "hypothesis": "Higher positive trailing earnings yield predicts returns."},
+    "normalized_earnings_yield": {
+        "columns": ("annual_parent_profit", "prior_annual_parent_profit", "two_year_prior_parent_profit", "market_cap"),
+        "function": normalized_earnings_yield,
+        "hypothesis": "At similar trailing earnings yields, sustainable earnings better identify cheap stocks.",
+    },
+    "operating_margin_improvement": {
+        "columns": ("ttm_operating_profit", "ttm_revenue", "prior_year_ttm_operating_profit", "prior_year_ttm_revenue"),
+        "function": operating_margin_improvement,
+        "hypothesis": "At similar operating improvements, weak recent relative returns can indicate underreaction.",
+    },
+    "cash_conversion_persistence": {
+        "columns": ("cash_conversion_quality", "previous_year_cash_conversion_quality"),
+        "function": cash_conversion_persistence,
+        "hypothesis": "Repeated positive cash-flow-minus-profit predicts sustained cash generation.",
+    },
+    "capital_efficiency_change": {
+        "columns": ("selected_operating_assets", "annual_revenue", "three_year_prior_operating_assets", "three_year_prior_revenue"),
+        "function": capital_efficiency_change,
+        "hypothesis": "At similar sales growth, a lower additional capital requirement predicts stronger cash generation.",
+    },
+    "trend_continuity": {
+        "columns": ("industry_excess_return",), "function": trend_continuity,
+        "hypothesis": "At similar cumulative returns, frequent industry outperformance is more persistent.",
+    },
+    "industry_price_delay": {
+        "columns": ("contemporaneous_r2", "industry_lags_r2"), "function": industry_price_delay,
+        "hypothesis": "Prices historically slow to absorb industry news respond after an industry move.",
+    },
     # Event factors: called on one symbol's quarterly filings or announcement window, not via compute().
     "sue": {"columns": ("parent_netprofit_ytd",), "basis": "fiscal_quarter",
             "function": standardized_unexpected_earnings,
@@ -92,4 +124,6 @@ def compute(panel: pd.DataFrame, name: str, *, calendar: Iterable,
 
 __all__ = ["CATALOG", "compute", "reversal", "momentum", "low_volatility", "low_beta",
            "low_downside_volatility", "low_idiosyncratic_volatility", "low_max_return",
-           "earnings_yield", "standardized_unexpected_earnings", "announcement_return"]
+           "earnings_yield", "standardized_unexpected_earnings", "announcement_return",
+           "normalized_earnings_yield", "operating_margin_improvement", "cash_conversion_persistence",
+           "capital_efficiency_change", "trend_continuity", "industry_price_delay"]

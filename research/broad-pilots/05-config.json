@@ -1,0 +1,16 @@
+{
+  "first_signal": "2024-08-01",
+  "screen_cutoff": "2025-12-31",
+  "lookback": 105,
+  "skip": 21,
+  "min_observations": 100,
+  "min_peers": 5,
+  "min_frequency_difference": 0.05,
+  "momentum_caliper": 0.02,
+  "volatility_caliper": 0.005,
+  "maximum_caliper": 0.03,
+  "horizons": [20, 60],
+  "bootstrap_months": 3,
+  "draws": 5000,
+  "seed": 20261210
+}

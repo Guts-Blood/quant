@@ -1,0 +1,20 @@
+{
+  "sample_start": "2024-11-20",
+  "sample_end": "2026-10-15",
+  "split": "2025-11-20",
+  "lookback": 252,
+  "minimum_observations": 200,
+  "industry_lags": 4,
+  "shock_days": 5,
+  "sample_stride": 5,
+  "shock_min": 0.01,
+  "min_other_industry_members": 5,
+  "min_sector_for_ranks": 6,
+  "liquidity_lookback": 20,
+  "matching": {"market_beta": 0.5, "industry_beta": 0.65, "log_adv_ratio": 3, "pre_relative_return": 0.03},
+  "primary_horizon": 5,
+  "secondary_horizon": 20,
+  "bootstrap_repetitions": 5000,
+  "bootstrap_block_signals": 4,
+  "bootstrap_seed": 1729
+}

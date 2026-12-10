@@ -1,0 +1,156 @@
+{
+  "input_fields": [
+    "TOTAL_OPERATE_INCOME",
+    "OPERATE_PROFIT"
+  ],
+  "version_rule": "max(NOTICE_DATE, UPDATE_DATE) strictly before close-date for every operand; current period selected by notice; financials under 191d old",
+  "groups": {
+    "vendor_update_date_screen": {
+      "scored": 2704,
+      "issuers": 493,
+      "signals": 7,
+      "industries": 24,
+      "eligible_20": 2260,
+      "eligible_60": 1382,
+      "20": {
+        "dates": 6,
+        "matched_sector_dates": 99,
+        "matched_stock_dates": 2052,
+        "mean_date_balanced": {
+          "IW": -0.006097480669482984,
+          "IS": -0.005507786478204771,
+          "NW": -0.008217417463751585,
+          "NS": -0.008455934158429207,
+          "improver_reversal": -0.0005896941912782175,
+          "other_reversal": 0.00023851669467762153,
+          "interaction": -0.0008282108859558367
+        },
+        "positive_dates": 3,
+        "per_year": {
+          "2026": -0.0008282108859558367
+        }
+      },
+      "60": {
+        "dates": 4,
+        "matched_sector_dates": 61,
+        "matched_stock_dates": 1243,
+        "mean_date_balanced": {
+          "IW": -0.035385636965699206,
+          "IS": -0.01713675009065386,
+          "NW": 0.0021336462743662766,
+          "NS": -0.02100026166352068,
+          "improver_reversal": -0.018248886875045348,
+          "other_reversal": 0.02313390793788695,
+          "interaction": -0.041382794812932305
+        },
+        "positive_dates": 0,
+        "per_year": {
+          "2026": -0.041382794812932305
+        }
+      }
+    },
+    "vendor_notice_only_revised_diagnostic": {
+      "scored": 12443,
+      "issuers": 622,
+      "signals": 29,
+      "industries": 25,
+      "eligible_20": 11975,
+      "eligible_60": 11047,
+      "20": {
+        "dates": 28,
+        "matched_sector_dates": 521,
+        "matched_stock_dates": 11068,
+        "mean_date_balanced": {
+          "IW": 0.010308928789797205,
+          "IS": 0.009867886658908346,
+          "NW": 0.011380536710559613,
+          "NS": 0.011422208160114833,
+          "improver_reversal": 0.00044104213088885807,
+          "other_reversal": -4.1671449555218086e-05,
+          "interaction": 0.0004827135804440766
+        },
+        "positive_dates": 13,
+        "per_year": {
+          "2024": -0.01680313751423209,
+          "2025": 0.005863924785305209,
+          "2026": 0.009696747867828547
+        }
+      },
+      "60": {
+        "dates": 26,
+        "matched_sector_dates": 481,
+        "matched_stock_dates": 10191,
+        "mean_date_balanced": {
+          "IW": 0.036624600641861,
+          "IS": 0.0361311605835025,
+          "NW": 0.035565984594579575,
+          "NS": 0.05364583070342483,
+          "improver_reversal": 0.0004934400583585038,
+          "other_reversal": -0.018079846108845256,
+          "interaction": 0.01857328616720376
+        },
+        "positive_dates": 16,
+        "per_year": {
+          "2024": 0.0009345689442584503,
+          "2025": 0.023530914940242648,
+          "2026": 0.032176318251719724
+        }
+      }
+    },
+    "issuer_original_annual": {
+      "scored": 192,
+      "issuers": 112,
+      "signals": 3,
+      "industries": 6,
+      "eligible_20": 192,
+      "eligible_60": 190,
+      "20": {
+        "dates": 3,
+        "matched_sector_dates": 12,
+        "matched_stock_dates": 151,
+        "mean_date_balanced": {
+          "IW": -0.029389675814700946,
+          "IS": 0.04352380006610627,
+          "NW": -0.012008295470263206,
+          "NS": 0.025687713703661633,
+          "improver_reversal": -0.07291347588080722,
+          "other_reversal": -0.03769600917392485,
+          "interaction": -0.03521746670688238
+        },
+        "positive_dates": 0,
+        "per_year": {
+          "2024": -0.00316474962372294,
+          "2025": -0.021377381729757526,
+          "2026": -0.08111026876716669
+        }
+      },
+      "60": {
+        "dates": 3,
+        "matched_sector_dates": 12,
+        "matched_stock_dates": 149,
+        "mean_date_balanced": {
+          "IW": -0.024992376376410774,
+          "IS": -0.005569678272959007,
+          "NW": -0.058090899936175215,
+          "NS": -0.03216378867104918,
+          "improver_reversal": -0.019422698103451774,
+          "other_reversal": -0.025927111265126035,
+          "interaction": 0.006504413161674262
+        },
+        "positive_dates": 2,
+        "per_year": {
+          "2024": 0.07056813715110641,
+          "2025": 0.1013803437745201,
+          "2026": -0.15243524144060372
+        }
+      }
+    }
+  },
+  "source_files": 58,
+  "snapshot_hash": "43abcbd77cfd1d4c32ba20e260dabcfe176bb3b3f1c85559a0da6363af63be6c",
+  "original_status": {
+    "archive_not_found": 1,
+    "tables_or_numbers_not_matched": 17,
+    "verified": 192
+  }
+}
