@@ -1,0 +1,252 @@
+{
+  "snapshot": "2025-12-31",
+  "stage": "pre-2026 gross diagnostic",
+  "scored_snapshots": 16,
+  "scored_min": 465,
+  "scored_median": 466.0,
+  "scored_max": 474,
+  "pairs_sha256": "eaf88596efa85a2fa56fab07ffe4caabede2b7e1b31eb10a85523bf662c6f0e2",
+  "config_sha256": "a0a13c6270eedba418236203ac7cede6ba5d2abc66eec530b8e6ce982f9a882b",
+  "results": [
+    {
+      "strict": false,
+      "segment": "all",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 1177,
+      "marked_pairs": 1176,
+      "high": 0.02905738531880361,
+      "low": 0.03829613562134835,
+      "spread": -0.009238750302544743,
+      "ci95": [
+        -0.017731936102305508,
+        -0.0019171683712213476
+      ],
+      "positive_months": 5,
+      "average_frequency_gap": 0.07821122537941265,
+      "average_absolute_match_gap": 0.0075265296631848895
+    },
+    {
+      "strict": false,
+      "segment": "all",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 1048,
+      "marked_pairs": 1047,
+      "high": 0.062227297849638666,
+      "low": 0.08862022546625706,
+      "spread": -0.026392927616618406,
+      "ci95": [
+        -0.037389594512178465,
+        -0.015677701015117812
+      ],
+      "positive_months": 2,
+      "average_frequency_gap": 0.07822090988403105,
+      "average_absolute_match_gap": 0.007540325663314351
+    },
+    {
+      "strict": false,
+      "segment": "losers",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 728,
+      "marked_pairs": 728,
+      "high": 0.029458041128414,
+      "low": 0.04377742851346332,
+      "spread": -0.014319387385049322,
+      "ci95": [
+        -0.028669594905046603,
+        -0.0013860385966033978
+      ],
+      "positive_months": 4,
+      "average_frequency_gap": 0.0773959057331826,
+      "average_absolute_match_gap": 0.007186467560646162
+    },
+    {
+      "strict": false,
+      "segment": "losers",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 640,
+      "marked_pairs": 640,
+      "high": 0.061139271525977215,
+      "low": 0.0953227328652727,
+      "spread": -0.03418346133929549,
+      "ci95": [
+        -0.05642476549550386,
+        -0.014508918635903874
+      ],
+      "positive_months": 4,
+      "average_frequency_gap": 0.07750542735126989,
+      "average_absolute_match_gap": 0.007267175556237835
+    },
+    {
+      "strict": false,
+      "segment": "winners",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 427,
+      "marked_pairs": 426,
+      "high": 0.029625579869160673,
+      "low": 0.03468980158323431,
+      "spread": -0.005064221714073636,
+      "ci95": [
+        -0.014273514753649533,
+        0.0035944054042240004
+      ],
+      "positive_months": 7,
+      "average_frequency_gap": 0.0802824153215392,
+      "average_absolute_match_gap": 0.007898273655663573
+    },
+    {
+      "strict": false,
+      "segment": "winners",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 388,
+      "marked_pairs": 387,
+      "high": 0.07506725683877978,
+      "low": 0.08989250117565666,
+      "spread": -0.014825244336876875,
+      "ci95": [
+        -0.026443966139856053,
+        -0.004230547738069672
+      ],
+      "positive_months": 4,
+      "average_frequency_gap": 0.08001393842599837,
+      "average_absolute_match_gap": 0.007789935941877878
+    },
+    {
+      "strict": true,
+      "segment": "all",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 599,
+      "marked_pairs": 598,
+      "high": 0.03248611880542537,
+      "low": 0.034582714923130316,
+      "spread": -0.0020965961177049517,
+      "ci95": [
+        -0.009475361218948108,
+        0.0059186721892247815
+      ],
+      "positive_months": 6,
+      "average_frequency_gap": 0.07710184075699884,
+      "average_absolute_match_gap": 0.008278832694880833
+    },
+    {
+      "strict": true,
+      "segment": "all",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 533,
+      "marked_pairs": 532,
+      "high": 0.06995059198357889,
+      "low": 0.07684546375494661,
+      "spread": -0.006894871771367715,
+      "ci95": [
+        -0.022249699851960507,
+        0.009321516970967579
+      ],
+      "positive_months": 6,
+      "average_frequency_gap": 0.0771546339551102,
+      "average_absolute_match_gap": 0.00835818810789075
+    },
+    {
+      "strict": true,
+      "segment": "losers",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 404,
+      "marked_pairs": 404,
+      "high": 0.035684060893289994,
+      "low": 0.0464224899606836,
+      "spread": -0.010738429067393595,
+      "ci95": [
+        -0.021796007304563526,
+        -0.0012359650191520913
+      ],
+      "positive_months": 5,
+      "average_frequency_gap": 0.07744256906334299,
+      "average_absolute_match_gap": 0.008132961369362013
+    },
+    {
+      "strict": true,
+      "segment": "losers",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 353,
+      "marked_pairs": 353,
+      "high": 0.06747723351719463,
+      "low": 0.08682166602674911,
+      "spread": -0.019344432509554484,
+      "ci95": [
+        -0.033953212040053554,
+        -0.0017732778197344756
+      ],
+      "positive_months": 4,
+      "average_frequency_gap": 0.07751924291747435,
+      "average_absolute_match_gap": 0.00826118395912496
+    },
+    {
+      "strict": true,
+      "segment": "winners",
+      "horizon": 20,
+      "months": 16,
+      "first": "2024-08-30",
+      "last": "2025-11-28",
+      "matched_observations": 182,
+      "marked_pairs": 181,
+      "high": 0.026727753200962774,
+      "low": 0.021112001127480972,
+      "spread": 0.005615752073481795,
+      "ci95": [
+        -0.012096330666626158,
+        0.02718447751232867
+      ],
+      "positive_months": 9,
+      "average_frequency_gap": 0.07857147085617226,
+      "average_absolute_match_gap": 0.00818805517571465
+    },
+    {
+      "strict": true,
+      "segment": "winners",
+      "horizon": 60,
+      "months": 14,
+      "first": "2024-08-30",
+      "last": "2025-09-30",
+      "matched_observations": 170,
+      "marked_pairs": 169,
+      "high": 0.0981000506714115,
+      "low": 0.08347179507265123,
+      "spread": 0.01462825559876027,
+      "ci95": [
+        -0.028613530020683536,
+        0.055672492890860806
+      ],
+      "positive_months": 8,
+      "average_frequency_gap": 0.07834471952723542,
+      "average_absolute_match_gap": 0.008360004143911583
+    }
+  ]
+}

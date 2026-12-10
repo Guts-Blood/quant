@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-10",
+  "quote_repository": "yangyangzhao0211/ashare-daily",
+  "quote_revision": "0025c1e4f94b3603f1ba763d06ee1462595cc3f6",
+  "quote_files": 1891,
+  "quote_range": [
+    "2019-01-02",
+    "2026-10-22"
+  ],
+  "quote_aggregate_sha256": "d54ecec720c7f998c732dfbaed3297b43f7368ab57909a56041ff7c9a5301be6",
+  "industry_sha256": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+  "monthly_membership_sha256": "34038ebb8ca5f4f711a16ff55e9654cdc0ea3a680c0d1056e17143900d68c67c",
+  "corrected_daily_membership_sha256": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+  "corrected_daily_from": "2024-08-01",
+  "corrected_daily_through": "2026-11-19",
+  "action_source": "Eastmoney declared, implemented cash and stock distributions, with F10 and issuer supplemental dates",
+  "actions_sha256": "86d0c96dc629cf5c873d081acdaa9d31e00aa42b5a64c1e9785602f1367cbe98",
+  "parent_dividends_sha256": "19122560a1311be4641cce038a9582903d8b6dce906e29e6992a74aeca81f8bb",
+  "actions": {
+    "window": [
+      "2024-08-01",
+      "2026-11-19"
+    ],
+    "events": 1765,
+    "share_events": 75,
+    "cash_events_without_pay_date": 0,
+    "share_events_without_listing_date": 2,
+    "parent_mismatches": 3
+  }
+}

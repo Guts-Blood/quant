@@ -1,0 +1,27 @@
+{
+  "initial_cny": 1000000.0,
+  "pairs_sha256": "7c9fdcb35b4ca0dc78c00f9d8f8df53458120e9bbe0b51bc0a7bdcfb18d9216a",
+  "quotes_sha256": "ee4a9185c6b2041a9e2ad1d1ce63ea18eb7fb701dcf6bfd7ead428088460210a",
+  "actions_sha256": "2146029708e36dbe45783450bcd8e51f17244595f577202d283ddcf1a4fced8d",
+  "unexplained_reference_resets": [],
+  "action_sources_digest": "f309b8b2c197e02923924fc9648783e50c568f77ba4f325cca362f7d96e6522f",
+  "entry_and_exit": "one next-open entry after May close, primary exit at open 60 sessions after entry; financing stays continuous with cash held between annual windows",
+  "quote_source": "datasets/broad-common/quotes, pinned Git blobs, merged required decision, risk, settlement and exit windows",
+  "code_sha256": {
+    "broad03_deep.py": "e497b50088dabe86292c4dee0653a650e3149bdc9037ece5035fb0384d81fbcc",
+    "broad03_deep_actions.py": "c387f312f79a27b53bc6fa16149bfa444e69028f3708eeeffccd65342667e77a",
+    "broad03_deep_checks.py": "ee3cf06ec0ce1f434e0e24a5d584395ebdd93b8f6ad1b2e94cbe58e03199a908",
+    "broad03_deep_filings.py": "abf3351a13b596d0b5da3c1ba6465388a780155bc327687501006f9bdd4b4ceb"
+  },
+  "output_sha256": {
+    "03-deep-actions.csv": "2146029708e36dbe45783450bcd8e51f17244595f577202d283ddcf1a4fced8d",
+    "03-deep-annual.csv": "309f6fb64d9f74ad6fb0399bd3502d861590f6853c814f24f442aad474b825c7",
+    "03-deep-daily.csv": "e6daab720e0df4e37c1fd4fddf60d10ec551539e01ac5dd22389a471b457dcfc",
+    "03-deep-dividends.csv": "efce0aa49fbfd3f5c7a2e4929e19a116400e55b886fd72ad57f1174e47b11b18",
+    "03-deep-filing-audit.csv": "975fd6454f9e15a3a42636a43b0ffb07c1239842964f24872985f6da6b0308f7",
+    "03-deep-fundamentals.csv": "3c01c05522b40bf522baed773d7be054f4300f54dcd029de70b63e36ce2997eb",
+    "03-deep-orders.csv": "f727f9b5bbd1b7d35de0d9ad0020aa0ca2ab4872bb54adb835236e86bea32a15",
+    "03-deep-risk.csv": "4afb61f07dbd69aff721127c6f3e1581a8216bde84cbe3c8157be8bd22119a99",
+    "03-deep-summary.csv": "9a312062a32b1746eeef4f7e968146b94cc76210e48f0ab3e51058fb6e8030fe"
+  }
+}

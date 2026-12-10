@@ -1,0 +1,15 @@
+{
+  "mergers": [
+    {
+      "old": "600068",
+      "new": "601868",
+      "record_date": "2021-09-10",
+      "first_tradable_date": "2021-09-28",
+      "ratio": 4.4337,
+      "source": "https://static.cninfo.com.cn/finalpage/2021-09-27/1211161840.PDF",
+      "source_sha256": "c20d4ea83239ec07cce6613cfbc7bf9a20dbbd4c80cde35e726a256667c39cb6",
+      "availability": "2021-09-27",
+      "fraction_handling": "take floor of theoretical new quantity; official residual allocation per account is unavailable"
+    }
+  ]
+}

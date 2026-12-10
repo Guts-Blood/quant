@@ -1,0 +1,249 @@
+{
+  "source": {
+    "quote_commit": "0025c1e4f94b3603f1ba763d06ee1462595cc3f6",
+    "partitions": 780,
+    "industry_sha256": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+    "membership_sha256": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+    "preperiod_membership_sha256": "34038ebb8ca5f4f711a16ff55e9654cdc0ea3a680c0d1056e17143900d68c67c"
+  },
+  "protocol_sha256": "97e4d350b7fc90bc1d34a2cafa323f6090221c896ee9b6c4a07ece4a92688df4",
+  "script_sha256": "0753beb6e3403a063542f4272a1e3fdaab52f0c735bf782367c52f625ed3bace",
+  "pair_sha256": "19b98a6a27a9d0b4a9e27370f240c497cb190756d82aa87d65e979c9f3b1924a",
+  "dates_sha256": "a2c05c49182d5038b363cc908521a4c53a7c217c16777f6b577f7c57319d63de",
+  "summary": {
+    "primary_5": {
+      "candidate_pairs": 5091,
+      "complete_pairs": 5035,
+      "dates": 92,
+      "industries": 26,
+      "signed_equal_date_pp": 0.1276079864638511,
+      "raw_equal_date_slow_minus_fast_pp": -0.18065795806061713,
+      "slow_equal_date_pct": 0.11177872470165236,
+      "fast_equal_date_pct": 0.29243668276226953,
+      "winning_dates": 50,
+      "block95_signed_pp": [
+        -0.03836561673873215,
+        0.28752693342177943
+      ]
+    },
+    "up_5": {
+      "candidate_pairs": 2284,
+      "complete_pairs": 2251,
+      "dates": 92,
+      "industries": 25,
+      "signed_equal_date_pp": -0.08697060807528939,
+      "raw_equal_date_slow_minus_fast_pp": -0.08697060807528939,
+      "slow_equal_date_pct": 0.05385257866990144,
+      "fast_equal_date_pct": 0.140823186745191,
+      "winning_dates": 43,
+      "block95_signed_pp": [
+        -0.35637230888940546,
+        0.20699096815417406
+      ]
+    },
+    "down_5": {
+      "candidate_pairs": 2807,
+      "complete_pairs": 2784,
+      "dates": 92,
+      "industries": 25,
+      "signed_equal_date_pp": 0.2853615696739787,
+      "raw_equal_date_slow_minus_fast_pp": -0.2853615696739787,
+      "slow_equal_date_pct": 0.0249377109750623,
+      "fast_equal_date_pct": 0.3102992806490409,
+      "winning_dates": 56,
+      "block95_signed_pp": [
+        0.0904310526276871,
+        0.4739212009971374
+      ]
+    },
+    "quiet_5": {
+      "candidate_pairs": 2759,
+      "complete_pairs": 2734,
+      "dates": 92,
+      "industries": 26,
+      "signed_equal_date_pp": -0.18378617003671788,
+      "raw_equal_date_slow_minus_fast_pp": 0.13304115768711944,
+      "slow_equal_date_pct": 0.5136564071424898,
+      "fast_equal_date_pct": 0.3806152494553705,
+      "winning_dates": 38,
+      "block95_signed_pp": [
+        -0.4344392719294445,
+        0.05674079277515146
+      ]
+    },
+    "early_5": {
+      "candidate_pairs": 2670,
+      "complete_pairs": 2623,
+      "dates": 49,
+      "industries": 26,
+      "signed_equal_date_pp": 0.18469046362588995,
+      "raw_equal_date_slow_minus_fast_pp": -0.21974824272036098,
+      "slow_equal_date_pct": 0.04226540081678774,
+      "fast_equal_date_pct": 0.2620136435371488,
+      "winning_dates": 26,
+      "block95_signed_pp": [
+        -0.015487604032319658,
+        0.42806767240219523
+      ]
+    },
+    "late_5": {
+      "candidate_pairs": 2421,
+      "complete_pairs": 2412,
+      "dates": 43,
+      "industries": 24,
+      "signed_equal_date_pp": 0.06256051248850457,
+      "raw_equal_date_slow_minus_fast_pp": -0.1361132150762578,
+      "slow_equal_date_pct": 0.19099158215184686,
+      "fast_equal_date_pct": 0.3271047972281047,
+      "winning_dates": 24,
+      "block95_signed_pp": [
+        -0.2727206488632252,
+        0.37972532017070665
+      ]
+    },
+    "positive_lag_sum_slow_5": {
+      "candidate_pairs": 2500,
+      "complete_pairs": 2470,
+      "dates": 92,
+      "industries": 25,
+      "signed_equal_date_pp": 0.22751477335216053,
+      "raw_equal_date_slow_minus_fast_pp": 0.03935341717208879,
+      "slow_equal_date_pct": 0.319461942558691,
+      "fast_equal_date_pct": 0.2801085253866023,
+      "winning_dates": 50,
+      "block95_signed_pp": [
+        -0.07972323496792687,
+        0.5294909783388312
+      ]
+    },
+    "up_minus_down_interaction_5": {
+      "dates": 92,
+      "slow_fast_up_minus_down_pp": 0.19839096159868924,
+      "interval_pp": [
+        -0.14621006627396285,
+        0.5332802572862653
+      ]
+    },
+    "primary_20": {
+      "candidate_pairs": 4905,
+      "complete_pairs": 4833,
+      "dates": 89,
+      "industries": 26,
+      "signed_equal_date_pp": 0.12288731556565906,
+      "raw_equal_date_slow_minus_fast_pp": -0.6458127939838793,
+      "slow_equal_date_pct": 0.9328086741900382,
+      "fast_equal_date_pct": 1.5786214681739175,
+      "winning_dates": 48,
+      "block95_signed_pp": [
+        -0.3652302377574136,
+        0.593368461324695
+      ]
+    },
+    "up_20": {
+      "candidate_pairs": 2180,
+      "complete_pairs": 2139,
+      "dates": 89,
+      "industries": 25,
+      "signed_equal_date_pp": -0.6710206364216512,
+      "raw_equal_date_slow_minus_fast_pp": -0.6710206364216512,
+      "slow_equal_date_pct": 1.0626890924700432,
+      "fast_equal_date_pct": 1.7337097288916943,
+      "winning_dates": 36,
+      "block95_signed_pp": [
+        -1.480869371294056,
+        0.13379706817686118
+      ]
+    },
+    "down_20": {
+      "candidate_pairs": 2725,
+      "complete_pairs": 2694,
+      "dates": 89,
+      "industries": 25,
+      "signed_equal_date_pp": 0.6807577836423351,
+      "raw_equal_date_slow_minus_fast_pp": -0.6807577836423351,
+      "slow_equal_date_pct": 0.6180037735185507,
+      "fast_equal_date_pct": 1.2987615571608861,
+      "winning_dates": 57,
+      "block95_signed_pp": [
+        -0.01392597307502988,
+        1.3179574593175518
+      ]
+    },
+    "quiet_20": {
+      "candidate_pairs": 2690,
+      "complete_pairs": 2665,
+      "dates": 89,
+      "industries": 26,
+      "signed_equal_date_pp": -0.5173556318722655,
+      "raw_equal_date_slow_minus_fast_pp": -0.49419839945725613,
+      "slow_equal_date_pct": 0.904624069632233,
+      "fast_equal_date_pct": 1.398822469089489,
+      "winning_dates": 34,
+      "block95_signed_pp": [
+        -1.0159763783462146,
+        -0.023519531600486726
+      ]
+    },
+    "early_20": {
+      "candidate_pairs": 2670,
+      "complete_pairs": 2614,
+      "dates": 49,
+      "industries": 26,
+      "signed_equal_date_pp": 0.4416739668487527,
+      "raw_equal_date_slow_minus_fast_pp": -0.9572807283148885,
+      "slow_equal_date_pct": 0.8195067009765123,
+      "fast_equal_date_pct": 1.7767874292914008,
+      "winning_dates": 29,
+      "block95_signed_pp": [
+        -0.0367890615608619,
+        0.9300598602762478
+      ]
+    },
+    "late_20": {
+      "candidate_pairs": 2235,
+      "complete_pairs": 2219,
+      "dates": 40,
+      "industries": 24,
+      "signed_equal_date_pp": -0.2676263322561307,
+      "raw_equal_date_slow_minus_fast_pp": -0.2642645744283931,
+      "slow_equal_date_pct": 1.071603591376607,
+      "fast_equal_date_pct": 1.335868165805,
+      "winning_dates": 19,
+      "block95_signed_pp": [
+        -1.0962219039452235,
+        0.5074097804621645
+      ]
+    },
+    "positive_lag_sum_slow_20": {
+      "candidate_pairs": 2412,
+      "complete_pairs": 2368,
+      "dates": 89,
+      "industries": 25,
+      "signed_equal_date_pp": 0.0640872668733403,
+      "raw_equal_date_slow_minus_fast_pp": -0.1043231125886542,
+      "slow_equal_date_pct": 1.1424000501393434,
+      "fast_equal_date_pct": 1.2467231627279978,
+      "winning_dates": 48,
+      "block95_signed_pp": [
+        -0.6960055318101139,
+        0.7711943777976953
+      ]
+    },
+    "up_minus_down_interaction_20": {
+      "dates": 89,
+      "slow_fast_up_minus_down_pp": 0.00973714722068393,
+      "interval_pp": [
+        -0.9916026673932882,
+        0.962723207763694
+      ]
+    }
+  },
+  "decision_dates": 92,
+  "first_date": "2024-11-20",
+  "last_date": "2026-10-09",
+  "score_count_min_median_max": [
+    457.0,
+    463.0,
+    472.0
+  ]
+}

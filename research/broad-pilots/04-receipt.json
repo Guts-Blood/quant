@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "datasets/research-pilot-common/csi500.tsv": "34038ebb8ca5f4f711a16ff55e9654cdc0ea3a680c0d1056e17143900d68c67c",
+    "datasets/research-pilot-common/calendar.txt": "0ef65f214a5c25b61cb18455293788a357a8c9b2eb85801ccffde74af3bb25a6",
+    "datasets/research-pilot-common/corrections/membership.parquet": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+    "datasets/sector-shock/sources/shenwan.zip": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8"
+  },
+  "statement_pages": 138,
+  "original_pdfs": 182,
+  "raw_cache_first_last_utc": [
+    "2026-12-10T05:08:21.615149+00:00",
+    "2026-12-10T05:09:03.659658+00:00"
+  ],
+  "pdf_cache_first_last_utc": [
+    "2026-12-10T05:10:00.751387+00:00",
+    "2026-12-10T05:13:03.649913+00:00"
+  ],
+  "filing_availability": "date-only, strictly before formation",
+  "stated_endpoint": "2026-12-10",
+  "formation_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "outcome": "July to next June TTM, change versus latest completed FY / that FY revenue",
+  "input_coverage": "Current and three-years-prior annual CNY consolidated statements. Timestamp of original for current features only in original_subset; max(notice,update) for all other inputs except revised_diagnostic."
+}

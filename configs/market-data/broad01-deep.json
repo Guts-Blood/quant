@@ -1,0 +1,16 @@
+{
+  "independent_periods": ["2021-08", "2022-02", "2022-08", "2023-02", "2023-08", "2024-02"],
+  "independent_last_exit": "2024-08-30",
+  "discovery_periods": ["2024-08", "2025-02", "2025-08", "2026-02"],
+  "discovery_last_exit": "2026-08-31",
+  "initial_cash": 1000000,
+  "positions": 12,
+  "target_investment": 0.95,
+  "sample": "SHA256 of historical stock code, first byte below 192 (75% ex ante)",
+  "arms": ["normalized_top", "ttm_top", "matched_high", "matched_low"],
+  "primary_source": "original summary tables only, dated header and units, verify printed percentage, no vendor profit used for input sample",
+  "fees": "per side commission 3bp/minimum CNY5; transfer 0.2bp until 2022-04-28 inclusive then 0.1bp; sell tax 10bp before 2023-08-28 then 5bp; slippage 5bp each side, prior session 1% capacity",
+  "selection": "Largest remainder industry seats for both top portfolios; top earnings yield within industry. Matched controls within 1pp TTM E/P, 3x cap and minimum 1pp normalized yield spread, ranked by normalized spread with equal seats pro rata to feasible industry pairs.",
+  "outcome": "Annual earnings scaled by start cap; six-monthly unlevered long-only books. Separate discovery/earlier book starting at CNY1m, closed at common scheduled end open; earlier history was not part of original screen.",
+  "actions": "Disclosed settlement when available. For unsupported prior-close resets approximate cash credit from official reference; report counts and amount."
+}

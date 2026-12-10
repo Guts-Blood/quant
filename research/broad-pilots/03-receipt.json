@@ -1,0 +1,583 @@
+{
+  "protocol": "May close, historic CSI500; latest complete annual pair within two years. Positive E/P and latest consolidated annual profit; within year, sector and statement vintage, match two positive annual cash-conversion spreads to only most recent positive spread.",
+  "calipers": {
+    "quality": 0.03,
+    "ep": 0.04,
+    "margin": 0.08
+  },
+  "summary": {
+    "future_cfo": {
+      "pairs": 156,
+      "years": 5,
+      "positive_years": 4,
+      "persistent_mean": 0.076097900291,
+      "one_year_mean": 0.066262392371,
+      "spread": 0.009835507921,
+      "year_equal_spread": 0.008727752098,
+      "positive_pair_fraction": 0.538461538462
+    },
+    "full_year_cfo": {
+      "pairs": 120,
+      "years": 4,
+      "positive_years": 3,
+      "persistent_mean": 0.070160651263,
+      "one_year_mean": 0.056093447038,
+      "spread": 0.014067204224,
+      "year_equal_spread": 0.012650901904,
+      "positive_pair_fraction": 0.55
+    },
+    "future_charge": {
+      "pairs": 141,
+      "years": 5,
+      "positive_years": 3,
+      "persistent_mean": 0.010608117267,
+      "one_year_mean": 0.008691361611,
+      "spread": 0.001916755656,
+      "year_equal_spread": 0.001365327593,
+      "positive_pair_fraction": 0.510638297872
+    },
+    "future_quality": {
+      "pairs": 156,
+      "years": 5,
+      "positive_years": 4,
+      "persistent_mean": 0.02523869781,
+      "one_year_mean": 0.006203729757,
+      "spread": 0.019034968053,
+      "year_equal_spread": 0.017847171855,
+      "positive_pair_fraction": 0.589743589744
+    },
+    "r20": {
+      "pairs": 104,
+      "years": 3,
+      "positive_years": 2,
+      "persistent_mean": 0.026671667792,
+      "one_year_mean": 0.024843298496,
+      "spread": 0.001828369296,
+      "year_equal_spread": 0.001709375433,
+      "positive_pair_fraction": 0.557692307692
+    },
+    "r60": {
+      "pairs": 102,
+      "years": 3,
+      "positive_years": 2,
+      "persistent_mean": 0.039924778702,
+      "one_year_mean": 0.033789081482,
+      "spread": 0.00613569722,
+      "year_equal_spread": 0.007075131602,
+      "positive_pair_fraction": 0.558823529412
+    }
+  },
+  "excluding_utilities": {
+    "future_cfo": {
+      "pairs": 150,
+      "years": 5,
+      "positive_years": 3,
+      "persistent_mean": 0.076318045445,
+      "one_year_mean": 0.066950443635,
+      "spread": 0.00936760181,
+      "year_equal_spread": 0.008366259214,
+      "positive_pair_fraction": 0.526666666667
+    },
+    "full_year_cfo": {
+      "pairs": 116,
+      "years": 4,
+      "positive_years": 3,
+      "persistent_mean": 0.070087612189,
+      "one_year_mean": 0.056296260702,
+      "spread": 0.013791351487,
+      "year_equal_spread": 0.012135768844,
+      "positive_pair_fraction": 0.543103448276
+    },
+    "future_charge": {
+      "pairs": 137,
+      "years": 5,
+      "positive_years": 3,
+      "persistent_mean": 0.010819627737,
+      "one_year_mean": 0.008831833149,
+      "spread": 0.001987794588,
+      "year_equal_spread": 0.001508041247,
+      "positive_pair_fraction": 0.503649635036
+    },
+    "future_quality": {
+      "pairs": 150,
+      "years": 5,
+      "positive_years": 4,
+      "persistent_mean": 0.024546463698,
+      "one_year_mean": 0.005927555884,
+      "spread": 0.018618907814,
+      "year_equal_spread": 0.017608351778,
+      "positive_pair_fraction": 0.573333333333
+    },
+    "r20": {
+      "pairs": 101,
+      "years": 3,
+      "positive_years": 1,
+      "persistent_mean": 0.026388722812,
+      "one_year_mean": 0.025969582063,
+      "spread": 0.000419140749,
+      "year_equal_spread": 3.5433075e-05,
+      "positive_pair_fraction": 0.544554455446
+    },
+    "r60": {
+      "pairs": 99,
+      "years": 3,
+      "positive_years": 2,
+      "persistent_mean": 0.039540274522,
+      "one_year_mean": 0.035226500165,
+      "spread": 0.004313774357,
+      "year_equal_spread": 0.004651643088,
+      "positive_pair_fraction": 0.555555555556
+    }
+  },
+  "by_year": {
+    "2021": {
+      "future_cfo": {
+        "pairs": 42,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.072435199848,
+        "one_year_mean": 0.062522328521,
+        "spread": 0.009912871326,
+        "year_equal_spread": 0.009912871326,
+        "positive_pair_fraction": 0.5
+      },
+      "full_year_cfo": {
+        "pairs": 42,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.071353286321,
+        "one_year_mean": 0.064074687048,
+        "spread": 0.007278599273,
+        "year_equal_spread": 0.007278599273,
+        "positive_pair_fraction": 0.47619047619
+      },
+      "future_charge": {
+        "pairs": 37,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.018276592587,
+        "one_year_mean": 0.008601128554,
+        "spread": 0.009675464033,
+        "year_equal_spread": 0.009675464033,
+        "positive_pair_fraction": 0.486486486486
+      },
+      "future_quality": {
+        "pairs": 42,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.019996924007,
+        "one_year_mean": -0.011944244473,
+        "spread": 0.03194116848,
+        "year_equal_spread": 0.03194116848,
+        "positive_pair_fraction": 0.595238095238
+      },
+      "r20": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "r60": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      }
+    },
+    "2022": {
+      "future_cfo": {
+        "pairs": 27,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.072466351482,
+        "one_year_mean": 0.056005422856,
+        "spread": 0.016460928626,
+        "year_equal_spread": 0.016460928626,
+        "positive_pair_fraction": 0.740740740741
+      },
+      "full_year_cfo": {
+        "pairs": 27,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.079475330482,
+        "one_year_mean": 0.045439524764,
+        "spread": 0.034035805718,
+        "year_equal_spread": 0.034035805718,
+        "positive_pair_fraction": 0.666666666667
+      },
+      "future_charge": {
+        "pairs": 23,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.010898189999,
+        "one_year_mean": 0.016901163619,
+        "spread": -0.00600297362,
+        "year_equal_spread": -0.00600297362,
+        "positive_pair_fraction": 0.478260869565
+      },
+      "future_quality": {
+        "pairs": 27,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.025212082201,
+        "one_year_mean": 0.005574176141,
+        "spread": 0.01963790606,
+        "year_equal_spread": 0.01963790606,
+        "positive_pair_fraction": 0.555555555556
+      },
+      "r20": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "r60": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      }
+    },
+    "2023": {
+      "future_cfo": {
+        "pairs": 19,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.066426349924,
+        "one_year_mean": 0.069556685086,
+        "spread": -0.003130335161,
+        "year_equal_spread": -0.003130335161,
+        "positive_pair_fraction": 0.368421052632
+      },
+      "full_year_cfo": {
+        "pairs": 19,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.041386958671,
+        "one_year_mean": 0.054167120137,
+        "spread": -0.012780161466,
+        "year_equal_spread": -0.012780161466,
+        "positive_pair_fraction": 0.421052631579
+      },
+      "future_charge": {
+        "pairs": 16,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.008720195511,
+        "one_year_mean": 0.005168555701,
+        "spread": 0.00355163981,
+        "year_equal_spread": 0.00355163981,
+        "positive_pair_fraction": 0.5625
+      },
+      "future_quality": {
+        "pairs": 19,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.025337124064,
+        "one_year_mean": 0.010040123738,
+        "spread": 0.015297000326,
+        "year_equal_spread": 0.015297000326,
+        "positive_pair_fraction": 0.631578947368
+      },
+      "r20": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "r60": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      }
+    },
+    "2024": {
+      "future_cfo": {
+        "pairs": 32,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.066994253578,
+        "one_year_mean": 0.06669407606,
+        "spread": 0.000300177518,
+        "year_equal_spread": 0.000300177518,
+        "positive_pair_fraction": 0.5
+      },
+      "full_year_cfo": {
+        "pairs": 32,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.077820437134,
+        "one_year_mean": 0.055751073043,
+        "spread": 0.022069364092,
+        "year_equal_spread": 0.022069364092,
+        "positive_pair_fraction": 0.625
+      },
+      "future_charge": {
+        "pairs": 31,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.00652100317,
+        "one_year_mean": 0.008863426911,
+        "spread": -0.002342423742,
+        "year_equal_spread": -0.002342423742,
+        "positive_pair_fraction": 0.451612903226
+      },
+      "future_quality": {
+        "pairs": 32,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.015317437001,
+        "one_year_mean": 0.015844244902,
+        "spread": -0.000526807901,
+        "year_equal_spread": -0.000526807901,
+        "positive_pair_fraction": 0.5625
+      },
+      "r20": {
+        "pairs": 32,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": -0.006270117489,
+        "one_year_mean": -0.009066609306,
+        "spread": 0.002796491817,
+        "year_equal_spread": 0.002796491817,
+        "positive_pair_fraction": 0.46875
+      },
+      "r60": {
+        "pairs": 31,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": -0.069546771337,
+        "one_year_mean": -0.114006059038,
+        "spread": 0.0444592877,
+        "year_equal_spread": 0.0444592877,
+        "positive_pair_fraction": 0.58064516129
+      }
+    },
+    "2025": {
+      "future_cfo": {
+        "pairs": 36,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.096291272187,
+        "one_year_mean": 0.076196154006,
+        "spread": 0.02009511818,
+        "year_equal_spread": 0.02009511818,
+        "positive_pair_fraction": 0.555555555556
+      },
+      "full_year_cfo": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "future_charge": {
+        "pairs": 34,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.00668170625,
+        "one_year_mean": 0.004736774764,
+        "spread": 0.001944931486,
+        "year_equal_spread": 0.001944931486,
+        "positive_pair_fraction": 0.588235294118
+      },
+      "future_quality": {
+        "pairs": 36,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.040141013594,
+        "one_year_mean": 0.017254421285,
+        "spread": 0.022886592308,
+        "year_equal_spread": 0.022886592308,
+        "positive_pair_fraction": 0.611111111111
+      },
+      "r20": {
+        "pairs": 35,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.069949077646,
+        "one_year_mean": 0.077145174029,
+        "spread": -0.007196096383,
+        "year_equal_spread": -0.007196096383,
+        "positive_pair_fraction": 0.628571428571
+      },
+      "r60": {
+        "pairs": 34,
+        "years": 1,
+        "positive_years": 0,
+        "persistent_mean": 0.239654008642,
+        "one_year_mean": 0.275406420234,
+        "spread": -0.035752411592,
+        "year_equal_spread": -0.035752411592,
+        "positive_pair_fraction": 0.411764705882
+      }
+    },
+    "2026": {
+      "future_cfo": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "full_year_cfo": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "future_charge": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "future_quality": {
+        "pairs": 0,
+        "years": 0,
+        "positive_years": 0,
+        "persistent_mean": null,
+        "one_year_mean": null,
+        "spread": null,
+        "year_equal_spread": null,
+        "positive_pair_fraction": null
+      },
+      "r20": {
+        "pairs": 37,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": 0.014223770065,
+        "one_year_mean": 0.0046960392,
+        "spread": 0.009527730866,
+        "year_equal_spread": 0.009527730866,
+        "positive_pair_fraction": 0.567567567568
+      },
+      "r60": {
+        "pairs": 37,
+        "years": 1,
+        "positive_years": 1,
+        "persistent_mean": -0.051890782562,
+        "one_year_mean": -0.064409301259,
+        "spread": 0.012518518698,
+        "year_equal_spread": 0.012518518698,
+        "positive_pair_fraction": 0.675675675676
+      }
+    }
+  },
+  "by_fiscal_lag": {
+    "2": {
+      "future_cfo": {
+        "pairs": 156,
+        "years": 5,
+        "positive_years": 4,
+        "persistent_mean": 0.076097900291,
+        "one_year_mean": 0.066262392371,
+        "spread": 0.009835507921,
+        "year_equal_spread": 0.008727752098,
+        "positive_pair_fraction": 0.538461538462
+      },
+      "full_year_cfo": {
+        "pairs": 120,
+        "years": 4,
+        "positive_years": 3,
+        "persistent_mean": 0.070160651263,
+        "one_year_mean": 0.056093447038,
+        "spread": 0.014067204224,
+        "year_equal_spread": 0.012650901904,
+        "positive_pair_fraction": 0.55
+      },
+      "future_charge": {
+        "pairs": 141,
+        "years": 5,
+        "positive_years": 3,
+        "persistent_mean": 0.010608117267,
+        "one_year_mean": 0.008691361611,
+        "spread": 0.001916755656,
+        "year_equal_spread": 0.001365327593,
+        "positive_pair_fraction": 0.510638297872
+      },
+      "future_quality": {
+        "pairs": 156,
+        "years": 5,
+        "positive_years": 4,
+        "persistent_mean": 0.02523869781,
+        "one_year_mean": 0.006203729757,
+        "spread": 0.019034968053,
+        "year_equal_spread": 0.017847171855,
+        "positive_pair_fraction": 0.589743589744
+      },
+      "r20": {
+        "pairs": 104,
+        "years": 3,
+        "positive_years": 2,
+        "persistent_mean": 0.026671667792,
+        "one_year_mean": 0.024843298496,
+        "spread": 0.001828369296,
+        "year_equal_spread": 0.001709375433,
+        "positive_pair_fraction": 0.557692307692
+      },
+      "r60": {
+        "pairs": 102,
+        "years": 3,
+        "positive_years": 2,
+        "persistent_mean": 0.039924778702,
+        "one_year_mean": 0.033789081482,
+        "spread": 0.00613569722,
+        "year_equal_spread": 0.007075131602,
+        "positive_pair_fraction": 0.558823529412
+      }
+    }
+  },
+  "pairs": 193,
+  "issuers": 298,
+  "industries": 25,
+  "source_count": 81,
+  "source_digest": "3881a0e894e66139da48338459fa360ddc2165219733fe45f92693168d30f115",
+  "input_rows": 9069,
+  "original_fetch_time": "2026-12-10T05:09:06.826567+00:00",
+  "input_file_sha256": {
+    "datasets/sector-shock/sources/shenwan.zip": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+    "datasets/research-pilot-common/csi500.tsv": "34038ebb8ca5f4f711a16ff55e9654cdc0ea3a680c0d1056e17143900d68c67c",
+    "datasets/research-pilot-common/corrections/membership.parquet": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+    "datasets/sector-shock/sources/valuation.parquet": "aa9d51e494bda5a587112fed4cdae358bb54a5449e283d07e945ce61d34b1d57"
+  }
+}
