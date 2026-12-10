@@ -1,5 +1,7 @@
 # 因子与板块研究工作台
 
+[现金兑现 × E/P 的组合回测](cash-value/README.md)并列五个账户的累计回报、复合年化、Sharpe、回撤和 20／60 日 Rank IC。
+
 [打开交互工作台（HTML）](workbench.html) · [打开研究台账](studies.csv) · [线 1：低波＋价值](value.md) · [线 2：科技认知差](tech.md) · [板块研究](sectors.md) · [查看研究证据](evidence.md)
 
 [广义因子 01–06 实测及费后回测](broad-pilots/README.md)汇总六个方向的实测、三项费后对照回测及后续取舍。

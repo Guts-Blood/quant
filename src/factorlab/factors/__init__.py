@@ -10,6 +10,7 @@ from ..data.panel import prepare_panel
 from .broad import (
     capital_efficiency_change, cash_conversion_persistence, industry_price_delay,
     normalized_earnings_yield, operating_margin_improvement, trend_continuity,
+    two_year_cash_floor, cash_value_rank_blend,
 )
 from .earnings import announcement_return, standardized_unexpected_earnings
 from .price_volume import (
@@ -56,6 +57,16 @@ CATALOG = {
         "columns": ("cash_conversion_quality", "previous_year_cash_conversion_quality"),
         "function": cash_conversion_persistence,
         "hypothesis": "Repeated positive cash-flow-minus-profit predicts sustained cash generation.",
+    },
+    "two_year_cash_floor": {
+        "columns": ("current_cfo", "current_profit", "prior_cfo", "prior_profit"),
+        "function": two_year_cash_floor,
+        "hypothesis": "The weaker cash-conversion year distinguishes repeated from one-off cash backing.",
+    },
+    "cash_value_rank_blend": {
+        "columns": ("ep_percentile", "cash_percentile"),
+        "function": cash_value_rank_blend,
+        "hypothesis": "Profitability backed by operating cash improves the forward ranking of earnings yield.",
     },
     "capital_efficiency_change": {
         "columns": ("selected_operating_assets", "annual_revenue", "three_year_prior_operating_assets", "three_year_prior_revenue"),
@@ -126,4 +137,5 @@ __all__ = ["CATALOG", "compute", "reversal", "momentum", "low_volatility", "low_
            "low_downside_volatility", "low_idiosyncratic_volatility", "low_max_return",
            "earnings_yield", "standardized_unexpected_earnings", "announcement_return",
            "normalized_earnings_yield", "operating_margin_improvement", "cash_conversion_persistence",
-           "capital_efficiency_change", "trend_continuity", "industry_price_delay"]
+           "capital_efficiency_change", "trend_continuity", "industry_price_delay",
+           "two_year_cash_floor", "cash_value_rank_blend"]

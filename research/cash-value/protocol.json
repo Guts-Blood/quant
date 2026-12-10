@@ -1,0 +1,21 @@
+{
+  "first_signal": "2021-05-31",
+  "last_signal": "2026-05-29",
+  "last_exit": "2026-09-01",
+  "mark_through": "2026-09-08",
+  "split_first_late_signal": "2024-05-31",
+  "months": [2, 5, 8, 11],
+  "ic_horizons": [20, 60],
+  "positions": 12,
+  "initial_cash": 1000000,
+  "target_investment": 0.95,
+  "cost_multipliers": [1, 2],
+  "rf_annual": 0,
+  "annual_trading_days": 252,
+  "universe": "Each May fixes the filing cohort from historical CSI 500 nonfinancial firms, stratified 120-company sample per year. Require eligible current membership, sector, valid trading, non-ST, positive TTM E/P and positive consolidated profit in both fiscal years. Cohort is held fixed until the next May. At each later quarter only prices, current membership, industry and TTM E/P are updated.",
+  "cash_score": "Take the lower of the two fiscal-year scores (operating cash flow minus consolidated profit)/(abs(operating cash flow)+abs(consolidated profit)), comparing only companies with both years profitable. Sign equals cash flow > profit; saturation for nonpositive cash flow gives tied lows.",
+  "portfolios": {"equal_weight": "all common eligible names", "ep": "rank by trailing E/P", "cash_quality": "rank by two-year weaker cash conversion", "blend": "0.5 E/P percentile + 0.5 cash-score percentile, computed across each eligible cross-section with midranks", "screen": "two positive cash-minus-profit years, then E/P percentile. All failing names share bottom rank in the IC; portfolios hold cash for unfilled industry seats."},
+  "allocation": "One 12-seat largest-remainder allocation across industries, proportional to their representation in the common sample. Each factor selects inside these same quotas, codes break ties. Reference portfolio equally weights all eligible names at the same 95% target. No refilling unfilled orders.",
+  "execution": "After month-end score, trade at next open, keep previous names until the next rebalance, final liquidation at 2026-09-01 open, retry exits through 2026-09-08. Seasonal sensitivity buys after each May only, exits 60 sessions later and holds cash otherwise. No interest on cash. Commissions, tax, transfer fee, 1% prior-day volume cap, price limits, and 5bp adverse slippage follow broad01_deep_replay.",
+  "diagnostics": "Rank IC per date = Spearman(score, next open to open 20/60 sessions later, reference-adjusted gross stock return); date-equal mean, positive-date frequency, and industry-residual rank correlation. Score observable even when label missing. Chronological splits are retrospective, not new forward tests."
+}

@@ -1,0 +1,18 @@
+{
+  "market": {
+    "quote_files": 1320,
+    "quote_revision": "0025c1e4f94b3603f1ba763d06ee1462595cc3f6",
+    "valuation_sha256": "aa9d51e494bda5a587112fed4cdae358bb54a5449e283d07e945ce61d34b1d57",
+    "membership_interval_sha256": "34038ebb8ca5f4f711a16ff55e9654cdc0ea3a680c0d1056e17143900d68c67c",
+    "member_day_sha256": "7bf39c09e2161847b56967d36710936c27cafdf983277b90b00e574398e27699",
+    "industry_sha256": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+    "first": "2021-04-01",
+    "last": "2026-09-08"
+  },
+  "filings_sha256": "18c4583274a3fabe8187b487a8e613b72debf49d3c04fb900b2252490e0cbf98",
+  "action_sha256": "9b3bc6fb60069eda1e895cccf2d1e23125979eb495c058e0ce088e5f0cf90566",
+  "protocol_sha256": "f642343238a532da5bb0f21bb87a73855bc95f114a0dccc450180cd15f8934aa",
+  "unsettled": [],
+  "unverified_held_action_dates": 0,
+  "unexplained_held_resets": 0
+}

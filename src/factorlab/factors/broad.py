@@ -52,3 +52,21 @@ def industry_price_delay(contemporaneous_r2, full_r2):
     valid = full_r2.gt(1e-8) & full_r2.le(1.0 + 1e-10) & contemporaneous_r2.ge(-1e-10)
     valid &= contemporaneous_r2.le(full_r2 + 1e-10)
     return ((full_r2 - contemporaneous_r2) / full_r2.where(valid)).clip(0, 1)
+
+
+def two_year_cash_floor(current_cfo, current_profit, prior_cfo, prior_profit):
+    """Lower cash conversion in two profitable years, on a bounded comparable scale."""
+
+    def conversion(cash, profit):
+        denominator = cash.abs() + profit.abs()
+        return (cash - profit) / denominator.where(profit.gt(0))
+
+    current = conversion(current_cfo, current_profit)
+    prior = conversion(prior_cfo, prior_profit)
+    return pd.concat([current, prior], axis=1).min(axis=1, skipna=False)
+
+
+def cash_value_rank_blend(ep_percentile, cash_percentile):
+    """Equal weight of ranks measured on the same contemporaneous eligible stock pool."""
+    valid = ep_percentile.between(0, 1) & cash_percentile.between(0, 1)
+    return ((ep_percentile + cash_percentile) / 2).where(valid)
