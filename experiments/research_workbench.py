@@ -3,7 +3,10 @@ import argparse
 import csv
 import sys
 from datetime import date
+from itertools import chain
 from pathlib import Path
+
+from . import hypothesis_daily
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTER = ROOT / "research" / "studies.csv"
@@ -36,7 +39,7 @@ def display(rows, query):
 def display_evidence(study_id, cutoff, clock):
     visible = []
     with EVIDENCE.open(encoding="utf-8", newline="") as source:
-        for row in csv.DictReader(source):
+        for row in chain(csv.DictReader(source), hypothesis_daily.evidence_rows(hypothesis_daily.history())):
             if row["study_id"] != study_id:
                 continue
             published = date.fromisoformat(row["public_on"]) if row["public_on"] else None
@@ -76,7 +79,7 @@ def main():
             print(f"{label}  {value if value is not None else '暂无'}")
         return
     with REGISTER.open(encoding="utf-8", newline="") as source:
-        rows = list(csv.DictReader(source))
+        rows = hypothesis_daily.register_view(list(csv.DictReader(source)), hypothesis_daily.history())
     if args.evidence is not None:
         study_id = args.evidence.upper()
         if not any(row["编号"] == study_id for row in rows):

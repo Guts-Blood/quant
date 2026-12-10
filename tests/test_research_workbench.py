@@ -21,6 +21,7 @@ class EvidenceReplayTests(unittest.TestCase):
         argv = ["research_workbench", "--evidence", "NIST-PQC", *arguments]
         with (
             patch.object(research_workbench, "EVIDENCE") as path,
+            patch.object(research_workbench.hypothesis_daily, "history", return_value=[]),
             patch.object(sys, "argv", argv),
             redirect_stdout(result),
         ):

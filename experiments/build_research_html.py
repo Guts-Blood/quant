@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import re
 
+from . import hypothesis_daily
+
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "research/workbench.html"
 START = '<script type="application/json" id="dataset">'
@@ -55,21 +57,25 @@ def result_table(key, docs):
 
 
 def main():
+    days = hypothesis_daily.history()
     with (ROOT / "research/studies.csv").open(encoding="utf-8", newline="") as source:
-        rows = list(csv.DictReader(source))
+        rows = hypothesis_daily.register_view(list(csv.DictReader(source)), days)
     page = PAGE.read_text(encoding="utf-8")
     before, rest = page.split(START)
     _, after = rest.split("</script>", 1)
     paths = {r["依据（仓库相对路径）"] for r in rows}
     paths.update(re.findall(r'data-doc="([^"]+)"', before))
     paths.update(path for path, _, _ in TABLES.values())
+    latest_daily = f"research/hypotheses/daily/{days[-1]['day']}.md" if days else None
+    if latest_daily:
+        paths.add(latest_daily)
     docs = {path: (ROOT / path).read_text(encoding="utf-8") for path in sorted(paths)}
     for key in TABLES:
         start = f"<!-- report-table {key} -->"
         prefix, section = before.split(start)
         _, suffix = section.split("<!-- /report-table -->", 1)
         before = prefix + start + result_table(key, docs) + "<!-- /report-table -->" + suffix
-    data = json.dumps({"rows": rows, "docs": docs}, ensure_ascii=False).replace("<", r"\u003c")
+    data = json.dumps({"rows": rows, "docs": docs, "latest_daily": latest_daily}, ensure_ascii=False).replace("<", r"\u003c")
     updated = before + START + data + "</script>" + after
     if updated != page:
         PAGE.write_text(updated, encoding="utf-8")
