@@ -8,6 +8,6 @@
 
 **对照与改判**　对比同业同起点的下一完整财年经营现金流／平均资产。扩产后反超、延付或客户资金反转都可能推翻判断。调出公司继续追踪。
 
-**研究入口**　[原始年报清单](../cash-value/filings.csv) · [历史组合](../cash-value/README.md)
+**研究入口**　[12 月 13 日核验](../rounds/2026-12-13/README.md) · [原始年报清单](../cash-value/filings.csv) · [历史组合](../cash-value/README.md)
 
 运行 `python -m experiments.research_workbench --direction CF` 看关联旧编号和历史阶段。优先级以路线图为准。独立预测或盲裁只接收限定材料。

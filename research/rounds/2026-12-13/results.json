@@ -1,0 +1,179 @@
+{
+  "candidates": {
+    "fy2024_in_original_panel": {
+      "not_in_panel": 31,
+      "parse_unresolved": 2,
+      "verified": 81
+    },
+    "q3_units": {
+      "元": 113,
+      "千元": 1
+    }
+  },
+  "meters": {
+    "300360-2026-1": {
+      "fixed_price_change": 0.048980586503111635,
+      "total_change": -0.02684191613154019
+    },
+    "300360-2026-2": {
+      "fixed_price_change": 0.228217449506717,
+      "total_change": 0.5067886195784075
+    },
+    "603556-2025-1": {
+      "fixed_price_change": null,
+      "total_change": -0.5347561445513752
+    },
+    "603556-2025-2": {
+      "fixed_price_change": -0.2707956887652022,
+      "total_change": 0.06723563072905558
+    }
+  },
+  "original": {
+    "by_previous_event": {
+      "0": {
+        "hit": 59,
+        "max_rate": 0.6167400881057269,
+        "min_rate": 0.2599118942731278,
+        "observed": 146,
+        "total": 227
+      },
+      "1": {
+        "hit": 176,
+        "max_rate": 0.8170731707317073,
+        "min_rate": 0.5365853658536586,
+        "observed": 236,
+        "total": 328
+      }
+    },
+    "conditional_brier": 0.22242310391396602,
+    "lower_difference": -0.08015472225206832,
+    "paired": 382,
+    "pooled_brier": 0.23757343494988264,
+    "scored": 306,
+    "upper_difference": 0.5571612764585795,
+    "yearly": {
+      "2022": {
+        "conditional_brier": 0.28122921599285233,
+        "counts_prev_then_current": {
+          "00": 11,
+          "01": 15,
+          "10": 18,
+          "11": 30
+        },
+        "paired": 74,
+        "pooled_brier": 0.23836558451943068
+      },
+      "2023": {
+        "conditional_brier": 0.22047492315084155,
+        "counts_prev_then_current": {
+          "00": 19,
+          "01": 9,
+          "10": 14,
+          "11": 31
+        },
+        "paired": 73,
+        "pooled_brier": 0.2517840710735021
+      },
+      "2024": {
+        "conditional_brier": 0.20666073233973714,
+        "counts_prev_then_current": {
+          "00": 20,
+          "01": 15,
+          "10": 9,
+          "11": 34
+        },
+        "paired": 78,
+        "pooled_brier": 0.23493941120607786
+      },
+      "2025": {
+        "conditional_brier": 0.18563334940360005,
+        "counts_prev_then_current": {
+          "00": 20,
+          "01": 14,
+          "10": 7,
+          "11": 40
+        },
+        "paired": 81,
+        "pooled_brier": 0.22657909355291964
+      }
+    }
+  },
+  "supplemented": {
+    "by_previous_event": {
+      "0": {
+        "hit": 64,
+        "max_rate": 0.5682819383259912,
+        "min_rate": 0.28193832599118945,
+        "observed": 162,
+        "total": 227
+      },
+      "1": {
+        "hit": 190,
+        "max_rate": 0.7987804878048781,
+        "min_rate": 0.5792682926829268,
+        "observed": 256,
+        "total": 328
+      }
+    },
+    "conditional_brier": 0.2193176497918528,
+    "lower_difference": 0.010986354356935624,
+    "paired": 418,
+    "pooled_brier": 0.23934108926834638,
+    "scored": 340,
+    "upper_difference": 0.5168421618136887,
+    "yearly": {
+      "2022": {
+        "conditional_brier": 0.2733887733887734,
+        "counts_prev_then_current": {
+          "00": 11,
+          "01": 15,
+          "10": 18,
+          "11": 30
+        },
+        "paired": 74,
+        "pooled_brier": 0.23833192567567568
+      },
+      "2023": {
+        "conditional_brier": 0.22103890132736287,
+        "counts_prev_then_current": {
+          "00": 20,
+          "01": 9,
+          "10": 14,
+          "11": 31
+        },
+        "paired": 74,
+        "pooled_brier": 0.253235357131461
+      },
+      "2024": {
+        "conditional_brier": 0.20566288684702763,
+        "counts_prev_then_current": {
+          "00": 20,
+          "01": 15,
+          "10": 9,
+          "11": 35
+        },
+        "paired": 79,
+        "pooled_brier": 0.2343768871434638
+      },
+      "2025": {
+        "conditional_brier": 0.19232730034797066,
+        "counts_prev_then_current": {
+          "00": 30,
+          "01": 18,
+          "10": 12,
+          "11": 53
+        },
+        "paired": 113,
+        "pooled_brier": 0.23437360477146912
+      }
+    }
+  },
+  "unmatched_after": {
+    "not_in_panel": 123,
+    "parse_unresolved": 14
+  },
+  "unmatched_before": {
+    "not_in_panel": 159,
+    "parse_unresolved": 14
+  }
+}

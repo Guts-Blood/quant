@@ -8,14 +8,16 @@
 
 现金兑现与未来经营现金流的关系值得继续验证。历史组合收益受少数大涨股影响，暂不据此增加策略权重。下一笔研究投入取决于两项结果，财报附注能否改善同题预测，以及客户采购数据能否领先供应商的披露。[证据与改判条件](FINDINGS.md) · [六项先导研究](six-studies/README.md)
 
+[12 月 13 日研究进展](rounds/2026-12-13/README.md)　补入 36 个公司年，核对 114 份三季报，复查电表采购价格。
+
 ## 当前安排
 
 <!-- agenda -->
 | 方向 | 顺序 | 本轮任务 |
 |---|---|---|
-| [CF · 现金流与企业价值](directions/cash-flow.md) | NOW · 25% | 补查缺失的 173 个公司年，核对客户款和资本开支 |
-| [FCST · AI 预测与校准](directions/forecasting.md) | NOW · 25% | 准备 114 家公司的同题盲测，名单仍是草案 |
-| [SC · 产业链领先信息](directions/supply-chain.md) | NOW · 30% | 补全电网标包、时间与价格分母 |
+| [CF · 现金流与企业价值](directions/cash-flow.md) | NOW · 25% | 追踪剩余 137 个公司年，先复核 14 份解析未通过的原件 |
+| [FCST · AI 预测与校准](directions/forecasting.md) | NOW · 25% | 核对 114 份三季报数字与附注，补查 33 家历史数据 |
+| [SC · 产业链领先信息](directions/supply-chain.md) | NOW · 30% | 核对买方全量标包、材料成本与交付节奏 |
 | [EXP · 价格隐含预期](directions/implied-expectations.md) | NEXT · 10% | 独立预测封存后再做反向估值 |
 | [TECH · 技术与商业化](directions/technology.md) | WATCH · 5% | 跟踪技术验收与付费方 |
 | [TAIL · 极端收益与组合](directions/tail-returns.md) | WATCH · 5% | 分期归因，预留新样本 |

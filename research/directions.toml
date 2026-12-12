@@ -7,21 +7,21 @@ title = "现金流与企业价值"
 page = "directions/cash-flow.md"
 pilot = "six-studies/01/README.md"
 parent = "B-03"
-studies = ["B-03", "B-03-EP", "B-04", "QUALITY", "Q-D", "GROWTH-CAPITAL", "V-DIV", "V-STAB"]
+studies = ["CF-001", "B-03", "B-03-EP", "B-04", "QUALITY", "Q-D", "GROWTH-CAPITAL", "V-DIV", "V-STAB"]
 
 [directions.FCST]
 title = "AI 预测与校准"
 page = "directions/forecasting.md"
 pilot = "six-studies/06/README.md"
 parent = "B-03"
-studies = ["B-03", "T-PEER", "GOLD-REAL-20261210", "CSI-REL-20261210", "MAZDA-CAE-20261210"]
+studies = ["FCST-001", "B-03", "T-PEER", "GOLD-REAL-20261210", "CSI-REL-20261210", "MAZDA-CAE-20261210"]
 
 [directions.SC]
 title = "产业链领先信息"
 page = "directions/supply-chain.md"
 pilot = "six-studies/03/README.md"
 parent = "T-LEAD"
-studies = ["T-LEAD", "T-PEER", "SECTOR-ROT", "B-06"]
+studies = ["SC-001", "T-LEAD", "T-PEER", "SECTOR-ROT", "B-06"]
 
 [directions.EXP]
 title = "价格隐含预期"
