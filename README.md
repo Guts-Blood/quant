@@ -1,8 +1,8 @@
-# A 股日频因子研究 · FactorLab
+# FactorLab ｜ A 股投资研究
 
-用普通 Python 在本地计算因子、检查预测能力，再按明确的成交规则回测组合。内置短期反转、动量、低波动和盈利收益率。每次实验生成一份可离线打开的 HTML 报告，以及逐日因子、持仓、委托和净值 CSV。
+[**进入研究决策首页**](research/README.md)　·　[当前路线图](research/ROADMAP.md)　·　[核心结论](research/FINDINGS.md)　·　[模型工作约定](AGENTS.md)
 
-[进入因子与板块研究工作台](research/README.md) · [搜索研究台账](research/studies.csv)
+从财报、客户采购和技术采用证据形成经营预测，再对照价格隐含预期与可执行组合。先看[投资逻辑](research/THESIS.md)，需要复现时按[任务指南](docs/README.md)选择材料。离线查看请下载 [workbench.html](research/workbench.html) 后用浏览器打开。
 
 ## 第一次运行
 

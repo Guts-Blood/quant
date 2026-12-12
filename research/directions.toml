@@ -1,0 +1,45 @@
+# 基础卡显式加入日报。日报新卡仍从已封存的 JSON 重放。
+daily_ids = ["GROWTH-CAPITAL", "NIST-PQC"]
+
+# studies 是相关历史编号，允许交叉引用。pilot 指向先导报告，不会产生新预测。
+[directions.CF]
+title = "现金流与企业价值"
+page = "directions/cash-flow.md"
+pilot = "six-studies/01/README.md"
+parent = "B-03"
+studies = ["B-03", "B-03-EP", "B-04", "QUALITY", "Q-D", "GROWTH-CAPITAL", "V-DIV", "V-STAB"]
+
+[directions.FCST]
+title = "AI 预测与校准"
+page = "directions/forecasting.md"
+pilot = "six-studies/06/README.md"
+parent = "B-03"
+studies = ["B-03", "T-PEER", "GOLD-REAL-20261210", "CSI-REL-20261210", "MAZDA-CAE-20261210"]
+
+[directions.SC]
+title = "产业链领先信息"
+page = "directions/supply-chain.md"
+pilot = "six-studies/03/README.md"
+parent = "T-LEAD"
+studies = ["T-LEAD", "T-PEER", "SECTOR-ROT", "B-06"]
+
+[directions.EXP]
+title = "价格隐含预期"
+page = "directions/implied-expectations.md"
+pilot = "six-studies/02/README.md"
+parent = "DCF"
+studies = ["DCF", "B-01", "B-02", "V-ATTR", "EP-FWD", "Q-B", "T-NEGLECT"]
+
+[directions.TECH]
+title = "技术与商业化"
+page = "directions/technology.md"
+pilot = "six-studies/04/README.md"
+parent = "MAZDA-CAE-20261210"
+studies = ["MAZDA-CAE-20261210", "NIST-PQC", "T-UNIV", "T-SUE", "T-PREANN", "T-LEAD", "PEAD-HOLD"]
+
+[directions.TAIL]
+title = "极端收益与组合"
+page = "directions/tail-returns.md"
+pilot = "six-studies/05/README.md"
+parent = "B-03-EP"
+studies = ["B-03-EP", "SECTOR-ATTR", "V-LOWVOL", "VALUE-VOL", "IV30", "EP-FWD", "T-CROWD", "Q-A", "V-THINVOL", "B-05", "REV-2", "BREAK-5", "PEAD-5", "Q-C", "STYLE-EXT"]

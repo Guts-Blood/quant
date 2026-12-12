@@ -6,7 +6,7 @@ from datetime import date
 from itertools import chain
 from pathlib import Path
 
-from . import hypothesis_daily
+from . import hypothesis_daily, research_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTER = ROOT / "research" / "studies.csv"
@@ -59,6 +59,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--search", metavar="关键词", help="按全部关键词筛选，输入编号可查看单项")
+    directions = research_catalog.catalog()["directions"]
+    group.add_argument("--direction", type=str.upper, choices=directions, help="按长期方向查询关联研究")
     group.add_argument("--ep-status", action="store_true", help="只读核验当前正式 E/P 账本")
     group.add_argument("--evidence", metavar="编号", help="按研究编号列出原始证据")
     parser.add_argument("--as-of", type=date.fromisoformat, metavar="YYYY-MM-DD", help="证据截止日，包含当日")
@@ -85,6 +87,12 @@ def main():
         if not any(row["编号"] == study_id for row in rows):
             parser.error(f"台账中没有研究编号 {study_id}")
         display_evidence(study_id, args.as_of, args.clock or "observed")
+        return
+    if args.direction:
+        route = directions[args.direction]
+        print(f"{args.direction} · {route['title']}  research/{route['page']}")
+        print(f"先导报告  research/{route['pilot']}")
+        display([r for r in rows if r["编号"] in route["studies"]], "")
         return
     display(rows, args.search or "")
     if args.search is None and sys.stdin.isatty():
