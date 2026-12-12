@@ -4,7 +4,6 @@ import hashlib
 import html
 import json
 import re
-import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, time as day_time
@@ -159,23 +158,21 @@ def relative_returns(bodies, cutoff):
 
 
 def local_receipts(cutoff):
-    with (ROOT / "research/studies.csv").open(encoding="utf-8", newline="") as stream:
+    """Only published revisions count. Moving or editing a report never issues evidence."""
+    with (ROOT / "research/receipts/publications.csv").open(encoding="utf-8", newline="") as stream:
         rows = list(csv.DictReader(stream))
     records = []
+    seen = set()
     for row in rows:
-        path = row["依据（仓库相对路径）"]
-        parts = Path(path).parts
-        if len(parts) < 3 or parts[0] != "research" or parts[1] == "hypotheses":
-            continue
-        revision = subprocess.check_output(["git", "log", "-1", "--format=%H %cI", "--", path],
-                                           cwd=ROOT, text=True).strip()
-        if not revision:
-            continue
-        sha, stamp = revision.split()
-        when = datetime.fromisoformat(stamp)
+        sha = row["revision"]
+        key = f"repo-{row['study_id']}-{sha[:12]}"
+        when = datetime.fromisoformat(row["public_at"])
+        if not re.fullmatch("[0-9a-f]{40}", sha) or key in seen or when.tzinfo is None:
+            raise ValueError(f"研究回执版本、时间或编号无效 {key}")
+        seen.add(key)
         if when <= cutoff:
-            records.append(item(f"repo-{row['编号']}-{sha[:12]}", row["研究"], row["已知证据"],
-                                f"{REPO}/blob/{sha}/{path}", when))
+            records.append(item(key, row["title"], row["fact"],
+                                f"{REPO}/blob/{sha}/{row['source_path']}", when))
     return records
 
 
@@ -212,7 +209,7 @@ def collect_sources(cutoff, start, raw_dir):
             latest = max((datetime.fromisoformat(r["public_at"]) for r in records), default=None)
             return {"source": name, "status": "ok", "latest": latest.isoformat() if latest else None,
                     "count": len(recent), "archives": archive}, recent
-        except (OSError, ValueError, KeyError, IndexError, TypeError, ET.ParseError, subprocess.SubprocessError) as exc:
+        except (OSError, ValueError, KeyError, IndexError, TypeError, ET.ParseError) as exc:
             return {"source": name, "status": "error", "reason": str(exc)[:250], "archives": archive}, []
 
     with ThreadPoolExecutor(max_workers=len(names)) as pool:

@@ -8,6 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from .research_catalog import catalog
 from .hypothesis_sources import ROOT, SHANGHAI, collect_sources, download, item, news_key
 
 DAILY = ROOT / "research/hypotheses/daily"
@@ -58,8 +59,9 @@ def base_rows():
 
 def tracking(rows, days):
     cases = {}
+    daily_ids = set(catalog()["daily_ids"])
     for row in rows:
-        if row["依据（仓库相对路径）"].startswith("research/hypotheses/"):
+        if row["编号"] in daily_ids:
             cases[row["编号"]] = {"id": row["编号"], "title": row["研究"], "claim": row["推进条件"],
                                  "status": row["阶段"], "finding": row["已知证据"],
                                  "next": row["下一步"], "review_on": None, "last": row["最近核验"]}
