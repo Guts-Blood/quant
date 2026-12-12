@@ -1,8 +1,8 @@
 """One source for research routing. Study IDs and frozen evidence stay independent of paths."""
 
-from pathlib import Path
 import re
 import tomllib
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "research"

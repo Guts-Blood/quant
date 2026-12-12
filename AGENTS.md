@@ -9,7 +9,7 @@
 | 独立预测 | 在全新受限会话中只接收题目、允许的提示和截止时点输入包 | 不加载首页、结论、基线、其他预测、后续披露或联网检索。若已见禁用材料，报告污染并交回管理者换会话。 |
 | 盲裁 | 独立接收事件定义、触发条件、期限和裁决原件 | 先记录结果或缺失原因，再由管理者关联预测评分。 |
 | 研究管理、选题 | [首页](research/README.md)、[核心逻辑](research/THESIS.md)、[路线图](research/ROADMAP.md) | 只展开相关方向页、[对应结论](research/FINDINGS.md)、先导报告及最强反例。历史计划不决定现在的顺序。 |
-| 具体研究、复核 | 对应方向页、[假设模板](research/assumption-verification.md)与原始登记 | 日报另读[封存流程](research/hypotheses/daily/README.md)。产生可观察中间量、对照、反例、改判条件与回执。 |
+| 具体研究、复核 | 对应方向页、[假设模板](research/assumption-verification.md)与原始登记 | 预测管理者读[登记与评分](research/forecasts/README.md)。日报另读[封存流程](research/hypotheses/daily/README.md)。产生可观察中间量、对照、反例、改判条件与回执。 |
 | 工程、复现 | [运行入口](README.md)、[按任务选读的方法与配置](docs/README.md) | 只看适用的协议、数据版本、源码和测试。重放旧研究保留原窗口和成本。 |
 
 ## 研究与回测

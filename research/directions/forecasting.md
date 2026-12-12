@@ -8,6 +8,6 @@ FCST-001 拟判断首发年报中经营现金流净额是否大于合并净利�
 
 **对照与改判**　与按上年状态分组的概率对照。首报配对 Brier 越低越好。拒答、晚到、泄漏、未触发及缺失分别计数。裁决前隐藏预测，更新版另报。
 
-**研究入口**　[候选草案](../six-studies/06/candidates.csv) · [历史基线](../six-studies/06/receipt.json)
+**研究入口**　[预测登记与评分](../forecasts/README.md) · [候选草案](../six-studies/06/candidates.csv) · [历史基线](../six-studies/06/receipt.json)
 
 运行 `python -m experiments.research_workbench --direction FCST` 看关联旧编号和历史阶段。优先级以路线图为准。独立预测或盲裁只接收限定材料。

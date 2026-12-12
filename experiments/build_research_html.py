@@ -70,7 +70,7 @@ def render():
     paths = {r["依据（仓库相对路径）"] for r in rows}
     for direction in plan.values():
         paths.update("research/" + direction[key] for key in ("page", "pilot"))
-    paths.update(["research/archive/README.md", "research/archive/proposals/quarterly.md"])
+    paths.update(["research/forecasts/README.md", "research/archive/README.md", "research/archive/proposals/quarterly.md"])
     paths.update(re.findall(r'data-doc="([^"]+)"', before))
     paths.update(path for path, _, _ in TABLES.values())
     latest_daily = f"research/hypotheses/daily/{days[-1]['day']}.md" if days else None
