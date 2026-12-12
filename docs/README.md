@@ -15,7 +15,7 @@
 
 ## 日常操作
 
-在仓库根目录运行。工作台的浏览器关注和笔记仅随本地浏览器或下载副本保存。
+在仓库根目录运行。入口与旧命令映射见[实验目录](../experiments/README.md)。工作台的浏览器关注和笔记仅随本地浏览器或下载副本保存。
 
 ```sh
 python -m experiments.research_workbench --search B-03-EP
