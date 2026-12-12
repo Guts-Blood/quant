@@ -1,0 +1,139 @@
+{
+  "n": 20000,
+  "seed": 20261212,
+  "files": {
+    "protocol.json": "f642343238a532da5bb0f21bb87a73855bc95f114a0dccc450180cd15f8934aa",
+    "replay-receipt.json": "0c265650cf02ddd0b647056814f5b7517a43ece6f471f30dee3879b336bbff34",
+    "scores.csv": "7ec13ec30dce274d7defd2c99999d01b8c547fa94fd2c3109299c45fc4c98f67",
+    "selections.csv": "7ef31564da8320c07e14f5816cefc0db416bb89c46ace2b6b0253188e05b6c8a",
+    "nav.csv.gz": "c1db99b9ef5dd90b9d1fe68639910cad1f2bf89722ce498ac55770a2cb4a3cb8"
+  },
+  "summary": [
+    {
+      "arm": "blend",
+      "seats": 252,
+      "companies": 77,
+      "floor_winners": 12,
+      "floor_eligible": 71,
+      "mean_winner": 0.5473449548749375,
+      "winner": {
+        "events": 16,
+        "unique": 14,
+        "captured_dates": 12,
+        "available": 92,
+        "reachable": 73,
+        "expected": 15.004365079365078,
+        "random_interval": [
+          9.0,
+          22.0
+        ],
+        "random_at_least": 0.4291,
+        "early": 8,
+        "late": 8
+      },
+      "loser": {
+        "events": 14,
+        "unique": 13,
+        "captured_dates": 9,
+        "available": 92,
+        "reachable": 69,
+        "expected": 14.353968253968253,
+        "random_interval": [
+          8.0,
+          21.0
+        ],
+        "random_at_least": 0.59965,
+        "early": 11,
+        "late": 3
+      },
+      "mean60": 0.033025451499095235,
+      "upper60": 0.03475206062698016,
+      "middle60": 0.013549692964119045,
+      "lower60": -0.015276302092003965
+    },
+    {
+      "arm": "cash_quality",
+      "seats": 252,
+      "companies": 58,
+      "floor_winners": 16,
+      "floor_eligible": 71,
+      "mean_winner": 0.5687227305941579,
+      "winner": {
+        "events": 19,
+        "unique": 16,
+        "captured_dates": 15,
+        "available": 92,
+        "reachable": 73,
+        "expected": 15.004365079365078,
+        "random_interval": [
+          9.0,
+          22.0
+        ],
+        "random_at_least": 0.14585,
+        "early": 11,
+        "late": 8
+      },
+      "loser": {
+        "events": 13,
+        "unique": 10,
+        "captured_dates": 11,
+        "available": 92,
+        "reachable": 69,
+        "expected": 14.353968253968253,
+        "random_interval": [
+          8.0,
+          21.0
+        ],
+        "random_at_least": 0.7179,
+        "early": 7,
+        "late": 6
+      },
+      "mean60": 0.034109443244313496,
+      "upper60": 0.04287988841781349,
+      "middle60": 0.002753481855837298,
+      "lower60": -0.011523927029337301
+    },
+    {
+      "arm": "ep",
+      "seats": 252,
+      "companies": 66,
+      "floor_winners": 8,
+      "floor_eligible": 71,
+      "mean_winner": 0.4566244786845,
+      "winner": {
+        "events": 12,
+        "unique": 9,
+        "captured_dates": 9,
+        "available": 92,
+        "reachable": 73,
+        "expected": 15.004365079365078,
+        "random_interval": [
+          9.0,
+          22.0
+        ],
+        "random_at_least": 0.86255,
+        "early": 5,
+        "late": 7
+      },
+      "loser": {
+        "events": 15,
+        "unique": 15,
+        "captured_dates": 9,
+        "available": 92,
+        "reachable": 69,
+        "expected": 14.353968253968253,
+        "random_interval": [
+          8.0,
+          21.0
+        ],
+        "random_at_least": 0.47645,
+        "early": 11,
+        "late": 4
+      },
+      "mean60": 0.021326102830420638,
+      "upper60": 0.021744022794500002,
+      "middle60": 0.016471745036365077,
+      "lower60": -0.016889665000444445
+    }
+  ]
+}

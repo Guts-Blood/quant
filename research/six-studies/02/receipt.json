@@ -1,0 +1,149 @@
+{
+  "source": "research@004f2fc",
+  "historical": true,
+  "price_context": "docs/EXECUTION_PILOT.md, historical price",
+  "original_historical_sources": {
+    "Q3": [
+      "https://static.cninfo.com.cn/finalpage/2023-10-28/1218181863.PDF",
+      "a71756eb781d048420c982a2c929b6153e3ee208a2f75181ef4df78aaff459c1"
+    ],
+    "annual": [
+      "https://static.cninfo.com.cn/finalpage/2024-04-20/1219698446.PDF",
+      "dac4697df7ccc63ab968e22116d055778d8acf56f16f9617883deb665c31b9fd"
+    ]
+  },
+  "signal": "2023-12-08T16:00:00+08:00",
+  "ev_bridge": {
+    "market_cap": 16978118907.6,
+    "debt": 37173703481.0,
+    "cash": 19235194252.68,
+    "minority_interests": 6679390652.06,
+    "nonoperating_assets": 7220339887.45,
+    "operating_enterprise_value": 34375678900.53
+  },
+  "annualized_revenue": 62542592610.93333,
+  "same_report_prior_margin": 0.06306141854781167,
+  "reported_margin": 0.046826741992059495,
+  "ex_post_annual_margin": 0.03505993009277175,
+  "ex_post_annual_revenue": 74193254649.88,
+  "revenue_scale_error": -0.1570312839614123,
+  "baseline_ev_yuan": [
+    21243031934.36322,
+    24144959846.05964,
+    19672859123.330936
+  ],
+  "growth_solver": {
+    "method_version": "risk_expectations_v1",
+    "status": "no_bracketed_root",
+    "roots": [],
+    "uniqueness": "not_proven_by_grid_search",
+    "target_enterprise_value": 34375678900.53,
+    "growth_bounds": [
+      -0.5,
+      1.0
+    ],
+    "grid_steps": 512,
+    "assumptions": {
+      "tax_rate": 0.25,
+      "sales_to_capital": 1.0,
+      "discount_rate": 0.09,
+      "terminal_growth": 0.02,
+      "terminal_roic": 0.08,
+      "base_revenue": 62542592610.93333,
+      "operating_margins": [
+        0.046826741992059495,
+        0.046826741992059495,
+        0.046826741992059495,
+        0.046826741992059495,
+        0.046826741992059495
+      ],
+      "terminal_margin": 0.046826741992059495
+    },
+    "quality_flags": [
+      "conditional_model_estimate",
+      "not_a_market_forecast",
+      "no_capital_release_on_declining_revenue"
+    ]
+  },
+  "margin_grid": [
+    {
+      "growth": -0.03,
+      "discount_rate": 0.08,
+      "required_margin": 0.06592679326156801,
+      "terminal_share": 0.6703442525775889,
+      "gap_pp": 1.910005126950852,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": -0.03,
+      "discount_rate": 0.09,
+      "required_margin": 0.07577548495199088,
+      "terminal_share": 0.6306728871892676,
+      "gap_pp": 2.894874295993138,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": -0.03,
+      "discount_rate": 0.1,
+      "required_margin": 0.08539580654493363,
+      "terminal_share": 0.5941404189379255,
+      "gap_pp": 3.8569064552874135,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": 0,
+      "discount_rate": 0.08,
+      "required_margin": 0.05784056516251161,
+      "terminal_share": 0.6848726052298646,
+      "gap_pp": 1.1013823170452117,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": 0,
+      "discount_rate": 0.09,
+      "required_margin": 0.06666820143582465,
+      "terminal_share": 0.6461532069085336,
+      "gap_pp": 1.9841459443765155,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": 0,
+      "discount_rate": 0.1,
+      "required_margin": 0.07533123557984961,
+      "terminal_share": 0.6103359799841711,
+      "gap_pp": 2.850449358779011,
+      "residual_yuan": 0.0
+    },
+    {
+      "growth": 0.03,
+      "discount_rate": 0.08,
+      "required_margin": 0.06258724864135382,
+      "terminal_share": 0.8591109427327995,
+      "gap_pp": 1.576050664929432,
+      "residual_yuan": 1.52587890625e-05
+    },
+    {
+      "growth": 0.03,
+      "discount_rate": 0.09,
+      "required_margin": 0.07196968289298376,
+      "terminal_share": 0.8086348937187544,
+      "gap_pp": 2.514294090092427,
+      "residual_yuan": 7.62939453125e-06
+    },
+    {
+      "growth": 0.03,
+      "discount_rate": 0.1,
+      "required_margin": 0.08113369577157706,
+      "terminal_share": 0.7620461352061527,
+      "gap_pp": 3.430695377951756,
+      "residual_yuan": 0.0
+    }
+  ],
+  "source_hashes": {
+    "configs/market-data/pilot-dcf.json": "d135c97bbbbb445dce5be49f0985e932af9e064b4d1effb5187056da7992cccd",
+    "configs/market-data/pilot-disclosures.json": "048b3ea26a717f25a8ecf4b9dc340fb2a78fd7850216337531f27df2b0a2aff2",
+    "experiments/legacy_pilot/risk_expectations.py": "80a51f8096933d9421d073ce2e48a42442da3ebfdf38f8a8d7ea581f7ac23595"
+  },
+  "protocol_sha256": "1473436c1c83c3b2a062d39138aa47d923db5baccac1e468d58cbdeb90845202",
+  "program_sha256": "d0027a712d152c7930bbfdc7b5ff477330db89ae47a7deee52447eceb25839f6"
+}

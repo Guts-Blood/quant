@@ -1,0 +1,62 @@
+{
+  "revision": "004f2fc511c4686549bbd94e941fb3da935219f0",
+  "published": {
+    "daily_reports": 2,
+    "unique_case_ids": 5,
+    "new": 3,
+    "reviews": 5,
+    "evidence_rows": 13,
+    "numeric_forecasts": 0,
+    "brier": null
+  },
+  "historical_benchmark": {
+    "paired_years": 382,
+    "count_transition": {
+      "1->1": 176,
+      "0->0": 87,
+      "0->1": 59,
+      "1->0": 60
+    },
+    "labelled": 306,
+    "unique_test_firms": 147,
+    "pooled_brier": 0.23757343494988264,
+    "conditional_brier": 0.22242310391396602,
+    "annual": {
+      "2022": {
+        "training": 76,
+        "paired": 74,
+        "pooled_brier": 0.23836558451943068,
+        "conditional_brier": 0.28122921599285233
+      },
+      "2023": {
+        "training": 150,
+        "paired": 73,
+        "pooled_brier": 0.2517840710735021,
+        "conditional_brier": 0.22047492315084155
+      },
+      "2024": {
+        "training": 223,
+        "paired": 78,
+        "pooled_brier": 0.23493941120607786,
+        "conditional_brier": 0.20666073233973714
+      },
+      "2025": {
+        "training": 301,
+        "paired": 81,
+        "pooled_brier": 0.22657909355291964,
+        "conditional_brier": 0.18563334940360005
+      }
+    },
+    "proposed_2026_base_if_prev_0_then_1": [
+      0.40540540540540543,
+      0.7436974789915967
+    ],
+    "proposed_2026_counts_by_prev": {
+      "1": 78,
+      "0": 36
+    }
+  },
+  "checks": {
+    "synthetic_checks_passed": 11
+  }
+}

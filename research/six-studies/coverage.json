@@ -1,0 +1,39 @@
+{
+  "cash": {
+    "firm_years": 24,
+    "original_matches": 22,
+    "positive_scores": {
+      "2024": 10,
+      "2025": 10
+    },
+    "positive_remainders": {
+      "2024": 6,
+      "2025": 8
+    }
+  },
+  "followup": {
+    "met": {
+      "starting": 328,
+      "observable_next": 236
+    },
+    "other": {
+      "starting": 227,
+      "observable_next": 146
+    }
+  },
+  "industry": {
+    "scored_rows": 1641,
+    "rows_with_pnl_label": 1623,
+    "different_rows": 119,
+    "affected_companies": 11,
+    "blend_picks": 252,
+    "affected_blend_picks": 20,
+    "affected_blend_codes": [
+      "002056",
+      "002430",
+      "300207",
+      "600131",
+      "603568"
+    ]
+  }
+}
