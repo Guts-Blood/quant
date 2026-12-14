@@ -1,0 +1,4365 @@
+{
+  "day": "2026-12-14",
+  "cutoff": "2026-12-14T01:24:43.533466+00:00",
+  "captured_at": "2026-12-14T01:26:00.321075+00:00",
+  "window_start": "2026-12-11T01:14:11.582192+00:00",
+  "coverage": [
+    {
+      "source": "美联储公告",
+      "status": "ok",
+      "latest": "2026-12-11T16:00:00+00:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da"
+        }
+      ]
+    },
+    {
+      "source": "NIST 公告",
+      "status": "ok",
+      "latest": "2026-12-09T12:00:00+00:00",
+      "count": 0,
+      "archives": [
+        {
+          "url": "https://www.nist.gov/news-events/news/rss.xml",
+          "sha256": "9a860260930ed9bb8e6722c2a5219d59729dced4b7e3d5f4be5e6338d135cb51"
+        }
+      ]
+    },
+    {
+      "source": "OpenAI 公告",
+      "status": "ok",
+      "latest": "2026-12-11T19:00:00+00:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://openai.com/news/rss.xml",
+          "sha256": "8f0e1b2be3eb3e07fb003e6665245344894c1c00a9f5d7588faa1cf892834e45"
+        }
+      ]
+    },
+    {
+      "source": "美国财政部实际利率",
+      "status": "ok",
+      "latest": "2026-12-11T20:45:43+00:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+          "sha256": "033488d19b9d95d749d9ac9ffb26bcd59a4ac4b9e21a334b8320c6b5e44ac438"
+        }
+      ]
+    },
+    {
+      "source": "GLD 行情",
+      "status": "ok",
+      "latest": "2026-12-11T16:15:00-05:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=3mo&interval=1d",
+          "sha256": "3ba70e21f6a27e5e4c08b53bd9f7cfa196f9461b1a715f5a8f6fe5adf2317a93"
+        }
+      ]
+    },
+    {
+      "source": "中证500与沪深300",
+      "status": "ok",
+      "latest": "2026-12-11T16:00:00+08:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000905,day,,,100,qfq",
+          "sha256": "cd879c9bbd5221225e86c67a66dd62061050e32bd61b748aa8299fb066fb9ec3"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,100,qfq",
+          "sha256": "aa33c9054c6166152dbedad93baa2cfa5bdd019abe9f1a732a29161608399089"
+        }
+      ]
+    },
+    {
+      "source": "仓库研究回执",
+      "status": "ok",
+      "latest": "2026-12-13T00:30:55+08:00",
+      "count": 3,
+      "archives": []
+    },
+    {
+      "source": "中航电测变更代码公告",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-02-15T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202502141643087427_1.pdf",
+          "sha256": "dd68049c48df826848f361fd9e7b23dd20b6805144a2e5bc36e54db638611488"
+        }
+      ]
+    },
+    {
+      "source": "中航成飞 2024 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-03-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648322369_1.pdf",
+          "sha256": "5f2d7ec9fee1d538b9b3f78436f27d268d539a003ae1094f9531331e7bacb920"
+        }
+      ]
+    },
+    {
+      "source": "安图生物 2024 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-04-18T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202504171657920056_1.pdf",
+          "sha256": "61833584a4421ad609b297c07e3ca17c305fa4605359e0fd0b8d4c767d1bb5d1"
+        }
+      ]
+    },
+    {
+      "source": "韶钢松山 2021 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2022-04-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561974670_1.pdf",
+          "sha256": "47cce51dddf335967708fb9d10bf596b1fb4a583d22ed7e9bf8d5af576128af1"
+        }
+      ]
+    },
+    {
+      "source": "洪都航空 2024 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-03-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648733212_1.pdf",
+          "sha256": "b3d2dffa25cabe3a21eda87c03c56730475476a65d57e856147bfb027095ecd1"
+        }
+      ]
+    },
+    {
+      "source": "悍高集团上市公告",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-07-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202507281717281182_1.pdf",
+          "sha256": "4ddf5caa467afa31cbec33753e714a679145d9d84d0fca45d380e1bdd10d6284"
+        }
+      ]
+    },
+    {
+      "source": "雅戈尔 2026 三季报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-31T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831237842_1.pdf",
+          "sha256": "d93226a2345142e0ed52c0232b1cb9d154c2570ea8299e85539d9dbdf8868ecf"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2025 年第二批中标",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-09-24T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202509241749721919_1.pdf",
+          "sha256": "2a01c307bace053ef68a386c69d44dcdbfa920a5c2386c1e6c109ad2f0a3a16b"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2026 年第二批预中标",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-31T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831234656_1.pdf",
+          "sha256": "9cb12db60f386d92f2c657194ee6e28d11777f3cc3176b18f85c8c63590f725a"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2026 年第二批中标",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-11-05T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202611041831407922_1.pdf",
+          "sha256": "a0d0c0044977f78768dff61f9b01332715d37d750bd16da61ca16cbca29e0d8c"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2026 半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-08-26T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202608250006748971_1.pdf",
+          "sha256": "075d8dc946fac204d577a90ecd2de6b0f32a9fa94d5bbe78ae9d2f68da2438f1"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2026 三季报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202610281831127637_1.pdf",
+          "sha256": "ca70942e063652afc88a24be2f7dc44cf35b22d4eab37111442ba2a8aa30b824"
+        }
+      ]
+    },
+    {
+      "source": "OpenAI 发布原文",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-11T19:00:00+00:00",
+      "archives": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "sha256": "973d74757cad863b542d2ac99cb768c56dd7d5235bf7cc7a6849e8638cede3cf"
+        }
+      ]
+    },
+    {
+      "source": "Vals AI 迁移评测与方法",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-14T01:16:00+00:00",
+      "archives": [
+        {
+          "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+          "sha256": "90609d50d5c8cad89d70a143556f96b69376accdf9b8f81b2be5d45a7f9e5c3c"
+        }
+      ]
+    },
+    {
+      "source": "Vals AI 12 月 11 日评测",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-11T23:59:59-08:00",
+      "archives": [
+        {
+          "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
+          "sha256": "2733f5b911c5cc2182d032a1ae2736828e8cff4dd0b82cfe6aa93cd6da174471"
+        }
+      ]
+    },
+    {
+      "source": "AWS Transform 公开定价",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-14T01:18:00+00:00",
+      "archives": [
+        {
+          "url": "https://aws.amazon.com/transform/pricing/",
+          "sha256": "c3e9eadc8d0be7dd44b1f23af0c15322439d12516d31b5b0edb1ecf7cc3ffc46"
+        }
+      ]
+    },
+    {
+      "source": "马自达合作方原文",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-09T16:00:00+00:00",
+      "archives": [
+        {
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "sha256": "a9eaa97352da4b19b17a7613bf3f08c2acc5d442ffbb0cb57c1919c3db7bda9a"
+        }
+      ]
+    },
+    {
+      "source": "参考车筛选复算",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-12T10:01:55+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/ddfa2079342c141bf45c340e9ba228f3b4f0486b/research/six-studies/04/README.md",
+          "sha256": "6b9b1852466add5e22f886a4b512b682536e939cb6ed414b5c04eb43fdf63c3f"
+        }
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": "CF-AFTERCAPEX-20261214",
+      "route": "因子",
+      "title": "连续两年兑现利润，购建支出后还能留下现金吗？",
+      "trigger": "**CF-001 历史补核。** 固定 555 个起点，达标指合并经营现金流净额 > 合并净利润 > 0。原缺 173 项，上期补 36 项。本期补回未入次年抽样面板的 123 项和解析失败的 12 项，配对从 382 经 418 增到 **553**。按原证券代码追到更名后的年报，只用首发当期列。两个只列单体报表的公司年保留缺失，未定位年报原件的缺口为零。未入面板包括成分变动、抽样和代码变化，尚未逐家归因。\n\n上年达标与其余两组的次年达标率从 190/256、64/162 变为 **235/326、85/227**，差由 34.71 降至 34.64 个百分点。把两个缺失都算作失败，差仍为 34.20 个百分点。新增 135 项单看为 45/70 对 21/65。这个界限只检验缺失分配，客户代收款、行业和重复公司仍可能影响结果。历史可连续观察三年的子样本中，连续两年达标组下一年 108/136 达标，刚转达标组 23/44 达标。\n\n**FCST-001 输入核验。** 2024 年同口径年报由 81 家补至 113 家。悍高集团于 2025 年上市，缺口单列。114 份三季报指纹与索引相符。合并利润总额减所得税、经营流入减流出两项复算，113 家精确相符，雅戈尔两项披露值各低 0.01 元，保留原值。数字包仍待逐项人工复核，B 组附注边界及泄漏检查待完成。12 月 31 日 16 时前核对独立封存条件。\n\n同一滚动算法补样后，2022–2025 年 443 个历史公司年的分组／合并 Brier 为 0.2185／0.2437，越低越好。2022 年从分组更差变成略好（0.2413／0.2470）。这是样本敏感性结果。候选基线沿用原登记，独立 AI 盲测尚无成绩。[原件、核数和分组明细](2026-12-14.json)见首张卡的 audit。",
+      "claim": "新检验聚焦购建支出后的余额。预计 2027 年上半年，2024、2025 年连续达标的 56 家中，余额为正的比例高于 2025 年才转为达标的 21 家。",
+      "measure": "按本期固定清单取 2027 半年报首发合并表，余额为经营净现金流减购建固定资产、无形资产和其他长期资产支付的现金。两组按公司等权，跟踪调出者。2027 年 9 月 1 日首查。",
+      "control": "同属 114 家历史名单且 2025 年达标。按是否在 2024 年也达标分组。另列客户资金、扩产及行业差异，余额不能直接当作可分红金额。",
+      "falsifier": "两组正余额比例差小于等于零则失败。若缺报，按固定分母计算最有利和最不利分配，两个边界给出不同裁决时留待补报。",
+      "review_on": "2027-09-01",
+      "refs": [
+        "repo-CF-001-60b1cb67dca3",
+        "repo-FCST-001-60b1cb67dca3",
+        "news-93304005ada2c149",
+        "news-b1d43579227c0c6d",
+        "news-71b7029500bd2742",
+        "news-ef1e918c21f093f3",
+        "news-59c24a47a525bb6e",
+        "news-2ced3705e9071d95",
+        "news-820bd83caf431197"
+      ],
+      "audit": {
+        "scope": "2026-12-14 历史资料补核。合并表当期数统一为元，页码按 PDF 计。补项只补结果，不滚入新起点。哈希对应本轮公开原件，日期为公告日，按当地当日结束可用。原样本和预测登记独立保留。",
+        "original_panel": "https://github.com/Guts-Blood/quant/blob/1ef020f8861476a4af5d3fb6c5b3b4dd07183652/research/cash-value/filings.csv",
+        "previous_followup": "https://github.com/Guts-Blood/quant/blob/1ef020f8861476a4af5d3fb6c5b3b4dd07183652/research/rounds/2026-12-13/followup.csv",
+        "cf_001_added": [
+          {
+            "code": "000027",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-20",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304191585592868_1.pdf",
+            "sha256": "972ae4a40c1a2b79d449a023a31cfab5a68157ea1555e7617c6c2b201d89a18a",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "2472693104.32",
+            "current_cfo": "9624731071.23",
+            "profit_page": 159,
+            "cfo_page": 164,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "000062",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404171630416964_1.pdf",
+            "sha256": "543e148b6def07776f654f3d05f79049b73fa8649f279cc96dec5abfb15ac813",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "553379647.80",
+            "current_cfo": "-74583512.35",
+            "profit_page": 103,
+            "cfo_page": 106,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000078",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204281562176421_1.pdf",
+            "sha256": "b5669515077e7c2d260366ceb994eb328ced66867c6290a802884e1aa4a1676d",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "257867596.64",
+            "current_cfo": "866120634.27",
+            "profit_page": 127,
+            "cfo_page": 131,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000089",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661830300_1.pdf",
+            "sha256": "59a218d0c2daca7eeb1a7d07a45f58b6e8a7df936d8989f8db676c10a7547d3b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "441991891.29",
+            "current_cfo": "1905703787.08",
+            "profit_page": 86,
+            "cfo_page": 89,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000401",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403271628325238_1.pdf",
+            "sha256": "2c8e124713b1f880ea2f0695a5e29e877fa3ee299402e2f7592bad177ed44f56",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-1748439899.16",
+            "current_cfo": "2989759802.11",
+            "profit_page": 103,
+            "cfo_page": 106,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000539",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648779866_1.pdf",
+            "sha256": "5851c6826eec73de207a737f0b8cedc8249b827c456f5af93714bd6dd84ff840",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "1754833226.00",
+            "current_cfo": "10975183923.00",
+            "profit_page": 108,
+            "cfo_page": 110,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "000543",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561996113_1.pdf",
+            "sha256": "30f7fdefe519e02d8049abc07d55d966be6a34c3bb80c478d23a039762a16f0c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-2194654633.35",
+            "current_cfo": "-1056417219.80",
+            "profit_page": 94,
+            "cfo_page": 98,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000547",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-19",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504191658606288_1.pdf",
+            "sha256": "ffa4fcddc511504c924fc0b32b5eb9b1c922ec487e2dead368155739007218f7",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-1840348256.39",
+            "current_cfo": "116550208.44",
+            "profit_page": 80,
+            "cfo_page": 83,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000656",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404301631698701_1.pdf",
+            "sha256": "b078cc021fafc3b79c91d7a54caa1e5e6a2f9eae253499bddc11bd3a2663b647",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-8430183272.02",
+            "current_cfo": "-3538242706.64",
+            "profit_page": 168,
+            "cfo_page": 171,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000709",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661823923_1.pdf",
+            "sha256": "5e5becc02f1d734c0e01b58c285e22605bf4cad9fc38e71b2afcefcd1028ab9a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "800840003.25",
+            "current_cfo": "9678206759.05",
+            "profit_page": 87,
+            "cfo_page": 89,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000807",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403271628308913_1.pdf",
+            "sha256": "5e1c3f343c8bbaaa5490eadf5733be25b3d0ff64f947a01d7e762ab0c774bd5b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "4718497499.04",
+            "current_cfo": "5870990366.26",
+            "profit_page": 90,
+            "cfo_page": 92,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000877",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-22",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303211584450087_1.pdf",
+            "sha256": "be624ed85b87efcc55557733f9b1696f4f24d4b4f5a95bd51b08a0260b24ba7c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "5074078777.18",
+            "current_cfo": "15252471430.04",
+            "profit_page": 179,
+            "cfo_page": 181,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000930",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-26",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662269226_1.pdf",
+            "sha256": "c077ca49038f16dda161b50c993bec4e020a8a4d830cf175dfd5bcde9408100f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "45698159.82",
+            "current_cfo": "155812469.74",
+            "profit_page": 93,
+            "cfo_page": 95,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "000983",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304241585767096_1.pdf",
+            "sha256": "c1d2cfbd41d44c23f0435ab48d8532f76b89a5c96184d61cca8f3c523c2a675f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "13233672833.42",
+            "current_cfo": "16915313819.38",
+            "profit_page": 156,
+            "cfo_page": 159,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "001914",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203171553232124_1.pdf",
+            "sha256": "4efab7f392454831e2768889ad32ebe1c264b1b2fed9d14833a0c0dcf31bf655",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "452640671.59",
+            "current_cfo": "702743677.60",
+            "profit_page": 94,
+            "cfo_page": 96,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "001914",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-17",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503161644420974_1.pdf",
+            "sha256": "8fe83eb422b1ae2f101470ee7debbba7741be3283645f24a24e9a2644119add8",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "869473887.15",
+            "current_cfo": "1836403235.25",
+            "profit_page": 87,
+            "cfo_page": 91,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "001965",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-04",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304031585046793_1.pdf",
+            "sha256": "8baf09e47fb79d4d108dfd1a7b46efa487f9df02c5f8c31d3f2903af02b886e6",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "5252038552.28",
+            "current_cfo": "3878052758.41",
+            "profit_page": 127,
+            "cfo_page": 131,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002081",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204291562329230_1.pdf",
+            "sha256": "9164e625beb65afe2c5cb49c68eb68505f01e9f4b298c2d5f7e3ae1f76840f93",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-4874844950.69",
+            "current_cfo": "813571441.33",
+            "profit_page": 96,
+            "cfo_page": 100,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002081",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404291631606318_1.pdf",
+            "sha256": "94521094e88dacf3b8e585177d54177d171683b093bf9a90aa301655a586f8b0",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1039779886.43",
+            "current_cfo": "343811579.49",
+            "profit_page": 79,
+            "cfo_page": 82,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002085",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304241585759417_1.pdf",
+            "sha256": "515e9b0ecdc69062b77d85c3a754a4fd2eb8dff1630ed5b3aa791c28050db15c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1031726537.44",
+            "current_cfo": "1334704399.36",
+            "profit_page": 90,
+            "cfo_page": 93,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002217",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-15",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204141559265719_1.pdf",
+            "sha256": "8ee3fc252a21e7318fca68c8fab1833d22ebf9942f19d984d6f6cf13055f1684",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "110312936.03",
+            "current_cfo": "1383012668.90",
+            "profit_page": 91,
+            "cfo_page": 94,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002221",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404171630417042_1.pdf",
+            "sha256": "108a856d3988428439035b97d7ec129e4cf30d635402c610a3cb484497d8f68b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "172325955.92",
+            "current_cfo": "2618407367.35",
+            "profit_page": 98,
+            "cfo_page": 101,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002266",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586088282_1.pdf",
+            "sha256": "8d0d71a325460aa2435e94feb724e6a5af87a8729740456a7a22aa8f0604a757",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1482041537.50",
+            "current_cfo": "414074094.62",
+            "profit_page": 132,
+            "cfo_page": 135,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002302",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-08",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304071585221231_1.pdf",
+            "sha256": "032c6cba6eb1d076d85d8792f64a797ed766d5ac5852c3a71af7dd63691aaf7b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "715148134.96",
+            "current_cfo": "309157895.64",
+            "profit_page": 105,
+            "cfo_page": 107,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002326",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504271663304287_1.pdf",
+            "sha256": "5357cc1a09eea07656962e704e5ad847e15dae02a1c47ccab706ca557502c5e8",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-522911181.83",
+            "current_cfo": "-110869010.36",
+            "profit_page": 78,
+            "cfo_page": 80,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002368",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-02",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504011649933377_1.pdf",
+            "sha256": "199823612be6536a0951b53fbedde51583e1341a7d81e3b82f282f84f58d4cd3",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "227032549.79",
+            "current_cfo": "-207207629.40",
+            "profit_page": 71,
+            "cfo_page": 73,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002382",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586080401_1.pdf",
+            "sha256": "f1b734778ae81f8f55c091d972ed76c62542ef58bc96e4cce9e5088858c5d8a1",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-372316309.14",
+            "current_cfo": "494468136.59",
+            "profit_page": 129,
+            "cfo_page": 132,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002387",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304271585997677_1.pdf",
+            "sha256": "6145a77487af12e9c8f6916eb7bd2257d4962250f906361e04383096ac8c16c9",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-2602454474.81",
+            "current_cfo": "2845256398.97",
+            "profit_page": 114,
+            "cfo_page": 117,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002396",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628438164_1.pdf",
+            "sha256": "a2e971bbb7b96ed15c3a2c6a8c0bb71c914b494a031c406be0670b0c5505eb4b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "715166280.32",
+            "current_cfo": "1370117934.09",
+            "profit_page": 92,
+            "cfo_page": 95,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002407",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628437035_1.pdf",
+            "sha256": "aeedb3fed95ef0fe66b2dac12df20f38c135c8504c21acd253a52fb484930e22",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "640807314.38",
+            "current_cfo": "330175446.98",
+            "profit_page": 129,
+            "cfo_page": 132,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002409",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304271585997665_1.pdf",
+            "sha256": "eff1298927f01f2819e116ac9e442f73d85c7eaae2c3f5a5792894353d489fc5",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "545125206.93",
+            "current_cfo": "676231372.91",
+            "profit_page": 86,
+            "cfo_page": 89,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002416",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203281555597963_1.pdf",
+            "sha256": "fb988fae46882b031f593f0ec935ce8d81b25de761c0b50050752b781b98cd9f",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "1033969722.68",
+            "current_cfo": "-3315258515.13",
+            "profit_page": 90,
+            "cfo_page": 94,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "002440",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586067586_1.pdf",
+            "sha256": "717f1a2877eef64f75ffdfa55b84427c1cbd8330139b00936d6eae489267499a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "630379725.73",
+            "current_cfo": "883210953.93",
+            "profit_page": 73,
+            "cfo_page": 75,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002506",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504281664042765_1.pdf",
+            "sha256": "a55168974d77a57d86132cf590672b98194959dc0ec426192728bb773828ef97",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "68116861.24",
+            "current_cfo": "951577658.58",
+            "profit_page": 146,
+            "cfo_page": 150,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002511",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404241631142637_1.pdf",
+            "sha256": "e3ab8a763effcf02d38f0e4a17e397d326bac4eddc7e8e1fc1a6763527511f3d",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "331867383.54",
+            "current_cfo": "1241989817.29",
+            "profit_page": 98,
+            "cfo_page": 101,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002568",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-26",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204251561540681_1.pdf",
+            "sha256": "4c2b1e27bca3ad70563e57b7140d86307236cbb7f61d5bf5ff88a196b6557f65",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "664474988.92",
+            "current_cfo": "869213520.70",
+            "profit_page": 87,
+            "cfo_page": 91,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002600",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648762575_1.pdf",
+            "sha256": "a887614b3b2268e7d2c719cddd5355156e06a3ce61dc2b6725c3283137a58e91",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1758618448.12",
+            "current_cfo": "4021271442.69",
+            "profit_page": 250,
+            "cfo_page": 253,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002603",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404261631403045_1.pdf",
+            "sha256": "b949310aa7b4e89204cee0ebe706472e1b8c6b19671d59a1988a6d19071c4531",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1344302675.78",
+            "current_cfo": "155457433.79",
+            "profit_page": 114,
+            "cfo_page": 117,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002635",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-08",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204071557861742_1.pdf",
+            "sha256": "2396d4a3195b8d6ed8a226bcc4102c5eea3292ee89a1efbd550260080ff721a8",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "198111264.03",
+            "current_cfo": "176855311.43",
+            "profit_page": 97,
+            "cfo_page": 101,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002640",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204291562350886_1.pdf",
+            "sha256": "104f80f9015a7e5fe09c41eca3e15fdaa3b1b720c8f7144e1278fa3b5b11a1af",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "676858861.74",
+            "current_cfo": "-274735948.42",
+            "profit_page": 90,
+            "cfo_page": 93,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002705",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404261631398776_1.pdf",
+            "sha256": "4b43a29a67a4336c1a1f62a05e5ecc14be337bdc1ae5bd561ac326aef077c173",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1046615548.66",
+            "current_cfo": "1908776098.79",
+            "profit_page": 97,
+            "cfo_page": 100,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002709",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-22",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203211554081715_1.pdf",
+            "sha256": "93015011ea30023895646c0349f8339d3eee5846958ed12efe2f3da25b37e208",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2307366847.98",
+            "current_cfo": "2046599671.85",
+            "profit_page": 104,
+            "cfo_page": 109,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "002957",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204261561806543_1.pdf",
+            "sha256": "e1e7c7041a487590829e1506a9f2fbaf4e291bf8065eee833dc788db261a40d6",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "94662839.48",
+            "current_cfo": "42971056.25",
+            "profit_page": 131,
+            "cfo_page": 135,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300010",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204261561810307_1.pdf",
+            "sha256": "cf645bb15f134fb7a17061d79eada518b4fc6d64490ffbdf36f4f237745e295d",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-710930830.49",
+            "current_cfo": "54824157.12",
+            "profit_page": 113,
+            "cfo_page": 117,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300024",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204281562203651_1.pdf",
+            "sha256": "a7c15ac5d2c049a292f3d3e1b3a18c0c7ba35b41ab331d5b7e32957bd9bf6e3a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-555873044.69",
+            "current_cfo": "99889278.85",
+            "profit_page": 82,
+            "cfo_page": 87,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300026",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628556327_1.pdf",
+            "sha256": "0c7664075febf7995bfe24d606b1ecb2a4d8e41cc3c806865ec1b228f3e8d2a9",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "501568257.96",
+            "current_cfo": "1530094404.76",
+            "profit_page": 102,
+            "cfo_page": 105,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300070",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-07",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304061585200952_1.pdf",
+            "sha256": "3d63c83e3e90ed10079e046f962ee749d31c43cec149b643ce8c80a927e50d6d",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "788028181.91",
+            "current_cfo": "267225933.42",
+            "profit_page": 150,
+            "cfo_page": 153,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300088",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661726057_1.pdf",
+            "sha256": "4a81a0a84d2651918fb64dad59e5189d3b365eab531103932b8383b558c8a7af",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "366801755.29",
+            "current_cfo": "-7739075.28",
+            "profit_page": 131,
+            "cfo_page": 134,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300114",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648322369_1.pdf",
+            "sha256": "5f2d7ec9fee1d538b9b3f78436f27d268d539a003ae1094f9531331e7bacb920",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "113451526.96",
+            "current_cfo": "-156696003.22",
+            "profit_page": 84,
+            "cfo_page": 87,
+            "filing_code": "302132",
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300118",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-23",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504221660563195_1.pdf",
+            "sha256": "fc87083bc9551f726aeb496eb9579dc419cdcb25584f089600694cce0c1e33a3",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-3432069629.37",
+            "current_cfo": "-4323254577.92",
+            "profit_page": 123,
+            "cfo_page": 126,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300133",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204271562021354_1.pdf",
+            "sha256": "e413c83a8d688138c83830bd195ba5eb64dedc14589ed466aaf1c77ebf5d377c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "412932658.60",
+            "current_cfo": "1408817194.67",
+            "profit_page": 90,
+            "cfo_page": 94,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300134",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204271562037694_1.pdf",
+            "sha256": "81a50391d44ad5f3ef1148b1559a7a5609a29ceae8ba1f1fc07dee8af2c13508",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-261256589.39",
+            "current_cfo": "27368066.98",
+            "profit_page": 80,
+            "cfo_page": 83,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300207",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-13",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204121558871427_1.pdf",
+            "sha256": "791c4692d2f0e9eddc35c6aa9705860419c324a5132ecbfb21340e0769c5d27e",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "854992956.83",
+            "current_cfo": "1634168208.18",
+            "profit_page": 138,
+            "cfo_page": 142,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300251",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304271586000332_1.pdf",
+            "sha256": "1ec5885ff3d1c7caeb121926990f0f4fd10a65e2f25971c45efe29eaa343f9e2",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-723752026.86",
+            "current_cfo": "-7456520.84",
+            "profit_page": 74,
+            "cfo_page": 77,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300308",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-22",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404211630927038_1.pdf",
+            "sha256": "2276f88c03aca66b37e4d7a03c88df1dfa7eb6bdf1487bf7d3a76d21b84948a9",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2207650156.40",
+            "current_cfo": "1897126918.71",
+            "profit_page": 104,
+            "cfo_page": 107,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300383",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403291629051471_1.pdf",
+            "sha256": "446927c78792a8263fe5e37f91c5eb12a71be388d7b76defbe0be0161c5fd792",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "404991137.85",
+            "current_cfo": "1625277856.74",
+            "profit_page": 125,
+            "cfo_page": 128,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300394",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-21",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504201659435894_1.pdf",
+            "sha256": "b411f1cfbc224f0d12c20a6df89cb0896ffd36b9b2b9f64377a897c2161a2e6c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1342864548.81",
+            "current_cfo": "1262516765.12",
+            "profit_page": 124,
+            "cfo_page": 127,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300459",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-26",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204251561556622_1.pdf",
+            "sha256": "7c4d0e16aa9efff7675c0d7d48ac232a221c3f95e0f747b8a0f955a48681519a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "708026546.05",
+            "current_cfo": "1134682072.33",
+            "profit_page": 116,
+            "cfo_page": 121,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300496",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-04",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203031550374209_1.pdf",
+            "sha256": "ecfefca71f4d8b11be8c4cb67f9258233947573fb6eea8fcefe02e33fae6d02f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "630176390.68",
+            "current_cfo": "139090537.49",
+            "profit_page": 106,
+            "cfo_page": 110,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300502",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-23",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504221660625727_1.pdf",
+            "sha256": "148155f6d95c86f8f77c6aa5ec7e486e97cea2e9f73c9aaa235079df94140aec",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2837813624.37",
+            "current_cfo": "640930145.58",
+            "profit_page": 88,
+            "cfo_page": 92,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300595",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203281555592817_1.pdf",
+            "sha256": "dc6329194cc88696337ff529b23422eb55f30a0c89177be2e4171c9bacb60727",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "591595665.50",
+            "current_cfo": "630094069.84",
+            "profit_page": 93,
+            "cfo_page": 97,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "300618",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-20",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404191630683858_1.pdf",
+            "sha256": "9754bf01b37208cb5f19debea951b2794a79609c7d86b85c8f7bc4381baac81e",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "155386922.63",
+            "current_cfo": "176144636.05",
+            "profit_page": 92,
+            "cfo_page": 95,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "301029",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504281663879819_1.pdf",
+            "sha256": "22e669b57bd450df21410fb93b63e832e8f5a0b015e94b1c5c8d8b911eabd6fe",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "404396271.37",
+            "current_cfo": "728570893.53",
+            "profit_page": 178,
+            "cfo_page": 181,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600037",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304261585885123_1.pdf",
+            "sha256": "5f2b59ada20e40757263e8bab5c1128a9d557ec99cdb322aed384ae752d488dc",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "334333242.77",
+            "current_cfo": "554528160.43",
+            "profit_page": 61,
+            "cfo_page": 64,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600039",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203291555845225_1.pdf",
+            "sha256": "f2351829705a7e480e369b79c43385d9571b0b5950ae425d449e969bb4d560e4",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "5694198464.88",
+            "current_cfo": "-1023166353.21",
+            "profit_page": 173,
+            "cfo_page": 178,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "600094",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204291562327415_1.pdf",
+            "sha256": "8c1514824a556f1fb5152572ec557b729c862c1776fc9fdf1499327c84bbb347",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-329004105.11",
+            "current_cfo": "6533716477.87",
+            "profit_page": 67,
+            "cfo_page": 70,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600158",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304241585748117_1.pdf",
+            "sha256": "92135ae1b873e3906109153cbe4f2d71810905e6e2fa63a2b846f64979d55248",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "58171661.62",
+            "current_cfo": "1584229955.42",
+            "profit_page": 70,
+            "cfo_page": 73,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600160",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661698651_1.pdf",
+            "sha256": "7fa66827c81418204a01ae7725a5f2aa79c40aefbda0de12dfcbff9ea840c039",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2176657698.09",
+            "current_cfo": "2764817139.22",
+            "profit_page": 136,
+            "cfo_page": 140,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600161",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648724684_1.pdf",
+            "sha256": "2771cfa17fb8d673c44616bc36740c3e39dbfc2e6b384067b319154c497faef2",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2112264516.35",
+            "current_cfo": "819780705.09",
+            "profit_page": 92,
+            "cfo_page": 95,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600167",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664567051_1.pdf",
+            "sha256": "ab095f0a2a717c795ad3d5b7be337a3d0784793c455160b160cfb442c4d2df3c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "648408956.35",
+            "current_cfo": "1298577096.20",
+            "profit_page": 74,
+            "cfo_page": 76,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600195",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-10",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404091630077864_1.pdf",
+            "sha256": "5b15014f5bf2306d51af60598a2d2d114d52e9d8721b5532aee8518c598b3416",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "346935892.57",
+            "current_cfo": "372461428.84",
+            "profit_page": 81,
+            "cfo_page": 85,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600315",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-17",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203161552975841_1.pdf",
+            "sha256": "09db2641410d84c64589797893ab8d7ef8f886f988260316a2e9baf0a46d7fc0",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "649251942.17",
+            "current_cfo": "993099757.50",
+            "profit_page": 81,
+            "cfo_page": 85,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "600315",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661716028_1.pdf",
+            "sha256": "f77f80f93f76922158284858908d47e2b54fcdadf59323c71357d1243236379a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-833092522.20",
+            "current_cfo": "273196710.98",
+            "profit_page": 80,
+            "cfo_page": 84,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600329",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403291629051111_1.pdf",
+            "sha256": "d025aa7dcf9ab936e1e02d77a9ddf0d785f77fe25b65a7a8cdf5aabf00e3ef54",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "968705538.81",
+            "current_cfo": "688487880.39",
+            "profit_page": 116,
+            "cfo_page": 119,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600372",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-16",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403151626835475_1.pdf",
+            "sha256": "3d9289891964bb2a9a03f8bfe7a126f083363e5148751b971cd0ea7df59a72b1",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2149089471.48",
+            "current_cfo": "-1017258018.41",
+            "profit_page": 86,
+            "cfo_page": 89,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600426",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203291555783098_1.pdf",
+            "sha256": "09354dc30549c3bc0eda8e14d6557449b10470fc4e05d4756651a873ac6e53ed",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "7253714554.55",
+            "current_cfo": "4905799644.81",
+            "profit_page": 71,
+            "cfo_page": 73,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600446",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304171585508729_1.pdf",
+            "sha256": "22073f097eb41207dc9222b16c442e0df7bdff8d768f55bb956c487b53d1bf98",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "263959965.23",
+            "current_cfo": "230219578.03",
+            "profit_page": 83,
+            "cfo_page": 86,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600466",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304271585988690_1.pdf",
+            "sha256": "d2b3f7bc6ad2e9b050ca9f6b44a8068a76f0902c8b5aff780d82c245742f2b28",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-26160155547.07",
+            "current_cfo": "-1001344108.51",
+            "profit_page": 87,
+            "cfo_page": 90,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600507",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-16",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403151626858811_1.pdf",
+            "sha256": "5d5cae75522b2c758a9d675b977aceb0a99eb8a6941f79203ed3e7c43c81ecc7",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "682951407.46",
+            "current_cfo": "594151549.08",
+            "profit_page": 92,
+            "cfo_page": 95,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600567",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-24",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404231631058172_1.pdf",
+            "sha256": "4ccaa818f4f73092736be55f15325b8edcb88899dba255b87af976e23bd67a88",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "101549537.20",
+            "current_cfo": "3166683691.33",
+            "profit_page": 95,
+            "cfo_page": 98,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600572",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-15",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304141585468011_1.pdf",
+            "sha256": "c369e7228b8ed2522fe2d6aae93d7a6c2aa8fa748edc5dc29a8dea514c701b5e",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "460089502.42",
+            "current_cfo": "1155481693.27",
+            "profit_page": 99,
+            "cfo_page": 102,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600580",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204291562327337_1.pdf",
+            "sha256": "f439bf03ec4195b1b86ed7bf62d381a32fd0b9ba113deaa10e6dddb70a0c79ef",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1057225900.27",
+            "current_cfo": "1480317913.96",
+            "profit_page": 68,
+            "cfo_page": 71,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600597",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404281631540421_1.pdf",
+            "sha256": "6212306c2ca373b455eef4d274d4b7c1c89af6861c828426fea7679b94afa53d",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "830565057.00",
+            "current_cfo": "1464349957.00",
+            "profit_page": 75,
+            "cfo_page": 77,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600598",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648748102_1.pdf",
+            "sha256": "30a900a7482274852fb798238c5342d4cd9dd609c8d6dbdd1813188f74efdc31",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1086459287.25",
+            "current_cfo": "1493811338.89",
+            "profit_page": 74,
+            "cfo_page": 78,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600623",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404291631602879_1.pdf",
+            "sha256": "7e3cf46480723f42bd0798fa946cee4a8c3399878cfcaa54525e8a32bfcf6d22",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1346742193.97",
+            "current_cfo": "352592021.68",
+            "profit_page": 80,
+            "cfo_page": 82,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600633",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204281562056627_1.pdf",
+            "sha256": "c7d0c579e7cb3c0579826a63ae4e13c453bfc4f9b278ea698d85ef6feb2435b0",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "631298872.55",
+            "current_cfo": "1024382209.49",
+            "profit_page": 89,
+            "cfo_page": 92,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600637",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-20",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404191630661988_1.pdf",
+            "sha256": "07dd8adfda1760a89efdf09f02cf7b1da5a3f63d7228f48449d25b5ff5d40bca",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "623873917.17",
+            "current_cfo": "1637973014.55",
+            "profit_page": 115,
+            "cfo_page": 117,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600649",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303241584540465_1.pdf",
+            "sha256": "7dd87124bc1e8f5810da71b92146f9eda81f5dc37a1d424bbe8ef543a848085d",
+            "method": "手工核对利润行",
+            "source_unit": "元",
+            "current_profit": "783377055.02",
+            "current_cfo": "-8179987359.73",
+            "profit_page": 70,
+            "cfo_page": 74,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600657",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303281584621783_1.pdf",
+            "sha256": "65de93f69d562139fa88ccf319bffdebe69abcfb409d044ace21ebd2fecb9e28",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "575039947.76",
+            "current_cfo": "1840131585.83",
+            "profit_page": 90,
+            "cfo_page": 91,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600664",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-09",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204081558041356_1.pdf",
+            "sha256": "9676eb4b58ab1aca4075a84786182cf2ca0783c96cf63cab2b3e3b80840053d6",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "409845631.44",
+            "current_cfo": "-162437381.47",
+            "profit_page": 80,
+            "cfo_page": 84,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600675",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203241554730689_1.pdf",
+            "sha256": "67cedd2df6ce4e7b849bb39d2d5496d69ae2caf5fc4304d965c8a74bec6ba071",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1181918467.42",
+            "current_cfo": "2870195777.31",
+            "profit_page": 82,
+            "cfo_page": 86,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600717",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303241584539474_1.pdf",
+            "sha256": "b9f6be4580631533262d8fe64409b5185872f5f8d144524e32e53c1aa2c98875",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1151168223.34",
+            "current_cfo": "2388747275.90",
+            "profit_page": 70,
+            "cfo_page": 73,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600729",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-08",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304071585220327_1.pdf",
+            "sha256": "55e7335932a74b22dd334863449676bc84008626e867d0b7071729b6739ac4fc",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "904617740.35",
+            "current_cfo": "619369064.58",
+            "profit_page": 87,
+            "cfo_page": 90,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600776",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586082704_1.pdf",
+            "sha256": "b9051bd70231ba70da9fc87c056a32f229c94ad47a0acf403f1f2b0ddca96071",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "133785804.25",
+            "current_cfo": "270787532.99",
+            "profit_page": 62,
+            "cfo_page": 65,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600782",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-23",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404221630998409_1.pdf",
+            "sha256": "c92626988180f3838977f6d3e835947c801b022debfcf69c0f42db4bad5a469a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "517027243.33",
+            "current_cfo": "-123613869.08",
+            "profit_page": 65,
+            "cfo_page": 68,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600787",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-19",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404181630528236_1.pdf",
+            "sha256": "66b3eaadd622fd799d88e026603f3cad3d0580d3f7b79aaddf3b53c478f9dcd0",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "842371203.87",
+            "current_cfo": "1172035315.77",
+            "profit_page": 106,
+            "cfo_page": 109,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600803",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303241584538244_1.pdf",
+            "sha256": "1fb4b8e7cf760e6746d5fdb58d271011d34a0ba092dd273a8e54edbe5dc14844",
+            "method": "年报解析",
+            "source_unit": "万元",
+            "current_profit": "11074070000.00",
+            "current_cfo": "15005780000.00",
+            "profit_page": 137,
+            "cfo_page": 141,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600811",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586061079_1.pdf",
+            "sha256": "c50f0f8ad2d14b4488006cfcf2a94fa9baadfaf6115c9281f4d06c4acdb1d30f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-1214292592.24",
+            "current_cfo": "380288621.92",
+            "profit_page": 72,
+            "cfo_page": 74,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600820",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-26",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662213776_1.pdf",
+            "sha256": "8c49ba77a5662a1adcd826a1cf6bd4c752d4de1f00c7f082ad43250bc8cd497b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2956036561.39",
+            "current_cfo": "4587096957.10",
+            "profit_page": 85,
+            "cfo_page": 87,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600881",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204281562221869_1.pdf",
+            "sha256": "68d992eaf355314a41fc4e519543cc91943d9affe8ab19e6d7e84d0117e4e2b3",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-1594159196.06",
+            "current_cfo": "-820608813.02",
+            "profit_page": 82,
+            "cfo_page": 85,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600884",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-20",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304191585587820_1.pdf",
+            "sha256": "deb42bf19fdf8fe42178cb2f0175ae8730875263ba12c0beca899394a2dbe3d5",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2825400899.99",
+            "current_cfo": "506497694.79",
+            "profit_page": 95,
+            "cfo_page": 97,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600884",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-26",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662391171_1.pdf",
+            "sha256": "d97ea19a85fe04468519271ff24abe311cd595fa1bb6cfc7f1b4ddff852f9988",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-319725091.94",
+            "current_cfo": "1860217174.57",
+            "profit_page": 96,
+            "cfo_page": 98,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600959",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-22",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304211585685165_1.pdf",
+            "sha256": "862c7d7b829da917554ad87618c3553ebe62b18c1c2aee9aa4a9f8ce2795a522",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "406462530.19",
+            "current_cfo": "2003553492.31",
+            "profit_page": 69,
+            "cfo_page": 72,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "600985",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648282915_1.pdf",
+            "sha256": "4e11a1d059615a02db0e4bff3e073aef533f1fd3d22fd9a657161f8b5f8906a1",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "4476129289.01",
+            "current_cfo": "9062752479.38",
+            "profit_page": 93,
+            "cfo_page": 95,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600988",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648729558_1.pdf",
+            "sha256": "f91218c102c6fddbcdbf2ce0e67ad3ba372a976ea94f43f9797a7b220af07edd",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1985964589.08",
+            "current_cfo": "3268480659.70",
+            "profit_page": 93,
+            "cfo_page": 95,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "600998",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404261631394701_1.pdf",
+            "sha256": "efd5ec9347d91b6f4c569e33cf12e0f0c99870cfd77d5ec2f6851a2110e514e5",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2289661075.72",
+            "current_cfo": "4747695757.88",
+            "profit_page": 172,
+            "cfo_page": 175,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601098",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-27",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404261631386384_1.pdf",
+            "sha256": "1c45ca77266121402f76f7625945e3b0212d6765ee5bd6a3df61bcbfbefb0a88",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1954884384.37",
+            "current_cfo": "1930032833.26",
+            "profit_page": 83,
+            "cfo_page": 86,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601127",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204291562372487_1.pdf",
+            "sha256": "13bac349c756c3ae4dcc343954384f78291b32330d44c8a8bb8a5cc1d67b1b4f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-2630823724.90",
+            "current_cfo": "-987448451.50",
+            "profit_page": 86,
+            "cfo_page": 90,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601156",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-24",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404231631077332_1.pdf",
+            "sha256": "d63ca426871e6f4500c7e9a17f3f2d6e70cfbb353ac4a7157bb669f22df45bd4",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2852786794.63",
+            "current_cfo": "5237610502.84",
+            "profit_page": 111,
+            "cfo_page": 114,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601333",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628444520_1.pdf",
+            "sha256": "b5dbd7ee616206a7978f4692475c925092f9938c7caa1818dcae6c38e47f83bc",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1056894343.00",
+            "current_cfo": "1116364342.00",
+            "profit_page": 53,
+            "cfo_page": 55,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601689",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304171585512573_1.pdf",
+            "sha256": "84abafd7e5140d949156d721ba06e8fbabb58c0fa3aac69fd32de746d189571a",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1698966723.16",
+            "current_cfo": "2284020088.40",
+            "profit_page": 81,
+            "cfo_page": 84,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601718",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-13",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404121630195468_1.pdf",
+            "sha256": "70d0e473aa909a6d3b37394df1161c309ea5cbd3cf9c11e014e2c6df0f62d3c8",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "188833161.16",
+            "current_cfo": "1118062002.40",
+            "profit_page": 88,
+            "cfo_page": 90,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601778",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628561970_1.pdf",
+            "sha256": "41e1d5b2bd1f577468e6ecb368e54a7ebb0a53bc37ddba33dca7cc6bf3b062ae",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "392328979.43",
+            "current_cfo": "-597644434.26",
+            "profit_page": 128,
+            "cfo_page": 131,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601828",
+            "fiscal_year": 2024,
+            "notice_date": "2025-03-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648285010_1.pdf",
+            "sha256": "bba1cde299e1c43e80f09ab5f1b83d93f579e0155062f4b5b794e8e6f579aa69",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "-3190129943.13",
+            "current_cfo": "216373750.36",
+            "profit_page": 137,
+            "cfo_page": 140,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "601991",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303281584627318_1.pdf",
+            "sha256": "67149e70bddcb0fd8cea8d18fe8915375eda532f0ab1a9759aea45b617f78b32",
+            "method": "逐页复查",
+            "source_unit": "千元",
+            "current_profit": "-871415000.00",
+            "current_cfo": "20463660000.00",
+            "profit_page": 104,
+            "cfo_page": 107,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "603305",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-25",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661671643_1.pdf",
+            "sha256": "f96d6a703bf0b0e23e5ddb73f66c040d14b74828fdd6887e9308d0c6e4366562",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "410744838.21",
+            "current_cfo": "1215513151.31",
+            "profit_page": 96,
+            "cfo_page": 99,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603355",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-16",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504151656905803_1.pdf",
+            "sha256": "02e0966c4dc2d00dc93dbc8fabd53e374a83d1ddab31429d6ee3e07dd206b984",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1232338905.14",
+            "current_cfo": "1610771651.97",
+            "profit_page": 107,
+            "cfo_page": 110,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603517",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-10",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504091653880735_1.pdf",
+            "sha256": "4da760f50e7113b462405c8713ef42d997d6797f4b5e902fa4e599b3cdaa9791",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "203877605.14",
+            "current_cfo": "1092295127.71",
+            "profit_page": 90,
+            "cfo_page": 92,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603568",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-19",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504181658453990_1.pdf",
+            "sha256": "7335442c5e8df2551f67ec94596b2ba7d6fc9a61fbe64f87d509cbc81d3bf40c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2784482169.89",
+            "current_cfo": "2430368457.30",
+            "profit_page": 124,
+            "cfo_page": 127,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603589",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304271585945783_1.pdf",
+            "sha256": "cdc0aa0abe94bee1bcc3dce0493e4c16bf5c56b7e3c96b7d2dd66d363e724f46",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1550152104.48",
+            "current_cfo": "829130751.08",
+            "profit_page": 66,
+            "cfo_page": 69,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603605",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-22",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204211560645484_1.pdf",
+            "sha256": "4eca6d7e48a9d9ca5836f68cf883a24b0aabe1f433a047cdd37bce61e769dbe2",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "557053687.03",
+            "current_cfo": "829670943.82",
+            "profit_page": 82,
+            "cfo_page": 85,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603638",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304281586056468_1.pdf",
+            "sha256": "231b059f08bbc5514c09e2063c5ac7e3ac8b346f7cf3dbd3ed091d4e6b394c67",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "249307999.40",
+            "current_cfo": "159915946.96",
+            "profit_page": 91,
+            "cfo_page": 93,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603658",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504171657920056_1.pdf",
+            "sha256": "61833584a4421ad609b297c07e3ca17c305fa4605359e0fd0b8d4c767d1bb5d1",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "1199233279.89",
+            "current_cfo": "1309282741.12",
+            "profit_page": 123,
+            "cfo_page": 126,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "603719",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-24",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303231584515868_1.pdf",
+            "sha256": "d452793eca12050b4e81c3fa6ad501d0a71830897ca256d49c165b7856ca4a2c",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "334455192.64",
+            "current_cfo": "102842955.13",
+            "profit_page": 86,
+            "cfo_page": 89,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603786",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-20",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404191630659804_1.pdf",
+            "sha256": "fc8a2f8ae7b9c09825f85a038f56f5df76fa39818fc4472fdb83115181add259",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "650468790.48",
+            "current_cfo": "432326746.95",
+            "profit_page": 109,
+            "cfo_page": 113,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603806",
+            "fiscal_year": 2021,
+            "notice_date": "2022-03-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202203171553199311_1.pdf",
+            "sha256": "197ad5d40dab4012d75620813619f56387ff77f10ead6dd676fb1f9f36cfef63",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2197739563.49",
+            "current_cfo": "-147561056.47",
+            "profit_page": 90,
+            "cfo_page": 93,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "603883",
+            "fiscal_year": 2021,
+            "notice_date": "2022-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204281562175108_1.pdf",
+            "sha256": "f3c18e9837091737e05186b98473034e36cd807f710547009c424acbcd55fe8d",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "786730162.00",
+            "current_cfo": "2298296544.00",
+            "profit_page": 88,
+            "cfo_page": 91,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "603885",
+            "fiscal_year": 2022,
+            "notice_date": "2023-04-18",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202304171585514059_1.pdf",
+            "sha256": "e6429034b8f600aafcaba99abdaf80676f44552d9f3f288a13e1bf0dff2b36c2",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "-4169498188.19",
+            "current_cfo": "207861725.16",
+            "profit_page": 130,
+            "cfo_page": 131,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "688005",
+            "fiscal_year": 2022,
+            "notice_date": "2023-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202303281584628894_1.pdf",
+            "sha256": "f797f21469c88185e331e9fba4a1d92f823cce75a083721955eba3f0007deb2b",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1374321028.09",
+            "current_cfo": "-240981050.07",
+            "profit_page": 111,
+            "cfo_page": 113,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "688006",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504281664040991_1.pdf",
+            "sha256": "ec0f0533b5b24fb7e14c40c3590fad208c17ec84da4f686644f8103f2cd2de19",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "326336354.34",
+            "current_cfo": "169270578.29",
+            "profit_page": 101,
+            "cfo_page": 104,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "688169",
+            "fiscal_year": 2024,
+            "notice_date": "2025-04-04",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504031650883492_1.pdf",
+            "sha256": "45c065afabb814739212e3334a059d635c30bbbd1a5f1190babd04aa42a37bde",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1976544102.00",
+            "current_cfo": "1733868018.00",
+            "profit_page": 153,
+            "cfo_page": 156,
+            "previous": 1,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "688567",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-30",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404291631594219_1.pdf",
+            "sha256": "90bde3d90ed611095cb434a4343bea78712fefbf2b06b2e1ee9ddafbcd797199",
+            "method": "逐页复查",
+            "source_unit": "元",
+            "current_profit": "-1867747324.24",
+            "current_cfo": "664030601.12",
+            "profit_page": 129,
+            "cfo_page": 133,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "原解析失败"
+          },
+          {
+            "code": "688777",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-09",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404081630061569_1.pdf",
+            "sha256": "59197b3874af93a94d2fed2d36c7596be3b3c5ce4694c5f0a4b01a274ec1a58f",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "1123009672.01",
+            "current_cfo": "191430934.79",
+            "profit_page": 167,
+            "cfo_page": 170,
+            "previous": 0,
+            "outcome": 0,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "688819",
+            "fiscal_year": 2023,
+            "notice_date": "2024-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202403281628523919_1.pdf",
+            "sha256": "3101d4d0abf3e79a2a81165ae261d0e04d8497e32a8ef3f638315300f1564ab3",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "2129320752.43",
+            "current_cfo": "2533763559.74",
+            "profit_page": 131,
+            "cfo_page": 135,
+            "previous": 0,
+            "outcome": 1,
+            "gap": "未入原面板"
+          },
+          {
+            "code": "689009",
+            "fiscal_year": 2023,
+            "notice_date": "2024-04-02",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202404011629218123_1.pdf",
+            "sha256": "af8156f4d40191902d66091a7bebc746543a4bbcd65f3fb6fa5011fa9b60cc18",
+            "method": "年报解析",
+            "source_unit": "元",
+            "current_profit": "596203421.67",
+            "current_cfo": "2319465051.80",
+            "profit_page": 187,
+            "cfo_page": 189,
+            "previous": 1,
+            "outcome": 1,
+            "gap": "未入原面板"
+          }
+        ],
+        "cf_001_unpaired": [
+          {
+            "code": "000717",
+            "year": 2021,
+            "notice_date": "2022-04-28",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561974670_1.pdf",
+            "sha256": "47cce51dddf335967708fb9d10bf596b1fb4a583d22ed7e9bf8d5af576128af1",
+            "reason": "只列单体报表，严格合并口径留缺"
+          },
+          {
+            "code": "600316",
+            "year": 2024,
+            "notice_date": "2025-03-29",
+            "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648733212_1.pdf",
+            "sha256": "b3d2dffa25cabe3a21eda87c03c56730475476a65d57e856147bfb027095ecd1",
+            "reason": "只列单体报表，严格合并口径留缺"
+          }
+        ],
+        "cf_001_sensitivity": {
+          "paired": 553,
+          "by_previous_event": {
+            "0": {
+              "total": 227,
+              "observed": 227,
+              "hit": 85,
+              "min_rate": 0.3744493392070485,
+              "max_rate": 0.3744493392070485
+            },
+            "1": {
+              "total": 328,
+              "observed": 326,
+              "hit": 235,
+              "min_rate": 0.7164634146341463,
+              "max_rate": 0.7225609756097561
+            }
+          },
+          "lower_difference": 0.34201407542709783,
+          "upper_difference": 0.3481116364027076,
+          "yearly": {
+            "2022": {
+              "paired": 108,
+              "counts_prev_then_current": {
+                "11": 40,
+                "01": 20,
+                "10": 21,
+                "00": 27
+              },
+              "pooled_brier": 0.24696180555555555,
+              "conditional_brier": 0.24130664997480475
+            },
+            "2023": {
+              "paired": 110,
+              "counts_prev_then_current": {
+                "11": 42,
+                "10": 22,
+                "01": 17,
+                "00": 29
+              },
+              "pooled_brier": 0.24919421487603305,
+              "conditional_brier": 0.22913631402469062
+            },
+            "2024": {
+              "paired": 112,
+              "counts_prev_then_current": {
+                "11": 50,
+                "00": 28,
+                "01": 18,
+                "10": 16
+              },
+              "pooled_brier": 0.241614849796668,
+              "conditional_brier": 0.21023703748441613
+            },
+            "2025": {
+              "paired": 113,
+              "counts_prev_then_current": {
+                "11": 53,
+                "10": 12,
+                "01": 18,
+                "00": 30
+              },
+              "pooled_brier": 0.23746659967425454,
+              "conditional_brier": 0.19437077527198565
+            }
+          },
+          "scored": 443,
+          "pooled_brier": 0.2437422744396867,
+          "conditional_brier": 0.21845724276294326
+        },
+        "fcst_001_input_review": {
+          "scope": "仅管理核数。114 份三季报 PDF 指纹逐一匹配原索引，利润差=合并净利润−利润总额+所得税，现金差=经营净现金流−经营流入+经营流出。保留披露金额。2024 年补项另有安图生物、伟明环保两份见 cf_001_added。悍高集团缺同口径上市年报。",
+          "q3_index": "https://github.com/Guts-Blood/quant/blob/1ef020f8861476a4af5d3fb6c5b3b4dd07183652/research/rounds/2026-12-13/q3-index.csv",
+          "other_fy2024": [
+            {
+              "code": "000062",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-14",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503131644342120_1.pdf",
+              "sha256": "45a3679cd090288a6e00773dddc2f48829bd36a2ca5727f569976d1e87b99822",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "272642330.28",
+              "current_cfo": "1442202098.11",
+              "profit_page": 100,
+              "cfo_page": 104
+            },
+            {
+              "code": "000703",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-24",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504231661173000_1.pdf",
+              "sha256": "ba18acd1f76fa0ba1669d8e763b0f11d222143a478bb6bca4996706b6834250e",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "-65753190.72",
+              "current_cfo": "5997011555.76",
+              "profit_page": 171,
+              "cfo_page": 175
+            },
+            {
+              "code": "000785",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-30",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664620265_1.pdf",
+              "sha256": "dbf8407b8a27ce6c24a4dff54c07f1f29f68b791b356b9bd4cf02f1e0f86c5ba",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "835185420.40",
+              "current_cfo": "2634712489.62",
+              "profit_page": 105,
+              "cfo_page": 108
+            },
+            {
+              "code": "000921",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648758015_1.pdf",
+              "sha256": "069ab19e18a631bada3f70406e4bc8cc6c282114cc3c19e77e1c0e872c75766a",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "5126152974.24",
+              "current_cfo": "5132164941.24",
+              "profit_page": 117,
+              "cfo_page": 120
+            },
+            {
+              "code": "000958",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-26",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662296922_1.pdf",
+              "sha256": "1cb5ed2a34ec852ab4a3925ae248d8ab9f8641cbcd32476d85bbb3781e039233",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1362885979.08",
+              "current_cfo": "2341366193.44",
+              "profit_page": 71,
+              "cfo_page": 74
+            },
+            {
+              "code": "001696",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-01",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503311649611656_1.pdf",
+              "sha256": "02aeb9e56e8e161ffe4dfaf51c0ec886193a047b1e61a058e677c4813d3e8c9f",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "496243441.52",
+              "current_cfo": "324983382.98",
+              "profit_page": 91,
+              "cfo_page": 93
+            },
+            {
+              "code": "002080",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-20",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503191644804259_1.pdf",
+              "sha256": "5a41e6b094095268cd2645b399361dc4a5d1c38c883c99b52197ec042c0a88c8",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1124312496.15",
+              "current_cfo": "3600096105.09",
+              "profit_page": 88,
+              "cfo_page": 91
+            },
+            {
+              "code": "002085",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664113181_1.pdf",
+              "sha256": "cef50d80e80a7b4d5f2e9d1af4d746c7df1a9bb124878bd0dfcb0a3c9718096c",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "840345146.58",
+              "current_cfo": "1181226445.17",
+              "profit_page": 92,
+              "cfo_page": 95
+            },
+            {
+              "code": "002410",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-25",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503241646932803_1.pdf",
+              "sha256": "455610c72c2920ed7d29740f13ccd9062b156cb82380eeb3b25a1067cd9ab2c2",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "270609659.95",
+              "current_cfo": "1193718777.07",
+              "profit_page": 78,
+              "cfo_page": 81
+            },
+            {
+              "code": "002583",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664096121_1.pdf",
+              "sha256": "d905f254442deefb9f29797d553619e0539bad7491364685ad402d03032d61f1",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "-3502741543.32",
+              "current_cfo": "622793882.19",
+              "profit_page": 126,
+              "cfo_page": 129
+            },
+            {
+              "code": "002837",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-22",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504211660069173_1.pdf",
+              "sha256": "efe2c1fff869dca7f6a29753bf12e9679dbdff1cb7169dd9501a02b75fe73cb1",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "454120286.80",
+              "current_cfo": "199835014.95",
+              "profit_page": 79,
+              "cfo_page": 81
+            },
+            {
+              "code": "300346",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-03",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504021650433159_1.pdf",
+              "sha256": "fffb100dfbaa79ec476c04b4b8ed62b9ae1271a4cb653e094631a5e28a1db4f8",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "371920451.66",
+              "current_cfo": "627394858.07",
+              "profit_page": 112,
+              "cfo_page": 115
+            },
+            {
+              "code": "300450",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664141893_1.pdf",
+              "sha256": "837d3eaad1244519a63291533fb0d66b25299929b6d145a58a5081ea1c25972d",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "268031334.84",
+              "current_cfo": "-1567132795.63",
+              "profit_page": 96,
+              "cfo_page": 99
+            },
+            {
+              "code": "300718",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-23",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504221660584122_1.pdf",
+              "sha256": "7e8d334c5075aea9a41eff57923ac941c029df1056d737adfad452e729b5819e",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "235757382.37",
+              "current_cfo": "276056215.21",
+              "profit_page": 73,
+              "cfo_page": 76
+            },
+            {
+              "code": "300735",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504281664023864_1.pdf",
+              "sha256": "b5415a86da9d9c01ed0c129eaf3efefa8d8dd3de6e74f2030ce3ddb00f9f52b4",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "342406804.29",
+              "current_cfo": "1443765634.88",
+              "profit_page": 93,
+              "cfo_page": 96
+            },
+            {
+              "code": "301536",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-19",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504181658553191_1.pdf",
+              "sha256": "f94e29acfbe9256127ba325165353defe1f745a719c563b26ce62c2a8eac7f48",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "256259877.23",
+              "current_cfo": "418783525.85",
+              "profit_page": 97,
+              "cfo_page": 100
+            },
+            {
+              "code": "600166",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-26",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662359587_1.pdf",
+              "sha256": "bce69ed22306f3a0cc5b6a62eef9f2fab05d8a3c148f9715fd86faf937540410",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "41913726.65",
+              "current_cfo": "1305350410.62",
+              "profit_page": 103,
+              "cfo_page": 106
+            },
+            {
+              "code": "600298",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-10",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504091653934535_1.pdf",
+              "sha256": "9bf55c16321d41dc6ba7a7b980dfad4a76f291cdba5fb0bd447433028de31f46",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1352916000.43",
+              "current_cfo": "1649856927.18",
+              "profit_page": 86,
+              "cfo_page": 89
+            },
+            {
+              "code": "600378",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-30",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664659980_1.pdf",
+              "sha256": "effff59ae638877a9cf77888480324bdb5202ef14d89b9ea8df2cc4d495833ce",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1104966451.63",
+              "current_cfo": "738228224.85",
+              "profit_page": 206,
+              "cfo_page": 209
+            },
+            {
+              "code": "600602",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-27",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503261647812272_1.pdf",
+              "sha256": "6e28becae36b02bc0eb35c2c92418403b5aa75a0615f23b34885eab80c172d90",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "221861979.73",
+              "current_cfo": "347736493.41",
+              "profit_page": 62,
+              "cfo_page": 64
+            },
+            {
+              "code": "600967",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-26",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662314394_1.pdf",
+              "sha256": "552e0a9f5778b27d5fcc90c70a751a67e224dd765d236051287782d32ce6d87c",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "494801964.45",
+              "current_cfo": "-3437626297.14",
+              "profit_page": 77,
+              "cfo_page": 79
+            },
+            {
+              "code": "601155",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-29",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648694391_1.pdf",
+              "sha256": "dae3b83bd03b3854fc1b3e2dec50aa391c6a9a3912d93b5d09bec4b2324abbee",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "720042416.00",
+              "current_cfo": "1512361320.00",
+              "profit_page": 103,
+              "cfo_page": 105
+            },
+            {
+              "code": "601333",
+              "fiscal_year": 2024,
+              "notice_date": "2025-03-28",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648245064_1.pdf",
+              "sha256": "8c63c32b4ea74ed73b461a8c90a33341426ff1223a5dda08489834c24504970e",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1058525956.00",
+              "current_cfo": "2710300274.00",
+              "profit_page": 56,
+              "cfo_page": 58
+            },
+            {
+              "code": "603565",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-01",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202503311649603124_1.pdf",
+              "sha256": "8c415cac4216da407b7c31cb41f31dab599b7d19b67ab0d83b48d4c59d3cfd61",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1839082022.55",
+              "current_cfo": "2260694878.35",
+              "profit_page": 83,
+              "cfo_page": 87
+            },
+            {
+              "code": "603659",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-26",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662358982_1.pdf",
+              "sha256": "8a5aa568daa7638506c66ae716c82a5242eb9f3a9a195e3d9bc61fca80c016ea",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1384237379.24",
+              "current_cfo": "2371682508.21",
+              "profit_page": 102,
+              "cfo_page": 105
+            },
+            {
+              "code": "603699",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-23",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504221660558462_1.pdf",
+              "sha256": "8d26ac1e24f509550d22090bd12208b84461007c6c012040356605ddf6587e64",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1165592317.43",
+              "current_cfo": "1111577973.92",
+              "profit_page": 80,
+              "cfo_page": 83
+            },
+            {
+              "code": "603786",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-25",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504241661671232_1.pdf",
+              "sha256": "450682614dc5e76b4e0315be201e0afe0d78bf593f69fccc249ddbabd8bc7aaa",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "810809647.29",
+              "current_cfo": "686623273.47",
+              "profit_page": 100,
+              "cfo_page": 105
+            },
+            {
+              "code": "603806",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-10",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504091653801773_1.pdf",
+              "sha256": "af00dc9b05cc3569ea9357e232c021b52cb490f4ca20b798479dfef1d913de6a",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "1289155877.71",
+              "current_cfo": "4388751851.15",
+              "profit_page": 117,
+              "cfo_page": 120
+            },
+            {
+              "code": "688525",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-30",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504291664624560_1.pdf",
+              "sha256": "4558efb7fd5a2e780be09fc1c13373032386b354e2e0c0e5cb7f1ccc9894f438",
+              "method": "逐页复查",
+              "source_unit": "元",
+              "current_profit": "135244184.20",
+              "current_cfo": "531797602.00",
+              "profit_page": 175,
+              "cfo_page": 178
+            },
+            {
+              "code": "688702",
+              "fiscal_year": 2024,
+              "notice_date": "2025-04-28",
+              "original_url": "https://pdf.dfcfw.com/pdf/H2_AN202504271663302758_1.pdf",
+              "sha256": "929532528d9e68476baf10023ca6df6266f71fbaf81441e341b29fdc1c192abd",
+              "method": "年报解析",
+              "source_unit": "元",
+              "current_profit": "-68264740.43",
+              "current_cfo": "174208676.27",
+              "profit_page": 123,
+              "cfo_page": 126
+            }
+          ],
+          "q3_2026": [
+            {
+              "code": "000021",
+              "net_profit_yuan": "1055043147.99",
+              "net_operating_cash_yuan": "-289598784.22",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000027",
+              "net_profit_yuan": "3217125452.53",
+              "net_operating_cash_yuan": "7894019100.07",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000032",
+              "net_profit_yuan": "-305661355.50",
+              "net_operating_cash_yuan": "-1423813139.23",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000062",
+              "net_profit_yuan": "681696960.34",
+              "net_operating_cash_yuan": "-415602322.91",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000400",
+              "net_profit_yuan": "657290176.05",
+              "net_operating_cash_yuan": "-1377425293.99",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000426",
+              "net_profit_yuan": "2596660644.05",
+              "net_operating_cash_yuan": "2223711106.17",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000519",
+              "net_profit_yuan": "45055645.18",
+              "net_operating_cash_yuan": "15837538.89",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000629",
+              "net_profit_yuan": "306465737.26",
+              "net_operating_cash_yuan": "450716741.69",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000703",
+              "net_profit_yuan": "10730154496.93",
+              "net_operating_cash_yuan": "4028772783.80",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000738",
+              "net_profit_yuan": "240082212.83",
+              "net_operating_cash_yuan": "97618409.69",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000785",
+              "net_profit_yuan": "200815361.60",
+              "net_operating_cash_yuan": "1259802444.95",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000825",
+              "net_profit_yuan": "-135748776.01",
+              "net_operating_cash_yuan": "2152676090.91",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000878",
+              "net_profit_yuan": "3251471360.63",
+              "net_operating_cash_yuan": "-2516775703.12",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000921",
+              "net_profit_yuan": "2818875425.89",
+              "net_operating_cash_yuan": "6660038797.65",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000937",
+              "net_profit_yuan": "592938915.30",
+              "net_operating_cash_yuan": "1862877495.50",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "000958",
+              "net_profit_yuan": "2991403793.46",
+              "net_operating_cash_yuan": "3675796860.40",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "001221",
+              "net_profit_yuan": "500954559.76",
+              "net_operating_cash_yuan": "646798461.26",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "001696",
+              "net_profit_yuan": "616438967.86",
+              "net_operating_cash_yuan": "1055528521.41",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002056",
+              "net_profit_yuan": "1241599527.50",
+              "net_operating_cash_yuan": "576773092.37",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002080",
+              "net_profit_yuan": "2275758433.96",
+              "net_operating_cash_yuan": "1984151091.09",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002085",
+              "net_profit_yuan": "638985013.67",
+              "net_operating_cash_yuan": "631066053.10",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002152",
+              "net_profit_yuan": "620274361.11",
+              "net_operating_cash_yuan": "-1075792274.04",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002203",
+              "net_profit_yuan": "1391409573.60",
+              "net_operating_cash_yuan": "-7172062817.59",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002318",
+              "net_profit_yuan": "459421560.85",
+              "net_operating_cash_yuan": "-181339835.17",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002385",
+              "net_profit_yuan": "-1035488106.52",
+              "net_operating_cash_yuan": "-951538044.64",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002409",
+              "net_profit_yuan": "934257740.59",
+              "net_operating_cash_yuan": "949063263.59",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002410",
+              "net_profit_yuan": "305412074.95",
+              "net_operating_cash_yuan": "23729873.37",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002430",
+              "net_profit_yuan": "1086368054.05",
+              "net_operating_cash_yuan": "1857036926.04",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002432",
+              "net_profit_yuan": "5209540510.06",
+              "net_operating_cash_yuan": "-164231172.61",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002472",
+              "net_profit_yuan": "977168501.59",
+              "net_operating_cash_yuan": "1426519812.09",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002517",
+              "net_profit_yuan": "2251183442.55",
+              "net_operating_cash_yuan": "2001718624.92",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002568",
+              "net_profit_yuan": "661571754.78",
+              "net_operating_cash_yuan": "631451695.71",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002583",
+              "net_profit_yuan": "178938072.67",
+              "net_operating_cash_yuan": "54208079.05",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002603",
+              "net_profit_yuan": "1095787348.55",
+              "net_operating_cash_yuan": "1608757617.69",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002607",
+              "net_profit_yuan": "49229971.80",
+              "net_operating_cash_yuan": "339011808.23",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002624",
+              "net_profit_yuan": "348334656.30",
+              "net_operating_cash_yuan": "1181045444.38",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "002837",
+              "net_profit_yuan": "397952250.87",
+              "net_operating_cash_yuan": "213987208.18",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300140",
+              "net_profit_yuan": "927479795.98",
+              "net_operating_cash_yuan": "1618664057.68",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300144",
+              "net_profit_yuan": "556001372.98",
+              "net_operating_cash_yuan": "628501139.86",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300207",
+              "net_profit_yuan": "278624192.59",
+              "net_operating_cash_yuan": "-2537950773.27",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300346",
+              "net_profit_yuan": "422981589.30",
+              "net_operating_cash_yuan": "520875571.77",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300383",
+              "net_profit_yuan": "54806707.61",
+              "net_operating_cash_yuan": "985127119.63",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300450",
+              "net_profit_yuan": "1548346923.80",
+              "net_operating_cash_yuan": "5860811122.10",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300496",
+              "net_profit_yuan": "373297563.02",
+              "net_operating_cash_yuan": "-15532546.36",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300529",
+              "net_profit_yuan": "576150248.78",
+              "net_operating_cash_yuan": "739166309.43",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300558",
+              "net_profit_yuan": "267566864.17",
+              "net_operating_cash_yuan": "619645751.33",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300601",
+              "net_profit_yuan": "91954627.38",
+              "net_operating_cash_yuan": "251718582.61",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300604",
+              "net_profit_yuan": "1783764178.59",
+              "net_operating_cash_yuan": "1038692392.69",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300718",
+              "net_profit_yuan": "213044803.61",
+              "net_operating_cash_yuan": "184554539.67",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300735",
+              "net_profit_yuan": "111348813.15",
+              "net_operating_cash_yuan": "2597937378.78",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300763",
+              "net_profit_yuan": "558936700.70",
+              "net_operating_cash_yuan": "1595832250.10",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "300957",
+              "net_profit_yuan": "300606715.15",
+              "net_operating_cash_yuan": "316720828.53",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "301358",
+              "net_profit_yuan": "4298172450.67",
+              "net_operating_cash_yuan": "-859642942.52",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "301498",
+              "net_profit_yuan": "213656236.61",
+              "net_operating_cash_yuan": "53025878.84",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "301536",
+              "net_profit_yuan": "1561680256.78",
+              "net_operating_cash_yuan": "421987468.54",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600004",
+              "net_profit_yuan": "731148519.44",
+              "net_operating_cash_yuan": "2227729798.17",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600021",
+              "net_profit_yuan": "2229710330.31",
+              "net_operating_cash_yuan": "8513516520.06",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600038",
+              "net_profit_yuan": "143522590.11",
+              "net_operating_cash_yuan": "3568746678.09",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600060",
+              "net_profit_yuan": "2143203460.65",
+              "net_operating_cash_yuan": "859873755.41",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600131",
+              "net_profit_yuan": "291610583.43",
+              "net_operating_cash_yuan": "-230046522.96",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600141",
+              "net_profit_yuan": "1417415816.17",
+              "net_operating_cash_yuan": "-499516775.73",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600143",
+              "net_profit_yuan": "613988489.66",
+              "net_operating_cash_yuan": "3497922476.24",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600166",
+              "net_profit_yuan": "1077349839.10",
+              "net_operating_cash_yuan": "1231621252.88",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600177",
+              "net_profit_yuan": "3078241684.51",
+              "net_operating_cash_yuan": "605909006.06",
+              "profit_check_difference": "-0.01",
+              "cash_check_difference": "-0.01"
+            },
+            {
+              "code": "600208",
+              "net_profit_yuan": "41412996.92",
+              "net_operating_cash_yuan": "-454533440.19",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600298",
+              "net_profit_yuan": "1194191507.98",
+              "net_operating_cash_yuan": "1712444648.30",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600378",
+              "net_profit_yuan": "1580467042.74",
+              "net_operating_cash_yuan": "1944838284.03",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600497",
+              "net_profit_yuan": "2290942216.03",
+              "net_operating_cash_yuan": "3366022724.73",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600521",
+              "net_profit_yuan": "1062760373.03",
+              "net_operating_cash_yuan": "1528209784.94",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600528",
+              "net_profit_yuan": "867024099.88",
+              "net_operating_cash_yuan": "-1567381482.98",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600535",
+              "net_profit_yuan": "1087013583.69",
+              "net_operating_cash_yuan": "1330153734.83",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600546",
+              "net_profit_yuan": "2129209536.10",
+              "net_operating_cash_yuan": "3503231779.78",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600602",
+              "net_profit_yuan": "183218383.05",
+              "net_operating_cash_yuan": "-281307177.46",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600655",
+              "net_profit_yuan": "150342494.50",
+              "net_operating_cash_yuan": "64194317.85",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600673",
+              "net_profit_yuan": "686550404.84",
+              "net_operating_cash_yuan": "12364642168.54",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600704",
+              "net_profit_yuan": "4447741401.47",
+              "net_operating_cash_yuan": "4269788211.52",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600765",
+              "net_profit_yuan": "494564183.35",
+              "net_operating_cash_yuan": "-10747307.65",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600959",
+              "net_profit_yuan": "197971345.75",
+              "net_operating_cash_yuan": "-42502788.82",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600967",
+              "net_profit_yuan": "245538720.49",
+              "net_operating_cash_yuan": "-1143950465.94",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600968",
+              "net_profit_yuan": "3050007049.66",
+              "net_operating_cash_yuan": "-300781174.70",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "600977",
+              "net_profit_yuan": "-30590281.06",
+              "net_operating_cash_yuan": "1823343884.77",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601001",
+              "net_profit_yuan": "1809181245.62",
+              "net_operating_cash_yuan": "2683158242.61",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601155",
+              "net_profit_yuan": "939706743.00",
+              "net_operating_cash_yuan": "1506371258.00",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601216",
+              "net_profit_yuan": "2401466731.69",
+              "net_operating_cash_yuan": "3672581530.21",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601333",
+              "net_profit_yuan": "1357842209.00",
+              "net_operating_cash_yuan": "1727689198.00",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601611",
+              "net_profit_yuan": "1404667425.56",
+              "net_operating_cash_yuan": "-15392205892.30",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "601991",
+              "net_profit_yuan": "8446372000.00",
+              "net_operating_cash_yuan": "25612002000.00",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603160",
+              "net_profit_yuan": "356854068.20",
+              "net_operating_cash_yuan": "418123319.46",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603228",
+              "net_profit_yuan": "1634992526.97",
+              "net_operating_cash_yuan": "1217762346.02",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603298",
+              "net_profit_yuan": "1826277054.84",
+              "net_operating_cash_yuan": "825772949.44",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603565",
+              "net_profit_yuan": "1929797865.95",
+              "net_operating_cash_yuan": "2746962793.44",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603568",
+              "net_profit_yuan": "1475704672.23",
+              "net_operating_cash_yuan": "1581710262.42",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603589",
+              "net_profit_yuan": "384161346.51",
+              "net_operating_cash_yuan": "-206270262.73",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603596",
+              "net_profit_yuan": "1038718896.40",
+              "net_operating_cash_yuan": "767519421.61",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603605",
+              "net_profit_yuan": "1310622149.36",
+              "net_operating_cash_yuan": "466699905.42",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603650",
+              "net_profit_yuan": "521642093.63",
+              "net_operating_cash_yuan": "114908753.14",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603658",
+              "net_profit_yuan": "851538641.83",
+              "net_operating_cash_yuan": "533696568.41",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603659",
+              "net_profit_yuan": "2501149077.89",
+              "net_operating_cash_yuan": "2399548605.22",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603699",
+              "net_profit_yuan": "1110124096.32",
+              "net_operating_cash_yuan": "687450783.52",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603737",
+              "net_profit_yuan": "354877752.40",
+              "net_operating_cash_yuan": "362456804.37",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603786",
+              "net_profit_yuan": "437289779.16",
+              "net_operating_cash_yuan": "147526040.81",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603806",
+              "net_profit_yuan": "1131670929.90",
+              "net_operating_cash_yuan": "675726048.70",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "603899",
+              "net_profit_yuan": "988866232.84",
+              "net_operating_cash_yuan": "1138733516.89",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688220",
+              "net_profit_yuan": "358499495.32",
+              "net_operating_cash_yuan": "-236768647.62",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688278",
+              "net_profit_yuan": "477362962.81",
+              "net_operating_cash_yuan": "309671029.94",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688281",
+              "net_profit_yuan": "232592773.71",
+              "net_operating_cash_yuan": "113750650.04",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688301",
+              "net_profit_yuan": "588238439.40",
+              "net_operating_cash_yuan": "737637598.55",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688361",
+              "net_profit_yuan": "-95130672.39",
+              "net_operating_cash_yuan": "-346421398.61",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688387",
+              "net_profit_yuan": "-196510055.42",
+              "net_operating_cash_yuan": "-521912574.37",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688525",
+              "net_profit_yuan": "8706327038.03",
+              "net_operating_cash_yuan": "-10040659455.27",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688702",
+              "net_profit_yuan": "-20944512.14",
+              "net_operating_cash_yuan": "-22641333.60",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688772",
+              "net_profit_yuan": "-192965936.92",
+              "net_operating_cash_yuan": "902428069.77",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "688777",
+              "net_profit_yuan": "145997347.79",
+              "net_operating_cash_yuan": "-846946222.81",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            },
+            {
+              "code": "689009",
+              "net_profit_yuan": "1386092209.77",
+              "net_operating_cash_yuan": "2588334757.43",
+              "profit_check_difference": "0.00",
+              "cash_check_difference": "0.00"
+            }
+          ]
+        },
+        "cash_after_investment_groups": {
+          "both_years": [
+            "000021",
+            "000027",
+            "000400",
+            "000426",
+            "000921",
+            "000937",
+            "002056",
+            "002080",
+            "002085",
+            "002152",
+            "002410",
+            "002430",
+            "002472",
+            "002517",
+            "002607",
+            "300140",
+            "300144",
+            "300346",
+            "300496",
+            "300529",
+            "300558",
+            "300601",
+            "300735",
+            "300763",
+            "300957",
+            "301498",
+            "301536",
+            "600004",
+            "600021",
+            "600060",
+            "600131",
+            "600143",
+            "600166",
+            "600298",
+            "600497",
+            "600521",
+            "600535",
+            "600546",
+            "600602",
+            "600673",
+            "600959",
+            "600968",
+            "600977",
+            "601155",
+            "601333",
+            "601991",
+            "603160",
+            "603228",
+            "603565",
+            "603658",
+            "603659",
+            "603737",
+            "603806",
+            "603899",
+            "688772",
+            "689009"
+          ],
+          "latest_only": [
+            "000519",
+            "000703",
+            "000738",
+            "000825",
+            "001696",
+            "002318",
+            "002409",
+            "002568",
+            "002603",
+            "002624",
+            "300450",
+            "600141",
+            "600378",
+            "600967",
+            "601001",
+            "601216",
+            "603568",
+            "603605",
+            "603699",
+            "688281",
+            "688301"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SC-JUHUA-GP-20261214",
+      "route": "因子",
+      "title": "炬华计量业务的毛利额能否回升？",
+      "trigger": "SC-001 历史复算。炬华 2026 年两批常规设备总额同比 −2.68%、+50.68%，按上年同批数量固定 A、B 两类组合，单价同比 +4.90%、+22.82%。第二批 A 级从 134.99 升至 170.26 元/只，B 级从 339.23 升至 397.63 元/只。按今年 A、B 数量算，单价变化对应约 2,936 万元中标额。两年规格及单件成本尚未配齐。\n\n10 月 31 日预中标和 11 月 5 日确认只计一次。常规设备 2.14 亿元，另项融合终端剔除。重试[国网候选公示](https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610290786249220_2018060501171107)仍缺可核的附件及首发时点，无法确认买方披露领先。尚缺该批验收。反例是公司 2026 上半年计量业务毛利率同比升 1.39 个百分点，收入却降 20.32%。三季度全公司毛利率由半年报和三季报相减算得 36.78%，上年同期 44.04%，且早于该批中标。",
+      "claim": "如果提价和数量增长能覆盖交付与成本压力，预计 2027 年上半年智慧计量与采集系统毛利额超过 2026 年同期的 256,745,989.24 元。",
+      "measure": "2027 年 5 月 6 日先查年报中的交付、验收、存货及材料成本，9 月 1 日按半年报同名分部营业收入减营业成本裁决。",
+      "control": "固定上年同期分部毛利额，另列毛利率和收入。集成电路等材料涨价、产品组合与其他客户订单都可能改变结果。单批订单的贡献须有额外证据。",
+      "falsifier": "可比毛利额小于等于上年同期则预测失败，即使订单增加。若分部拆并且无法还原，记待数据。",
+      "review_on": "2027-05-06",
+      "refs": [
+        "repo-SC-001-60b1cb67dca3",
+        "news-75e7d50d8c109603",
+        "news-e09dba71878d7b99",
+        "news-608a7f4f9e3a2ab4",
+        "news-fe2d89ae05da1d49",
+        "news-6cbd373203a84f98"
+      ]
+    },
+    {
+      "id": "TECH-MIG-20261214",
+      "route": "科技新闻",
+      "title": "代码迁移评测的进步能走到客户验收吗？",
+      "trigger": "OpenAI 12 月 11 日发布 GPT-6.3 Astra。中英文原文把 Code Migration v1.1 的成绩列为 89.6%、46.77 美元/题，评测方 Vals 的榜单列为 91.83%、71.86 美元/题。榜单标注更新日为 12 月 9 日，动态数值按本次读取时点收录。两份材料没有给出足以逐题对齐的配置，推理强度、样本和计费口径都可能影响差异。\n\nVals 用 Pi 运行，40 个仓库等权，30 个命令行项目贡献四分之三权重，另 10 个是 COBOL 转 Java。分数衡量隐藏测试通过率，代码质量另评。AWS Transform 的中英文定价页显示，大型机现代化代理本身免费，自定义转换和新增云资源另有收费。客户可能把节省的编码工时转给回归测试，也可能把支出转到运行环境。查到的 AMD 试用评价涉及硬件工程，尚缺本模型生产迁移规模、验收和合同。外部搜索受限，覆盖以原文及其引用为主。",
+      "claim": "预计截至 2027 年 3 月 12 日，至少有一家具名企业公开一项使用 GPT-6.3 Astra 的跨语言生产迁移，披露源和目标语言、迁移规模，并确认上线或客户验收。",
+      "measure": "1 月 14 日先查客户工程文档、供应商案例和采购原件。记录仓库或模块数量、回归失败与人工复核，另列增购合同或可归属的付费使用量。",
+      "control": "对照发布时的测试及试用。转载、演示、只报测试通过率的项目不计。行业判断题：如果固定总价交付，跨语言项目通常要通过哪些客户回归测试才能开票？",
+      "falsifier": "到期公开资料中没有同时满足版本、具名客户、语言对、规模和验收条件的项目，则披露预测失败。未见付费增量时收入环节继续待证。",
+      "review_on": "2027-01-14",
+      "refs": [
+        "news-c530ccf1893932c2",
+        "news-a4c15b6503e31371",
+        "news-a1b2083287c010a4",
+        "news-67bcfcc0cce17b37"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "GOLD-REAL-20261210",
+      "status": "待证",
+      "finding": "12 月 9 日至 11 日，十年期实际利率从 2.81% 降至 2.79%，GLD 从 352.71 降至 340.79 美元（−3.38%）。价格先低于阈值，观察日尚未到。",
+      "next": "12 月 16 日同日数据齐备后，实际利率达到 2.86% 才检验 GLD 是否不高于 346.94 美元。条件不足记未触发，缺报价另记",
+      "review_on": "2026-12-17",
+      "refs": [
+        "real10-2026-12-11",
+        "gld-2026-12-11"
+      ]
+    },
+    {
+      "id": "CSI-REL-20261210",
+      "status": "待证",
+      "finding": "12 月 10 日至 11 日为第一个后续共同收盘。中证500 从 6561.45 至 6486.88，沪深300 从 4016.95 至 3989.75，分别为 −1.14%、−0.68%，差 −0.46 个百分点。快照中的滚动五日差 +1.52 个百分点跨越登记前时段。",
+      "next": "取第五个后续共同收盘，按 12 月 10 日固定起点复算，差须大于零",
+      "review_on": "2026-12-18",
+      "refs": [
+        "csi-relative-2026-12-11"
+      ]
+    },
+    {
+      "id": "MAZDA-CAE-20261210",
+      "status": "待数据",
+      "finding": "复读原件发现首个局部优化在高精度整车仿真中反向。后续多部位设计另换了优化范围。参考车线性模型的误差降低也未改变前五送审名单。马自达英文新闻和投资者索引未找到满足原卡的新项目，中文站重试仍不可用。",
+      "next": "继续查新增车型、部件或团队，并查实物验证、设计定型或付费部署之一。另记合同及增量收入，2027 年 3 月 10 日到期",
+      "review_on": "2027-01-11",
+      "refs": [
+        "news-8e6b1c07d0ac437b",
+        "news-02d3678fdc047e9b"
+      ]
+    }
+  ],
+  "seen": [
+    "csi-relative-2026-12-11",
+    "gld-2026-12-11",
+    "news-02d3678fdc047e9b",
+    "news-0a82cc59f42bc87c",
+    "news-2ced3705e9071d95",
+    "news-59c24a47a525bb6e",
+    "news-608a7f4f9e3a2ab4",
+    "news-67bcfcc0cce17b37",
+    "news-6cbd373203a84f98",
+    "news-71b7029500bd2742",
+    "news-75e7d50d8c109603",
+    "news-820bd83caf431197",
+    "news-8e6b1c07d0ac437b",
+    "news-93304005ada2c149",
+    "news-a1b2083287c010a4",
+    "news-a4c15b6503e31371",
+    "news-b1d43579227c0c6d",
+    "news-c530ccf1893932c2",
+    "news-e09dba71878d7b99",
+    "news-ef1e918c21f093f3",
+    "news-fe2d89ae05da1d49",
+    "real10-2026-12-11",
+    "repo-CF-001-60b1cb67dca3",
+    "repo-FCST-001-60b1cb67dca3",
+    "repo-SC-001-60b1cb67dca3"
+  ],
+  "evidence": {
+    "csi-relative-2026-12-11": {
+      "key": "csi-relative-2026-12-11",
+      "title": "中证500相对沪深300的价格收益",
+      "fact": "2026-12-11 收盘中证500 为 6486.88 点、沪深300 为 3989.75 点。5 个共同交易日（基日 2026-12-04）中证500 +1.12%、沪深300 -0.40%，差 +1.52 个百分点。20 个共同交易日（基日 2026-11-13）中证500 +0.33%、沪深300 -0.66%，差 +0.99 个百分点。",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000905,day,,,100,qfq",
+      "public_at": "2026-12-11T16:00:00+08:00",
+      "other_urls": [
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,100,qfq"
+      ],
+      "recent_closes_500_300": {
+        "2026-11-09": [
+          6586.18,
+          4056.11
+        ],
+        "2026-11-10": [
+          6645.89,
+          4059.11
+        ],
+        "2026-11-11": [
+          6713.18,
+          4075.71
+        ],
+        "2026-11-12": [
+          6604.15,
+          4043.93
+        ],
+        "2026-11-13": [
+          6465.49,
+          4016.29
+        ],
+        "2026-11-16": [
+          6297.18,
+          3979.8
+        ],
+        "2026-11-17": [
+          6283.01,
+          3976.46
+        ],
+        "2026-11-18": [
+          6282.22,
+          3983.77
+        ],
+        "2026-11-19": [
+          6251.96,
+          3984.84
+        ],
+        "2026-11-20": [
+          6006.08,
+          3954.57
+        ],
+        "2026-11-23": [
+          6128.99,
+          3958.29
+        ],
+        "2026-11-24": [
+          6112.43,
+          3963.82
+        ],
+        "2026-11-25": [
+          5890.41,
+          3898.24
+        ],
+        "2026-11-26": [
+          5863.34,
+          3900.55
+        ],
+        "2026-11-27": [
+          6313.63,
+          4063.06
+        ],
+        "2026-11-30": [
+          6572.73,
+          4114.32
+        ],
+        "2026-12-01": [
+          6496.36,
+          4082.27
+        ],
+        "2026-12-02": [
+          6572.84,
+          4076.09
+        ],
+        "2026-12-03": [
+          6594.31,
+          4059.93
+        ],
+        "2026-12-04": [
+          6415.04,
+          4005.79
+        ],
+        "2026-12-07": [
+          6354.94,
+          3994.11
+        ],
+        "2026-12-08": [
+          6523.39,
+          4013.84
+        ],
+        "2026-12-09": [
+          6494.16,
+          3995.85
+        ],
+        "2026-12-10": [
+          6561.45,
+          4016.95
+        ],
+        "2026-12-11": [
+          6486.88,
+          3989.75
+        ]
+      },
+      "source": "中证500与沪深300",
+      "previously_seen": false
+    },
+    "gld-2026-12-11": {
+      "key": "gld-2026-12-11",
+      "title": "GLD 美元收盘价",
+      "fact": "GLD 于 2026-12-11 收盘 340.79 美元，较 2026-12-04 的 346.91 美元变动 -1.76%。",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=3mo&interval=1d",
+      "public_at": "2026-12-11T16:15:00-05:00",
+      "other_urls": [],
+      "recent_closes_usd": {
+        "2026-11-06": 372.52,
+        "2026-11-09": 379.53,
+        "2026-11-10": 369.36,
+        "2026-11-11": 365.17,
+        "2026-11-12": 354.89,
+        "2026-11-13": 355.45,
+        "2026-11-16": 352.93,
+        "2026-11-17": 352.48,
+        "2026-11-18": 341.19,
+        "2026-11-19": 335.18,
+        "2026-11-20": 322.87,
+        "2026-11-23": 333.02,
+        "2026-11-24": 325.45,
+        "2026-11-25": 327.45,
+        "2026-11-27": 334.4,
+        "2026-11-30": 332.15,
+        "2026-12-01": 330.62,
+        "2026-12-02": 335.41,
+        "2026-12-03": 342.82,
+        "2026-12-04": 346.91,
+        "2026-12-07": 346.38,
+        "2026-12-08": 344.61,
+        "2026-12-09": 352.71,
+        "2026-12-10": 338.14,
+        "2026-12-11": 340.79
+      },
+      "source": "GLD 行情",
+      "previously_seen": false
+    },
+    "news-02d3678fdc047e9b": {
+      "key": "news-02d3678fdc047e9b",
+      "title": "参考车筛选复算",
+      "fact": "独立线性基准在固定 50 个测试样本上从 67 个增加到 400 个训练样本，预测误差降低，两次送审的五套设计相同。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/ddfa2079342c141bf45c340e9ba228f3b4f0486b/research/six-studies/04/README.md",
+      "public_at": "2026-12-12T10:01:55+08:00",
+      "other_urls": [],
+      "source": "参考车筛选复算",
+      "previously_seen": false
+    },
+    "news-2ced3705e9071d95": {
+      "key": "news-2ced3705e9071d95",
+      "title": "悍高集团上市公告",
+      "fact": "悍高集团于 2025 年 7 月 30 日上市。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202507281717281182_1.pdf",
+      "public_at": "2025-07-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "悍高集团上市公告",
+      "previously_seen": false
+    },
+    "news-59c24a47a525bb6e": {
+      "key": "news-59c24a47a525bb6e",
+      "title": "洪都航空 2024 年报",
+      "fact": "第 60、61 页列利润表和现金流量表，第 129 页企业集团的构成勾选不适用。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648733212_1.pdf",
+      "public_at": "2025-03-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "洪都航空 2024 年报",
+      "previously_seen": false
+    },
+    "news-608a7f4f9e3a2ab4": {
+      "key": "news-608a7f4f9e3a2ab4",
+      "title": "炬华 2026 年第二批中标",
+      "fact": "A、B 各 650,500 和 110,000 只，金额 11,075.18076 万和 4,373.9249 万元。交货时间取决于各地合同。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202611041831407922_1.pdf",
+      "public_at": "2026-11-05T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2026 年第二批中标",
+      "previously_seen": false
+    },
+    "news-67bcfcc0cce17b37": {
+      "key": "news-67bcfcc0cce17b37",
+      "title": "AWS Transform 公开定价",
+      "fact": "大型机现代化代理免费，自定义转换有付费项目。客户在账户中使用的云资源另按标准价格收费。",
+      "url": "https://aws.amazon.com/transform/pricing/",
+      "public_at": "2026-12-14T01:18:00+00:00",
+      "other_urls": [],
+      "source": "AWS Transform 公开定价",
+      "previously_seen": false
+    },
+    "news-6cbd373203a84f98": {
+      "key": "news-6cbd373203a84f98",
+      "title": "炬华 2026 三季报",
+      "fact": "前三季度营业收入 9.97 亿元，营业成本 5.93 亿元，经营净现金流同比下降 95.17%，期末存货较年初上升 63.18%。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202610281831127637_1.pdf",
+      "public_at": "2026-10-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2026 三季报",
+      "previously_seen": false
+    },
+    "news-71b7029500bd2742": {
+      "key": "news-71b7029500bd2742",
+      "title": "中航成飞 2024 年报",
+      "fact": "2024 年报未合并 2025 年交割的成都飞机工业集团。合并净利润 1.13 亿元，经营净现金流 −1.57 亿元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648322369_1.pdf",
+      "public_at": "2025-03-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "中航成飞 2024 年报",
+      "previously_seen": false
+    },
+    "news-75e7d50d8c109603": {
+      "key": "news-75e7d50d8c109603",
+      "title": "炬华 2025 年第二批中标",
+      "fact": "A、B 两类中标量 32 万和 7.5 万只，金额 4,319.764 万和 2,544.18935 万元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202509241749721919_1.pdf",
+      "public_at": "2025-09-24T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2025 年第二批中标",
+      "previously_seen": false
+    },
+    "news-820bd83caf431197": {
+      "key": "news-820bd83caf431197",
+      "title": "雅戈尔 2026 三季报",
+      "fact": "第 11、13 页前三季度合并净利润 3,078,241,684.51 元，经营净现金流 605,909,006.06 元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831237842_1.pdf",
+      "public_at": "2026-10-31T23:59:59+08:00",
+      "other_urls": [],
+      "source": "雅戈尔 2026 三季报",
+      "previously_seen": false
+    },
+    "news-8e6b1c07d0ac437b": {
+      "key": "news-8e6b1c07d0ac437b",
+      "title": "马自达合作方原文",
+      "fact": "OpenAI 披露前面板局部压力亏损下降 12.8%，STAR-CCM+ 复核显示整车阻力增加。多部位改型的 2017 款 CX-5 在另一次 OpenFOAM 仿真中估计减阻 9.3%。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "public_at": "2026-12-09T16:00:00+00:00",
+      "other_urls": [],
+      "source": "马自达合作方原文",
+      "previously_seen": true
+    },
+    "news-93304005ada2c149": {
+      "key": "news-93304005ada2c149",
+      "title": "安图生物 2024 年报",
+      "fact": "合并净利润 11.99 亿元，经营净现金流 13.09 亿元，现金流行名跨 PDF 第 126、127 页。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202504171657920056_1.pdf",
+      "public_at": "2025-04-18T23:59:59+08:00",
+      "other_urls": [],
+      "source": "安图生物 2024 年报",
+      "previously_seen": false
+    },
+    "news-a1b2083287c010a4": {
+      "key": "news-a1b2083287c010a4",
+      "title": "Vals AI 12 月 11 日评测",
+      "fact": "作者报告另一项 ProgramBench 实验里，1,992 项隐藏测试仍遗漏了一个行为差异。",
+      "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
+      "public_at": "2026-12-11T23:59:59-08:00",
+      "other_urls": [],
+      "source": "Vals AI 12 月 11 日评测",
+      "previously_seen": false
+    },
+    "news-a4c15b6503e31371": {
+      "key": "news-a4c15b6503e31371",
+      "title": "Vals AI 迁移评测与方法",
+      "fact": "榜单显示 91.83%、71.86 美元/题。v1.1 用 Pi 运行，按 30 个命令行仓库及 10 个 COBOL 仓库等权汇总隐藏测试通过率，费用按 token 估算。",
+      "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+      "public_at": "2026-12-14T01:16:00+00:00",
+      "other_urls": [],
+      "source": "Vals AI 迁移评测与方法",
+      "previously_seen": false
+    },
+    "news-b1d43579227c0c6d": {
+      "key": "news-b1d43579227c0c6d",
+      "title": "中航电测变更代码公告",
+      "fact": "2025 年 2 月 17 日起，证券代码由 300114 变为 302132。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202502141643087427_1.pdf",
+      "public_at": "2025-02-15T23:59:59+08:00",
+      "other_urls": [],
+      "source": "中航电测变更代码公告",
+      "previously_seen": false
+    },
+    "news-c530ccf1893932c2": {
+      "key": "news-c530ccf1893932c2",
+      "title": "OpenAI 发布原文",
+      "fact": "OpenAI 报告 GPT-6.3 Astra 在 Vals Code Migration v1.1 得分 89.6%，每题 46.77 美元。API 标准输入和输出每百万 token 分别为 8 和 40 美元。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "public_at": "2026-12-11T19:00:00+00:00",
+      "other_urls": [],
+      "source": "OpenAI 发布原文",
+      "previously_seen": false
+    },
+    "news-e09dba71878d7b99": {
+      "key": "news-e09dba71878d7b99",
+      "title": "炬华 2026 年第二批预中标",
+      "fact": "公司称 10 月 29 日获推荐，常规设备预中标 21,384.30 万元，另项智能终端融合 2,240.90 万元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831234656_1.pdf",
+      "public_at": "2026-10-31T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2026 年第二批预中标",
+      "previously_seen": false
+    },
+    "news-ef1e918c21f093f3": {
+      "key": "news-ef1e918c21f093f3",
+      "title": "韶钢松山 2021 年报",
+      "fact": "第 103、105 页为利润表和现金流量表，第 113 页列明年末纳入合并范围的子公司为零户。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561974670_1.pdf",
+      "public_at": "2022-04-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "韶钢松山 2021 年报",
+      "previously_seen": false
+    },
+    "news-fe2d89ae05da1d49": {
+      "key": "news-fe2d89ae05da1d49",
+      "title": "炬华 2026 半年报",
+      "fact": "第 14 页智慧计量与采集系统收入 565,364,020.20 元、成本 308,618,030.96 元。第 83 页列示内销交付及验收等收入确认条件。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608250006748971_1.pdf",
+      "public_at": "2026-08-26T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2026 半年报",
+      "previously_seen": false
+    },
+    "real10-2026-12-11": {
+      "key": "real10-2026-12-11",
+      "title": "美国十年期实际利率",
+      "fact": "2026-12-11 美国十年期实际国债收益率 2.79%，较 2026-12-04 的 2.90% 变动 -11 基点。",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "public_at": "2026-12-11T20:45:43+00:00",
+      "other_urls": [],
+      "observation_day": "2026-12-11",
+      "recent_values_pct": {
+        "2026-11-05": 2.6,
+        "2026-11-06": 2.63,
+        "2026-11-09": 2.66,
+        "2026-11-10": 2.78,
+        "2026-11-12": 2.86,
+        "2026-11-13": 2.91,
+        "2026-11-16": 2.92,
+        "2026-11-17": 2.89,
+        "2026-11-18": 2.88,
+        "2026-11-19": 2.88,
+        "2026-11-20": 2.77,
+        "2026-11-23": 2.79,
+        "2026-11-24": 2.79,
+        "2026-11-25": 2.73,
+        "2026-11-27": 2.79,
+        "2026-11-30": 2.78,
+        "2026-12-01": 2.88,
+        "2026-12-02": 2.91,
+        "2026-12-03": 2.95,
+        "2026-12-04": 2.9,
+        "2026-12-07": 2.89,
+        "2026-12-08": 2.88,
+        "2026-12-09": 2.81,
+        "2026-12-10": 2.8,
+        "2026-12-11": 2.79
+      },
+      "source": "美国财政部实际利率",
+      "previously_seen": false
+    },
+    "repo-CF-001-60b1cb67dca3": {
+      "key": "repo-CF-001-60b1cb67dca3",
+      "title": "退出样本与现金兑现持续性",
+      "fact": "补核 36 个公司年后配对 418/555，固定分母的最不利差为 +1.10 个百分点。",
+      "url": "https://github.com/Guts-Blood/quant/blob/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/README.md",
+      "public_at": "2026-12-13T00:30:55+08:00",
+      "other_urls": [],
+      "source": "仓库研究回执",
+      "previously_seen": false
+    },
+    "repo-FCST-001-60b1cb67dca3": {
+      "key": "repo-FCST-001-60b1cb67dca3",
+      "title": "附注对同题概率预测的增量",
+      "fact": "114 份三季报已定位合并表，仍需逐项核数。尚未登记正式概率。",
+      "url": "https://github.com/Guts-Blood/quant/blob/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/README.md",
+      "public_at": "2026-12-13T00:30:55+08:00",
+      "other_urls": [],
+      "source": "仓库研究回执",
+      "previously_seen": false
+    },
+    "repo-SC-001-60b1cb67dca3": {
+      "key": "repo-SC-001-60b1cb67dca3",
+      "title": "电表采购单价与供应商毛利率",
+      "fact": "炬华 2026 年两次常规采购的固定组合单价同比回升 4.90%、22.82%。",
+      "url": "https://github.com/Guts-Blood/quant/blob/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/README.md",
+      "public_at": "2026-12-13T00:30:55+08:00",
+      "other_urls": [],
+      "source": "仓库研究回执",
+      "previously_seen": false
+    }
+  },
+  "sealed_at": "2026-12-14T01:28:14.301865+00:00"
+}
