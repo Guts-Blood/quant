@@ -22,7 +22,7 @@
 | [TECH · 技术与商业化](directions/technology.md) | WATCH · 5% | 跟踪技术验收与付费方 |
 | [TAIL · 极端收益与组合](directions/tail-returns.md) | WATCH · 5% | 分期归因，预留新样本 |
 
-**最近复核安排**　2026-12-18 · `CSI-REL-20261210`，2027-01-11 · `GROWTH-CAPITAL`，2027-01-11 · `MAZDA-CAE-20261210`，2027-01-11 · `NIST-PQC`，2027-01-14 · `TECH-MIG-20261214`
+**最近复核安排**　2027-01-11 · `GROWTH-CAPITAL`，2027-01-11 · `MAZDA-CAE-20261210`，2027-01-11 · `NIST-PQC`，2027-01-14 · `TECH-MIG-20261214`，2027-01-15 · `TECH-SKY-20261215`
 <!-- /agenda -->
 
 ## 怎样使用

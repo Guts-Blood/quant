@@ -1,0 +1,3954 @@
+{
+  "day": "2026-12-18",
+  "cutoff": "2026-12-18T00:47:28.330918+00:00",
+  "captured_at": "2026-12-18T00:48:42.996238+00:00",
+  "window_start": "2026-12-15T00:47:28.330918+00:00",
+  "coverage": [
+    {
+      "source": "美联储公告",
+      "status": "ok",
+      "latest": "2026-12-17T20:30:00+00:00",
+      "count": 3,
+      "archives": [
+        {
+          "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "sha256": "65376a45d63ab884cc89646d1281e157faa23d059881cbc5f82eb1bb14a51231"
+        }
+      ]
+    },
+    {
+      "source": "NIST 公告",
+      "status": "ok",
+      "latest": "2026-12-17T12:00:00+00:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://www.nist.gov/news-events/news/rss.xml",
+          "sha256": "17ae079e6d07e405a9cba4a5b3832925154a798ccf9ef90dfe7825160f3f87fa"
+        }
+      ]
+    },
+    {
+      "source": "OpenAI 公告",
+      "status": "ok",
+      "latest": "2026-12-17T17:00:00+00:00",
+      "count": 8,
+      "archives": [
+        {
+          "url": "https://openai.com/news/rss.xml",
+          "sha256": "9d8dc641079a666d487af3d4d35b6c16197b7d5347a0f3d2c7b3b76e9c961d7f"
+        }
+      ]
+    },
+    {
+      "source": "美国财政部实际利率",
+      "status": "ok",
+      "latest": "2026-12-17T20:43:12+00:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+          "sha256": "3af08b699e64ce3a8a666974e4ecc1ab25b9d47a960e26ec2b0e9b2b24da3e7b"
+        }
+      ]
+    },
+    {
+      "source": "GLD 行情",
+      "status": "ok",
+      "latest": "2026-12-17T16:15:00-05:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=3mo&interval=1d",
+          "sha256": "c1f6b2134cf822ce7cc4b423757692ebc34195bc206ee35997e2ca9f3ea97dca"
+        }
+      ]
+    },
+    {
+      "source": "中证500与沪深300",
+      "status": "ok",
+      "latest": "2026-12-17T16:00:00+08:00",
+      "count": 1,
+      "archives": [
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000905,day,,,100,qfq",
+          "sha256": "e5de6f6473f764635a5ae5ee954ce825d0e5fd3053bcc60c747ba245466b5bfb"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,100,qfq",
+          "sha256": "099e0f95c9b3feb3e46b6ae9ef8dcbc88dc213fe318210ecfc1b1096d16ab6fa"
+        }
+      ]
+    },
+    {
+      "source": "仓库研究回执",
+      "status": "ok",
+      "latest": "2026-12-13T00:30:55+08:00",
+      "count": 0,
+      "archives": []
+    },
+    {
+      "source": "美联储新闻稿",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T20:30:00+00:00",
+      "archives": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "sha256": "c85e418754a657975398b55d0e6835f84625b7148801bf327fbc46f7bd14f437"
+        }
+      ]
+    },
+    {
+      "source": "美联储 R-1912 提案",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T20:30:00+00:00",
+      "archives": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261217a2.pdf",
+          "sha256": "3068c6269e800e3a5423baf760220baa1829a5a792786a7785944bc8421ddf48"
+        }
+      ]
+    },
+    {
+      "source": "现行 12 CFR 225.14",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:42:59+00:00",
+      "archives": [
+        {
+          "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-225/subpart-B/section-225.14",
+          "sha256": "1b66359c40dd878abe44cbabafdb5fed35105b2cad0eafeebaafab194cbc174c"
+        }
+      ]
+    },
+    {
+      "source": "Barr 理事异议",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T20:30:00+00:00",
+      "archives": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a1.htm",
+          "sha256": "1994f69f1c88cbf9aa93150357fb9e28fe5174fa1975aacfeefa8f8471cc7694"
+        }
+      ]
+    },
+    {
+      "source": "华美银行控股公司三季业绩",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-20T20:04:23+00:00",
+      "archives": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000048/ewbc9918k9302026.htm",
+          "sha256": "69b02e73ba33365361002157d011ed5643c58aa1752b3a79adc5977a4d438fde"
+        }
+      ]
+    },
+    {
+      "source": "BOK Financial 三季业绩",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-19T20:06:52+00:00",
+      "archives": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/875357/000087535726000054/a20260930bokfex99.htm",
+          "sha256": "5c8cca0275d4555c4ffe44bd023dd3d710f7525fdf3767df9b49c2fec8746e39"
+        }
+      ]
+    },
+    {
+      "source": "中证指数 000905",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:47:12+00:00",
+      "archives": [
+        {
+          "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000905&startDate=20261210&endDate=20261217",
+          "sha256": "b97fe6428ada0f7dee9cbc52830a18500c51c032fc4b26e8605493952f04ed65"
+        }
+      ]
+    },
+    {
+      "source": "中证指数 000300",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:47:12+00:00",
+      "archives": [
+        {
+          "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261210&endDate=20261217",
+          "sha256": "8fdb96c9ed822aa7471945b4dcd890b051f5fb5a68bf4fe20ed8c87c4c2be265"
+        }
+      ]
+    },
+    {
+      "source": "原始财报面板",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T09:19:32+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/cash-value/filings.csv",
+          "sha256": "18c4583274a3fabe8187b487a8e613b72debf49d3c04fb900b2252490e0cbf98"
+        }
+      ]
+    },
+    {
+      "source": "原抽样程序",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T09:19:32+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/experiments/cash_flow/filings.py",
+          "sha256": "52388bebc58baa9b701445dc0ab92bc2d96d0d0928f0564b395b2d6c8e305cf9"
+        }
+      ]
+    },
+    {
+      "source": "Qlib 固定版本清单",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:41:09+00:00",
+      "archives": [
+        {
+          "url": "https://huggingface.co/api/datasets/joshuaxql/qlib_data/tree/ee0fa6b2299cb5e927d2df491888c84f6c9c027a",
+          "sha256": "ff661e6779fce6b6bd0c8a3826b545fad5042a5543b9111002376bb3642075d4"
+        }
+      ]
+    },
+    {
+      "source": "申万历史行业档案索引",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:43:18+00:00",
+      "archives": [
+        {
+          "url": "https://huggingface.co/api/datasets/kinokokkaa/ashare-shsz-market-data/tree/b6743cfbd45a92fa17c55e542c9a028688d4ecd1/data/sources",
+          "sha256": "94cc7a08c3eb0f9fa35e61b1a8bba3b28d0505b2cc2e8af25abe6807d45fecb7"
+        }
+      ]
+    },
+    {
+      "source": "中航电测代码变更公告",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-02-15T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202502141643087427_1.pdf",
+          "sha256": "dd68049c48df826848f361fd9e7b23dd20b6805144a2e5bc36e54db638611488"
+        }
+      ]
+    },
+    {
+      "source": "中航成飞 2024 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-03-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648322369_1.pdf",
+          "sha256": "5f2d7ec9fee1d538b9b3f78436f27d268d539a003ae1094f9531331e7bacb920"
+        }
+      ]
+    },
+    {
+      "source": "韶钢松山 2021 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2022-04-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561974670_1.pdf",
+          "sha256": "47cce51dddf335967708fb9d10bf596b1fb4a583d22ed7e9bf8d5af576128af1"
+        }
+      ]
+    },
+    {
+      "source": "洪都航空 2024 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-03-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648733212_1.pdf",
+          "sha256": "b3d2dffa25cabe3a21eda87c03c56730475476a65d57e856147bfb027095ecd1"
+        }
+      ]
+    },
+    {
+      "source": "原研究与补核明细",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-14T09:29:45+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/e5f04f2dfe184248f9a51e2f92bb2e7708ff649f/research/hypotheses/daily/2026-12-14.json",
+          "sha256": "a2f29584790b944d75d72f415ab12f104839669d44909863e7e168c0afed0cf1"
+        }
+      ]
+    },
+    {
+      "source": "半年报来源表",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-16T09:37:00+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/e89c4e1a930653a458e13537a010ae9851df5ed5/research/hypotheses/daily/2026-12-16.json",
+          "sha256": "490d5ae92ceaf1697b016d95958750b172c8a733a94cbd9e6ac287bc1422b993"
+        }
+      ]
+    },
+    {
+      "source": "上期回执",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T09:19:32+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/hypotheses/daily/2026-12-17.json",
+          "sha256": "4fbfadcdaf7d904d48a3d7b91a016f32f0a4bac805a5775570df84616c476536"
+        }
+      ]
+    },
+    {
+      "source": "中公教育半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-08-27T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202608260006752169_1.pdf",
+          "sha256": "a3732199f37487c120c4aba2c36c45428923a37a5697ed0b2f8743e6ecdb3a58"
+        }
+      ]
+    },
+    {
+      "source": "先导智能半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-08-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202608280006758196_1.pdf",
+          "sha256": "e4b679d0036627c4b0b294b596fd0474a55afef1121c9a7ee28b105c1dcd3eb0"
+        }
+      ]
+    },
+    {
+      "source": "贝达药业三季报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-29T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202610281831127673_1.pdf",
+          "sha256": "07a2b38d2201ba1e9c75ea1737c612c760bca56ea5b521e5b254e4d80e93ea5b"
+        }
+      ]
+    },
+    {
+      "source": "三季报索引",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-13T00:30:55+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/q3-index.csv",
+          "sha256": "a355a1b35647c66e2a2fe11bc972636fc3923a45ee0166897ef0a3c5c2541927"
+        }
+      ]
+    },
+    {
+      "source": "候选草案",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-15T09:24:36+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/4b6764a1d28a5ea29d7933a99fcc52d89133329e/research/six-studies/06/candidates.csv",
+          "sha256": "d36ceda3ff1fe5231f0314fe70eb779f8796325c694bea867301bc0fe3443e9b"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2024 半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2024-08-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202408271639494446_1.pdf",
+          "sha256": "52dc3d0f39c309af5c200fe244cb72e6647969739e95dfc72e15b235c9dbfa84"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2025 半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2025-08-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202508271735395324_1.pdf",
+          "sha256": "18f0657516277463cf5e1106522f6f28413ba7ae84a71f157d855cf4865430ac"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2026 半年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-08-26T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202608250006748971_1.pdf",
+          "sha256": "075d8dc946fac204d577a90ecd2de6b0f32a9fa94d5bbe78ae9d2f68da2438f1"
+        }
+      ]
+    },
+    {
+      "source": "分批价量表",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-13T00:30:55+08:00",
+      "archives": [
+        {
+          "url": "https://raw.githubusercontent.com/Guts-Blood/quant/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/meter.csv",
+          "sha256": "8be1a26f869c2da742d880d5856d1a7e345f7bd395d9ab544f0ed59ae93ee001"
+        }
+      ]
+    },
+    {
+      "source": "炬华第一批确认",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-05-08T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202605081822073792_1.pdf",
+          "sha256": "f6563899d75b98c5c1cb052b2cca2d5a58bde045758049636a248d07859e514b"
+        }
+      ]
+    },
+    {
+      "source": "炬华第二批候选",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-10-31T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831234656_1.pdf",
+          "sha256": "9cb12db60f386d92f2c657194ee6e28d11777f3cc3176b18f85c8c63590f725a"
+        }
+      ]
+    },
+    {
+      "source": "炬华第二批确认",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-11-05T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202611041831407922_1.pdf",
+          "sha256": "a0d0c0044977f78768dff61f9b01332715d37d750bd16da61ca16cbca29e0d8c"
+        }
+      ]
+    },
+    {
+      "source": "炬华 2025 年报",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-04-28T23:59:59+08:00",
+      "archives": [
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821628789_1.pdf",
+          "sha256": "6ff08e37bf069f6f3a1c3764b20ee9021d4d9e93ce3808c3e0da23b9173c0e45"
+        }
+      ]
+    },
+    {
+      "source": "OpenAI 客户案例",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-17T00:00:00+00:00",
+      "archives": [
+        {
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "sha256": "5c42f1d0a1b261a8a89f0f7af197af5d9a07f59662f5becf6e2c23897dcf8d4f"
+        }
+      ]
+    },
+    {
+      "source": "PerfectTed 活动申请页",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:41:08+00:00",
+      "archives": [
+        {
+          "url": "https://www.perfectted.com/pages/sample-an-event-with-us",
+          "sha256": "9da638da47922805e5dad1c269546faa179c77e7d723f2767010d165e42ac2d2"
+        }
+      ]
+    },
+    {
+      "source": "客户公开活动表单",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:42:10+00:00",
+      "archives": [
+        {
+          "url": "https://pptqg9fa27k.typeform.com/to/betezi0Q",
+          "sha256": "d407a49869d32c5e080f0d6d0bbf7dc3cb031534656546aa93e9e10aa797c3cc"
+        }
+      ]
+    },
+    {
+      "source": "Zapier 集成目录",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:45:32+00:00",
+      "archives": [
+        {
+          "url": "https://zapier.com/apps/asana/integrations/typeform",
+          "sha256": "4d295ec880113a6ef596b4a5b3d91c8105154893301dcc08eec4b33678a7413f"
+        }
+      ]
+    },
+    {
+      "source": "Asana 官方计费说明",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:40:28+00:00",
+      "archives": [
+        {
+          "url": "https://asana.com/pricing",
+          "sha256": "e88ae2baec3609811495ac3ee2b440e2b70ff32d9e091af40549a8f886a2f5bb"
+        }
+      ]
+    },
+    {
+      "source": "Asana 第三财季业绩附件",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-01T21:07:00+00:00",
+      "archives": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+          "sha256": "7ec5b265f371caaf1cfbaacb9db794cba589996af8213e4cc0f55a5e00a60209"
+        }
+      ]
+    },
+    {
+      "source": "Asana 10-Q",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-01T21:14:43+00:00",
+      "archives": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076478/asan-20261031.htm",
+          "sha256": "4017df0cc3e1baca6c7c5fb19c3a31936caaa5c4fd01c9b9c9e88700832c8640"
+        }
+      ]
+    },
+    {
+      "source": "Asana 8-K",
+      "status": "ok",
+      "count": 1,
+      "latest": "2026-12-18T00:45:01+00:00",
+      "archives": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/asan-20261215.htm",
+          "sha256": "d0540d7b94891ad2304155ac14fb1156b383e87caa657af00d8e2e2808f04683"
+        }
+      ]
+    }
+  ],
+  "new": [
+    {
+      "id": "BANK-REGY-20261218",
+      "route": "宏观事件",
+      "title": "美国银行并购简化程序拟扩围，哪些买家真能用到？",
+      "trigger": "**美联储提出放宽单笔限制，同时保留累计限制。** 美东 12 月 17 日 15:30 发布的 R-1912 仍在征求意见。只看 Regulation Y 第 225.14(c)(6)(i) 的一般路径，收购标的风险加权资产（RWA）上限拟由 75 亿美元升至 250 亿美元。加上申请前 12 个月按指定条款获批的其他合格交易，累计仍不得超过收购方合并 RWA 的 35%。这两项数字都不代表成交价。\n\n**同一笔交易，结果不同。** 固定三季末资产，假定此前合格交易占用为零，且其他条件满足。下表单位为亿美元，拟议上限取 250 与买家 RWA 的 35% 两者中较小值。\n\n| 买家举例 | 合并 RWA | 现行上限 | 拟议上限 | 假设标的 RWA 为 160 |\n|---|---:|---:|---:|---|\n| East West Bancorp（EWBC，初步值） | 612.77 | 75 | 214.47 | 满足两项规模条件 |\n| BOK Financial（BOKF） | 425.43 | 75 | 148.90 | 仍超累计限制 |\n\n**研究推断。** 扩围可能让资本充足且近期较少并购的买家多一种申请途径。即使是 EWBC，若此前合格交易占用超过约 54.47 亿美元，同一笔也过不了规模关。未假定两家公司有交易意愿，资本、管理、市场集中度、异议和监管措施还需逐项核查。普通审批路径另计。Barr 理事反对缺少逐项审查，具体举例针对另一条 Regulation XX。提案第 22 问也明确征询替代门槛，最终金额可能下修。",
+      "claim": "预计到美东 2027 年 9 月 30 日结束，Federal Register 已刊出最终规则，保留上述一般路径，将单笔 RWA 基准上限提至至少 160 亿美元，且 35% 累计比例不变。160 亿是区分表中两家约束的研究情景值。预测对象是规则落地进度与条文。",
+      "control": "对照现行单笔 75 亿美元及累计 35%，只取一般银行收购条款。社区银行特殊口径、非银行收购和其他法规另列。上市银行仅作固定资产规模的敏感性算例。",
+      "measure": "2027 年 3 月 19 日先查 R-1912、RIN 7100-AH40 的公报刊登、意见期及修订，10 月 1 日上海中午核对正式文本。若通过，另跟踪真实申请、此前占用和审批天数，再判断节约的时间能否覆盖整合成本。",
+      "falsifier": "截至上述期限未刊最终规则、已撤回、一般路径被取消、单笔上限低于 160 亿美元或累计比例改变，任一情形均判本次预测失败。公报不可访问且无可核对的正式文本时记待数据。",
+      "review_on": "2027-03-19",
+      "refs": [
+        "news-8180dba282188de8",
+        "news-d32cf85db2b0145d",
+        "news-a6ecff3a6ea5fbb1",
+        "news-a4ae4f503e01bce6",
+        "news-f1e2e3d84b1805b7",
+        "news-f8f7ea81059394f6"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "CF-AFTERCAPEX-20261214",
+      "status": "削弱",
+      "review_on": "2027-09-01",
+      "finding": "**CF-001 的 159 个缺行已经可以分类。** 重放 2021–2026 年六个 5 月末的抽样，逐年 120 家与原面板完全一致。把原 173 个未配对公司年按原因拆开，上年与次年均用首发合并经营净现金流 > 合并净利润 > 0 判达标。\n\n| 原始缺口 | 公司年 | 上年达标者次年达标 | 上年其余者次年达标 | 比例差 |\n|---|---:|---:|---:|---:|\n| 次年抽样日不在中证500 | 113 | 35/57 | 19/56 | +27.47 个百分点 |\n| 仍在池内，行业配额未抽中 | 46 | 17/24 | 7/22 | +39.02 个百分点 |\n| 原解析失败，已取回 | 12 | 7/9 | 0/3 | 样本很小 |\n| 单体不可比 | 2 | 缺 2 | 无 | 不计算 |\n\n固定 555 个起点，配对从 382 到 418，再到 553，本轮仍为 **553/555**。缺原件 0。重核韶钢松山 2021 与洪都航空 2024 仍留缺。历史总差为 235/326 减 85/227，即 +34.64 个百分点。指数外组差距较小，但两类缺行方向都为正。样本重复、行业及退出原因仍可能影响差异。\n\n**更正潜在错分。** 中航电测 300114 于 2025 年 2 月 17 日变为中航成飞 302132。用新代码重放 5 月抽样，行业内排第 10、仅 7 席，归入未抽中。2024 年报原件复核净利润 +1.13 亿、经营净现金流 −1.57 亿元，次年未达标。此次用 Qlib/Tushare 月末区间、冻结的申万行业档案和原抽样算法交叉重建。入样代码全部一致，不能保证未入样的每一只都和原逐日修正版一致。[173 项分类、来源及代码序号](2026-12-18.json)见本条 audit。\n\n**反例来自存货。** 2026 半年报中，中公教育存货变动栏留白。先在共同有数的 76 家内比较，保持实际分组，依次从扣购建支出后的余额减去附注列示的带符号影响。连续组在 2024、2025 年均达标，转入组仅 2025 年达标。\n\n| 正余额公司 | 连续组 | 转入组 | 比例差 |\n|---|---:|---:|---:|\n| 实际 | 32/55 | 14/21 | −8.48 个百分点 |\n| 去掉经营性应收、应付变动 | 43/55 | 14/21 | +11.52 个百分点 |\n| 再去掉存货变动 | 48/55 | 19/21 | **−3.20 个百分点** |\n\n上期 77 家去掉两项为 +11.90 个百分点。加回留白公司并按两端分配，三项情景差仍在 −4.76 到 −2.98 个百分点之间。先导智能实际 +39.05 亿，去掉两项为 −7.55 亿，再去掉存货增加的现金影响变为 +12.91 亿元。预收和备货可能同属一个订单周期，孤立扣除一项容易误判。情景值仅用于历史归因，原卡仍取全部 77 家的实际余额。\n\n**FCST-001。** 114 家数字清单、半年报和三季报已按代码及原件指纹核齐。半年报存货栏 113 份有数、1 份空白。2024 年可比年报也为 113 份，缺的是另一家公司悍高集团。三季报文本初筛中，贝达药业第 7 页的“年度业绩预告”命中来自半年度标题。未完成逐项人工核数、B 组附注范围和外部泄漏检查。12 月 31 日上海 16 时前复查。114 家仍是草案，分组与合并 Brier 0.2185、0.2437 仅属历史回放，尚无独立 AI 成绩。",
+      "next": "按 2027 半年报首发合并表复核 56 对 21 家。实际正余额比例差小于等于零则失败，缺报按原边界判断",
+      "refs": [
+        "news-67d240249d81997a",
+        "news-9734f70b7f0add9f",
+        "news-861f38f20eac6f11",
+        "news-3269b14f0bc4d1a4",
+        "news-b1d43579227c0c6d",
+        "news-71b7029500bd2742",
+        "news-ef1e918c21f093f3",
+        "news-59c24a47a525bb6e",
+        "news-883a997330e34603",
+        "news-8facdea96897c871",
+        "news-254fe72751b67c19",
+        "news-f9f16715c9fe8d89",
+        "news-4d924e06ca08a581",
+        "news-692cc69c23b8dcc3",
+        "news-5e3616c4926b2b80",
+        "news-7be6526890edbc0d"
+      ],
+      "audit": {
+        "years": [
+          [
+            "2021-05-31",
+            500,
+            471,
+            120,
+            0,
+            "2021-04-30",
+            "0a169088d0d89f9db54b467cc2b50b318c74d376a1f8f286bfcc40167cb66cea"
+          ],
+          [
+            "2022-05-31",
+            500,
+            460,
+            120,
+            0,
+            "2022-04-29",
+            "01089a1607b243d875b48d67721b6455993a8fffb2f8bbed245c6afffecce104"
+          ],
+          [
+            "2023-05-31",
+            500,
+            456,
+            120,
+            0,
+            "2023-04-28",
+            "5eaaf5c34a96f40defd6865dc9111a1fc132d3c42c98b092bcad3370d9e72035"
+          ],
+          [
+            "2024-05-31",
+            500,
+            458,
+            120,
+            0,
+            "2024-04-30",
+            "9db6e5dac69a6286f01301eda0beb16d8b0266592f9fffd09ee9d0f7e9985d7e"
+          ],
+          [
+            "2025-05-30",
+            500,
+            459,
+            120,
+            0,
+            "2025-04-30",
+            "e63e43767d501149b9a69356a287034ca9a9243fa4a38e53c524c4fa6ea58a2f"
+          ],
+          [
+            "2026-05-29",
+            500,
+            463,
+            120,
+            0,
+            "2026-04-30",
+            "df06977bab2e4fd0e602a8cec34e18b1ccf443c130dc68964eba9daa7edcfa85"
+          ]
+        ],
+        "missing": [
+          [
+            "000078",
+            2021,
+            "000078",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "000543",
+            2021,
+            "000543",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000717",
+            2021,
+            "000717",
+            "standalone",
+            1,
+            null,
+            "S23",
+            1,
+            6
+          ],
+          [
+            "001914",
+            2021,
+            "001914",
+            "recovered",
+            1,
+            1,
+            "S43",
+            3,
+            6
+          ],
+          [
+            "002081",
+            2021,
+            "002081",
+            "not_drawn",
+            0,
+            0,
+            "S62",
+            3,
+            2
+          ],
+          [
+            "002203",
+            2021,
+            "002203",
+            "not_drawn",
+            1,
+            0,
+            "S24",
+            6,
+            5
+          ],
+          [
+            "002217",
+            2021,
+            "002217",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002416",
+            2021,
+            "002416",
+            "recovered",
+            1,
+            0,
+            "S45",
+            2,
+            3
+          ],
+          [
+            "002568",
+            2021,
+            "002568",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002635",
+            2021,
+            "002635",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002640",
+            2021,
+            "002640",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002709",
+            2021,
+            "002709",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002957",
+            2021,
+            "002957",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300010",
+            2021,
+            "300010",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300024",
+            2021,
+            "300024",
+            "not_drawn",
+            0,
+            0,
+            "S64",
+            5,
+            4
+          ],
+          [
+            "300133",
+            2021,
+            "300133",
+            "not_drawn",
+            1,
+            1,
+            "S72",
+            6,
+            5
+          ],
+          [
+            "300134",
+            2021,
+            "300134",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300207",
+            2021,
+            "300207",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300459",
+            2021,
+            "300459",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300496",
+            2021,
+            "300496",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300595",
+            2021,
+            "300595",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600039",
+            2021,
+            "600039",
+            "recovered",
+            1,
+            0,
+            "S62",
+            1,
+            2
+          ],
+          [
+            "600094",
+            2021,
+            "600094",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600315",
+            2021,
+            "600315",
+            "recovered",
+            1,
+            1,
+            "S77",
+            1,
+            2
+          ],
+          [
+            "600426",
+            2021,
+            "600426",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600580",
+            2021,
+            "600580",
+            "not_drawn",
+            1,
+            1,
+            "S63",
+            7,
+            6
+          ],
+          [
+            "600633",
+            2021,
+            "600633",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600664",
+            2021,
+            "600664",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600675",
+            2021,
+            "600675",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600881",
+            2021,
+            "600881",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "601127",
+            2021,
+            "601127",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "601179",
+            2021,
+            "601179",
+            "not_drawn",
+            0,
+            1,
+            "S63",
+            9,
+            6
+          ],
+          [
+            "603605",
+            2021,
+            "603605",
+            "not_drawn",
+            0,
+            1,
+            "S77",
+            3,
+            2
+          ],
+          [
+            "603806",
+            2021,
+            "603806",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "603883",
+            2021,
+            "603883",
+            "recovered",
+            1,
+            1,
+            "S37",
+            8,
+            11
+          ],
+          [
+            "000027",
+            2022,
+            "000027",
+            "recovered",
+            1,
+            1,
+            "S41",
+            4,
+            5
+          ],
+          [
+            "000877",
+            2022,
+            "000877",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "000983",
+            2022,
+            "000983",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "001965",
+            2022,
+            "001965",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002085",
+            2022,
+            "002085",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002266",
+            2022,
+            "002266",
+            "not_drawn",
+            0,
+            0,
+            "S76",
+            3,
+            2
+          ],
+          [
+            "002302",
+            2022,
+            "002302",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002382",
+            2022,
+            "002382",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002387",
+            2022,
+            "002387",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002409",
+            2022,
+            "002409",
+            "not_drawn",
+            0,
+            1,
+            "S27",
+            9,
+            8
+          ],
+          [
+            "002440",
+            2022,
+            "002440",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300070",
+            2022,
+            "300070",
+            "not_drawn",
+            0,
+            0,
+            "S76",
+            4,
+            2
+          ],
+          [
+            "300251",
+            2022,
+            "300251",
+            "not_drawn",
+            0,
+            0,
+            "S72",
+            5,
+            4
+          ],
+          [
+            "600037",
+            2022,
+            "600037",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600158",
+            2022,
+            "600158",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600446",
+            2022,
+            "600446",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600466",
+            2022,
+            "600466",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600572",
+            2022,
+            "600572",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600649",
+            2022,
+            "600649",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600657",
+            2022,
+            "600657",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600717",
+            2022,
+            "600717",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600729",
+            2022,
+            "600729",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600776",
+            2022,
+            "600776",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600803",
+            2022,
+            "600803",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600811",
+            2022,
+            "600811",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600884",
+            2022,
+            "600884",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600959",
+            2022,
+            "600959",
+            "recovered",
+            1,
+            1,
+            "S72",
+            2,
+            4
+          ],
+          [
+            "601689",
+            2022,
+            "601689",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "601991",
+            2022,
+            "601991",
+            "recovered",
+            0,
+            0,
+            "S41",
+            3,
+            5
+          ],
+          [
+            "603589",
+            2022,
+            "603589",
+            "not_drawn",
+            0,
+            0,
+            "S34",
+            6,
+            4
+          ],
+          [
+            "603638",
+            2022,
+            "603638",
+            "not_drawn",
+            0,
+            0,
+            "S64",
+            6,
+            5
+          ],
+          [
+            "603719",
+            2022,
+            "603719",
+            "not_drawn",
+            1,
+            0,
+            "S34",
+            5,
+            4
+          ],
+          [
+            "603885",
+            2022,
+            "603885",
+            "recovered",
+            0,
+            0,
+            "S42",
+            4,
+            6
+          ],
+          [
+            "688005",
+            2022,
+            "688005",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000062",
+            2023,
+            "000062",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000401",
+            2023,
+            "000401",
+            "not_drawn",
+            1,
+            0,
+            "S61",
+            3,
+            2
+          ],
+          [
+            "000656",
+            2023,
+            "000656",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000807",
+            2023,
+            "000807",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002081",
+            2023,
+            "002081",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002221",
+            2023,
+            "002221",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002396",
+            2023,
+            "002396",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002407",
+            2023,
+            "002407",
+            "not_drawn",
+            0,
+            0,
+            "S22",
+            8,
+            7
+          ],
+          [
+            "002511",
+            2023,
+            "002511",
+            "not_drawn",
+            1,
+            1,
+            "S77",
+            2,
+            1
+          ],
+          [
+            "002603",
+            2023,
+            "002603",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002705",
+            2023,
+            "002705",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300026",
+            2023,
+            "300026",
+            "not_drawn",
+            1,
+            1,
+            "S37",
+            14,
+            13
+          ],
+          [
+            "300308",
+            2023,
+            "300308",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300383",
+            2023,
+            "300383",
+            "not_drawn",
+            0,
+            1,
+            "S73",
+            3,
+            2
+          ],
+          [
+            "300618",
+            2023,
+            "300618",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600079",
+            2023,
+            "600079",
+            "not_drawn",
+            0,
+            0,
+            "S37",
+            16,
+            13
+          ],
+          [
+            "600195",
+            2023,
+            "600195",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600329",
+            2023,
+            "600329",
+            "not_drawn",
+            0,
+            0,
+            "S37",
+            17,
+            13
+          ],
+          [
+            "600372",
+            2023,
+            "600372",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600507",
+            2023,
+            "600507",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600567",
+            2023,
+            "600567",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600597",
+            2023,
+            "600597",
+            "not_drawn",
+            1,
+            1,
+            "S34",
+            4,
+            3
+          ],
+          [
+            "600623",
+            2023,
+            "600623",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600637",
+            2023,
+            "600637",
+            "not_drawn",
+            1,
+            1,
+            "S72",
+            7,
+            4
+          ],
+          [
+            "600782",
+            2023,
+            "600782",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600787",
+            2023,
+            "600787",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600998",
+            2023,
+            "600998",
+            "not_drawn",
+            1,
+            1,
+            "S37",
+            15,
+            13
+          ],
+          [
+            "601098",
+            2023,
+            "601098",
+            "not_drawn",
+            1,
+            0,
+            "S72",
+            5,
+            4
+          ],
+          [
+            "601156",
+            2023,
+            "601156",
+            "not_drawn",
+            1,
+            1,
+            "S42",
+            6,
+            5
+          ],
+          [
+            "601333",
+            2023,
+            "601333",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "601718",
+            2023,
+            "601718",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "601778",
+            2023,
+            "601778",
+            "not_drawn",
+            1,
+            0,
+            "S41",
+            6,
+            5
+          ],
+          [
+            "603786",
+            2023,
+            "603786",
+            "not_drawn",
+            0,
+            0,
+            "S28",
+            6,
+            4
+          ],
+          [
+            "688567",
+            2023,
+            "688567",
+            "recovered",
+            0,
+            0,
+            "S63",
+            2,
+            11
+          ],
+          [
+            "688777",
+            2023,
+            "688777",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "688819",
+            2023,
+            "688819",
+            "not_drawn",
+            0,
+            1,
+            "S63",
+            12,
+            11
+          ],
+          [
+            "689009",
+            2023,
+            "689009",
+            "not_drawn",
+            1,
+            1,
+            "S28",
+            5,
+            4
+          ],
+          [
+            "000089",
+            2024,
+            "000089",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "000539",
+            2024,
+            "000539",
+            "recovered",
+            1,
+            1,
+            "S41",
+            1,
+            5
+          ],
+          [
+            "000547",
+            2024,
+            "000547",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000709",
+            2024,
+            "000709",
+            "not_drawn",
+            1,
+            1,
+            "S23",
+            5,
+            4
+          ],
+          [
+            "000930",
+            2024,
+            "000930",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "000933",
+            2024,
+            "000933",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "001914",
+            2024,
+            "001914",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002326",
+            2024,
+            "002326",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002368",
+            2024,
+            "002368",
+            "not_drawn",
+            0,
+            0,
+            "S71",
+            7,
+            6
+          ],
+          [
+            "002506",
+            2024,
+            "002506",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002600",
+            2024,
+            "002600",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300088",
+            2024,
+            "300088",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300114",
+            2024,
+            "302132",
+            "not_drawn",
+            1,
+            0,
+            "S65",
+            10,
+            7
+          ],
+          [
+            "300118",
+            2024,
+            "300118",
+            "not_drawn",
+            0,
+            0,
+            "S63",
+            11,
+            10
+          ],
+          [
+            "300394",
+            2024,
+            "300394",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300502",
+            2024,
+            "300502",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "301029",
+            2024,
+            "301029",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600160",
+            2024,
+            "600160",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600161",
+            2024,
+            "600161",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600167",
+            2024,
+            "600167",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600315",
+            2024,
+            "600315",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600316",
+            2024,
+            "600316",
+            "standalone",
+            1,
+            null,
+            "S65",
+            3,
+            7
+          ],
+          [
+            "600598",
+            2024,
+            "600598",
+            "not_drawn",
+            1,
+            1,
+            "S11",
+            3,
+            2
+          ],
+          [
+            "600820",
+            2024,
+            "600820",
+            "not_drawn",
+            1,
+            1,
+            "S62",
+            4,
+            2
+          ],
+          [
+            "600884",
+            2024,
+            "600884",
+            "not_drawn",
+            0,
+            0,
+            "S63",
+            13,
+            10
+          ],
+          [
+            "600985",
+            2024,
+            "600985",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600988",
+            2024,
+            "600988",
+            "not_drawn",
+            1,
+            1,
+            "S24",
+            6,
+            5
+          ],
+          [
+            "601828",
+            2024,
+            "601828",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "603305",
+            2024,
+            "603305",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "603355",
+            2024,
+            "603355",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "603517",
+            2024,
+            "603517",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "603568",
+            2024,
+            "603568",
+            "not_drawn",
+            1,
+            0,
+            "S76",
+            3,
+            2
+          ],
+          [
+            "603658",
+            2024,
+            "603658",
+            "recovered",
+            1,
+            1,
+            "S37",
+            7,
+            14
+          ],
+          [
+            "688006",
+            2024,
+            "688006",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "688169",
+            2024,
+            "688169",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "000636",
+            2025,
+            "000636",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "000831",
+            2025,
+            "000831",
+            "not_drawn",
+            0,
+            1,
+            "S24",
+            6,
+            5
+          ],
+          [
+            "002120",
+            2025,
+            "002120",
+            "not_drawn",
+            1,
+            1,
+            "S42",
+            5,
+            4
+          ],
+          [
+            "002202",
+            2025,
+            "002202",
+            "not_drawn",
+            1,
+            1,
+            "S63",
+            11,
+            9
+          ],
+          [
+            "002373",
+            2025,
+            "002373",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002407",
+            2025,
+            "002407",
+            "outside",
+            0,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002408",
+            2025,
+            "002408",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002507",
+            2025,
+            "002507",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002572",
+            2025,
+            "002572",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "002690",
+            2025,
+            "002690",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "002850",
+            2025,
+            "002850",
+            "not_drawn",
+            1,
+            1,
+            "S63",
+            10,
+            9
+          ],
+          [
+            "002867",
+            2025,
+            "002867",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300024",
+            2025,
+            "300024",
+            "not_drawn",
+            0,
+            0,
+            "S64",
+            8,
+            7
+          ],
+          [
+            "300212",
+            2025,
+            "300212",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "300595",
+            2025,
+            "300595",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "300803",
+            2025,
+            "300803",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600126",
+            2025,
+            "600126",
+            "not_drawn",
+            0,
+            1,
+            "S23",
+            4,
+            3
+          ],
+          [
+            "600325",
+            2025,
+            "600325",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600418",
+            2025,
+            "600418",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "600578",
+            2025,
+            "600578",
+            "not_drawn",
+            1,
+            1,
+            "S41",
+            7,
+            5
+          ],
+          [
+            "600839",
+            2025,
+            "600839",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "600895",
+            2025,
+            "600895",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "601158",
+            2025,
+            "601158",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "601636",
+            2025,
+            "601636",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "601933",
+            2025,
+            "601933",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "603712",
+            2025,
+            "603712",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "603826",
+            2025,
+            "603826",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "603883",
+            2025,
+            "603883",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "688005",
+            2025,
+            "688005",
+            "outside",
+            1,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "688249",
+            2025,
+            "688249",
+            "outside",
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            "688331",
+            2025,
+            "688331",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          [
+            "688567",
+            2025,
+            "688567",
+            "outside",
+            0,
+            0,
+            null,
+            null,
+            null
+          ]
+        ],
+        "universe": {
+          "url": "https://huggingface.co/datasets/joshuaxql/qlib_data/resolve/ee0fa6b2299cb5e927d2df491888c84f6c9c027a/cn_data.zip",
+          "zip_sha256": "50d6fbb35634eb858f0e665e4811cbcbdcaccfba1d1e0084e8b7227deae17757",
+          "member": "cn_data/instruments/csi500.txt",
+          "member_sha256": "671c51798c977359d0d529b2dc718a25294965b3e077ba4da83b831b2d148627",
+          "industry_url": "https://huggingface.co/datasets/kinokokkaa/ashare-shsz-market-data/resolve/b6743cfbd45a92fa17c55e542c9a028688d4ecd1/data/sources/shenwan_industry.zip",
+          "industry_sha256": "6ffbbb601c3be02fe5e069b4e98dba73196cd2ca6762d71068e3719765c2e8d8",
+          "source_panel": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/cash-value/filings.csv",
+          "method": "ZIP 整包指纹来自仓库清单，仅按字节段取目录与指定文件，核 CRC 与所取文件 SHA-256。区间首尾包含，取原面板每年 5 月末日，2025-02-17 前将 302132 对应到 300114。沿用原脚本最近严格早于入样日的行业截面、排除金融和缺行业、行业配额与代码哈希。次年优先按变更后的证券代码查池。未复原全时期逐日变动。",
+          "followups": [
+            "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/rounds/2026-12-13/followup.csv",
+            "https://raw.githubusercontent.com/Guts-Blood/quant/e5f04f2dfe184248f9a51e2f92bb2e7708ff649f/research/hypotheses/daily/2026-12-14.json"
+          ]
+        },
+        "years_columns": [
+          "抽样日",
+          "成分数",
+          "行业筛选后",
+          "与原面板重合",
+          "额外入样",
+          "行业截面",
+          "成分代码排序后每行一项含末行换行的 SHA-256"
+        ],
+        "missing_columns": [
+          "起点代码",
+          "待核财年",
+          "次年证券代码",
+          "状态",
+          "上年达标",
+          "次年达标",
+          "次年行业",
+          "行业内哈希序号",
+          "行业席位"
+        ],
+        "status": {
+          "not_drawn": "在次年池内未抽中",
+          "outside": "次年抽样日不在成分名单",
+          "recovered": "原解析失败已补",
+          "standalone": "单体不可比"
+        },
+        "inventory": {
+          "source": "https://raw.githubusercontent.com/Guts-Blood/quant/e89c4e1a930653a458e13537a010ae9851df5ed5/research/hypotheses/daily/2026-12-16.json",
+          "signed_amounts": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/hypotheses/daily/2026-12-17.json",
+          "columns": [
+            "存货减少行 PDF 页码",
+            "存货减少本期金额_元",
+            "原余额减应收、应付、存货三项带符号影响_元"
+          ],
+          "method": "逐股按原回执 SHA-256 检查半年报、三季报。附注存货的减少取本期列，用两种 PDF 文本顺序复核，601991 千元乘千，空白保留 null。分组取 12 月 17 日首项复核 groups。",
+          "data": {
+            "000021": [
+              118,
+              "-1093507872.90",
+              "858755277.79"
+            ],
+            "000027": [
+              200,
+              "-555575727.26",
+              "2038618853.26"
+            ],
+            "000032": [
+              191,
+              "-363758428.93",
+              "269399855.63"
+            ],
+            "000062": [
+              150,
+              "-365646472.93",
+              "780016748.10"
+            ],
+            "000400": [
+              132,
+              "-866436384.41",
+              "631439433.76"
+            ],
+            "000426": [
+              141,
+              "108788993.05",
+              "1971671120.68"
+            ],
+            "000519": [
+              130,
+              "-1326847287.87",
+              "-13378881.67"
+            ],
+            "000629": [
+              122,
+              "-125996473.75",
+              "494627874.84"
+            ],
+            "000703": [
+              216,
+              "-10396797646.20",
+              "7443127948.56"
+            ],
+            "000738": [
+              136,
+              "70709777.93",
+              "325633988.87"
+            ],
+            "000785": [
+              138,
+              "-98965257.33",
+              "993870069.50"
+            ],
+            "000825": [
+              138,
+              "-1395546590.14",
+              "1166330354.06"
+            ],
+            "000878": [
+              133,
+              "-3350481263.28",
+              "4129709505.68"
+            ],
+            "000921": [
+              138,
+              "-364790107.92",
+              "1885226960.93"
+            ],
+            "000937": [
+              105,
+              "-245399827.91",
+              "895927420.61"
+            ],
+            "000958": [
+              126,
+              "480377632.28",
+              "-3331590705.06"
+            ],
+            "001221": [
+              134,
+              "-48930816.74",
+              "-101766337.19"
+            ],
+            "001696": [
+              129,
+              "-170690003.30",
+              "378501759.04"
+            ],
+            "002056": [
+              121,
+              "-607120311.52",
+              "978423148.05"
+            ],
+            "002080": [
+              121,
+              "-800021715.34",
+              "1252406391.37"
+            ],
+            "002085": [
+              135,
+              "-61588641.33",
+              "732716846.60"
+            ],
+            "002152": [
+              133,
+              "-23980921.79",
+              "521994324.24"
+            ],
+            "002203": [
+              157,
+              "-3658759860.23",
+              "725069642.84"
+            ],
+            "002318": [
+              112,
+              "-400850863.52",
+              "40126156.64"
+            ],
+            "002385": [
+              236,
+              "-212807218.38",
+              "24504173.96"
+            ],
+            "002409": [
+              118,
+              "-10305277.74",
+              "779069741.24"
+            ],
+            "002410": [
+              134,
+              "-18798151.27",
+              "420424269.67"
+            ],
+            "002430": [
+              177,
+              "-11148835.16",
+              "847577329.11"
+            ],
+            "002432": [
+              137,
+              "-16937896.05",
+              "-80603866.99"
+            ],
+            "002472": [
+              111,
+              "-188477376.06",
+              "409371138.19"
+            ],
+            "002517": [
+              136,
+              "-13950522.10",
+              "1505869873.62"
+            ],
+            "002568": [
+              124,
+              "-181000075.83",
+              "409844651.85"
+            ],
+            "002583": [
+              166,
+              "-135523809.45",
+              "102521288.41"
+            ],
+            "002603": [
+              152,
+              "-126543241.87",
+              "1040998832.08"
+            ],
+            "002607": [
+              150,
+              null,
+              null
+            ],
+            "002624": [
+              113,
+              "-26386195.51",
+              "-67963347.05"
+            ],
+            "002837": [
+              123,
+              "-572884013.23",
+              "26417129.60"
+            ],
+            "300140": [
+              154,
+              "-10349757.28",
+              "1239018446.40"
+            ],
+            "300144": [
+              113,
+              "-281135.71",
+              "386666488.37"
+            ],
+            "300207": [
+              155,
+              "-5966937096.20",
+              "-2248426370.63"
+            ],
+            "300346": [
+              144,
+              "34659356.49",
+              "375318899.32"
+            ],
+            "300383": [
+              136,
+              "-2629957.23",
+              "47898254.57"
+            ],
+            "300450": [
+              128,
+              "-2046466137.92",
+              "1291188646.02"
+            ],
+            "300496": [
+              149,
+              "-540890701.01",
+              "102179255.80"
+            ],
+            "300529": [
+              142,
+              "8720250.89",
+              "391802838.70"
+            ],
+            "300558": [
+              142,
+              "16846502.70",
+              "222325909.78"
+            ],
+            "300601": [
+              123,
+              "-41898625.88",
+              "180872218.42"
+            ],
+            "300604": [
+              147,
+              "-1347035827.64",
+              "904369829.74"
+            ],
+            "300718": [
+              116,
+              "-28326930.38",
+              "124842311.98"
+            ],
+            "300735": [
+              128,
+              "10514844.90",
+              "1142557068.16"
+            ],
+            "300763": [
+              147,
+              "-779776320.13",
+              "972132099.97"
+            ],
+            "300957": [
+              126,
+              "-154587655.66",
+              "385115309.50"
+            ],
+            "301358": [
+              133,
+              "-3548207266.90",
+              "4275769322.13"
+            ],
+            "301498": [
+              114,
+              "8068657.40",
+              "-138754477.24"
+            ],
+            "301536": [
+              105,
+              "-1110426081.97",
+              "811744588.63"
+            ],
+            "600004": [
+              120,
+              "2571757.65",
+              "648398676.17"
+            ],
+            "600021": [
+              169,
+              "-202158133.77",
+              "-1558171617.33"
+            ],
+            "600038": [
+              102,
+              "-1384141431.41",
+              "276353367.95"
+            ],
+            "600060": [
+              139,
+              "-3003495527.24",
+              "1550525163.49"
+            ],
+            "600131": [
+              148,
+              "-296168186.95",
+              "331703140.02"
+            ],
+            "600141": [
+              138,
+              "-469040872.38",
+              "1106755395.67"
+            ],
+            "600143": [
+              166,
+              "-544015641.24",
+              "1704701986.66"
+            ],
+            "600166": [
+              154,
+              "-512773040.42",
+              "1355496464.14"
+            ],
+            "600177": [
+              157,
+              "1081504188.89",
+              "945849967.10"
+            ],
+            "600208": [
+              116,
+              "-48942319.67",
+              "-374576073.35"
+            ],
+            "600298": [
+              138,
+              "-5639534.01",
+              "856851105.50"
+            ],
+            "600378": [
+              194,
+              "-646940526.34",
+              "1450229246.94"
+            ],
+            "600497": [
+              153,
+              "-381194798.39",
+              "1725214861.87"
+            ],
+            "600521": [
+              154,
+              "98743736.31",
+              "612694033.10"
+            ],
+            "600528": [
+              165,
+              "-229756958.27",
+              "453904762.28"
+            ],
+            "600535": [
+              127,
+              "-39756482.71",
+              "982925376.87"
+            ],
+            "600546": [
+              133,
+              "67159762.73",
+              "1823967798.34"
+            ],
+            "600602": [
+              116,
+              "418415134.11",
+              "147235869.92"
+            ],
+            "600655": [
+              168,
+              "-521419045.70",
+              "1084040900.57"
+            ],
+            "600673": [
+              164,
+              "-116149586.22",
+              "-6322274262.84"
+            ],
+            "600704": [
+              207,
+              "-19151188698.76",
+              "4791944236.19"
+            ],
+            "600765": [
+              155,
+              "114697804.75",
+              "769201216.95"
+            ],
+            "600959": [
+              173,
+              "-84481974.66",
+              "227159686.21"
+            ],
+            "600967": [
+              110,
+              "1431308993.7",
+              "215109059.98"
+            ],
+            "600968": [
+              155,
+              "-471707220.16",
+              "2100250011.15"
+            ],
+            "600977": [
+              163,
+              "-55509718.04",
+              "-54171335.37"
+            ],
+            "601001": [
+              103,
+              "-26300490.76",
+              "1201719114.40"
+            ],
+            "601155": [
+              141,
+              "5898834420",
+              "1873353924"
+            ],
+            "601216": [
+              163,
+              "-340426760.62",
+              "2075291894.94"
+            ],
+            "601333": [
+              89,
+              "-31044520",
+              "1475574919"
+            ],
+            "601611": [
+              199,
+              "-3270907206.98",
+              "3849646878.26"
+            ],
+            "601991": [
+              143,
+              "82699000",
+              "4579733000"
+            ],
+            "603160": [
+              146,
+              "42200137.16",
+              "363791097.42"
+            ],
+            "603228": [
+              148,
+              "-1048927343.80",
+              "-1910305348.00"
+            ],
+            "603298": [
+              144,
+              "-708102775.99",
+              "1214538389.17"
+            ],
+            "603565": [
+              136,
+              "992652.62",
+              "641605897.70"
+            ],
+            "603568": [
+              173,
+              "-301992461.35",
+              "812005846.44"
+            ],
+            "603589": [
+              155,
+              "-250800671.37",
+              "448368073.46"
+            ],
+            "603596": [
+              202,
+              "-214103934.33",
+              "474666802.41"
+            ],
+            "603605": [
+              164,
+              "-10612025.26",
+              "678487802.30"
+            ],
+            "603650": [
+              142,
+              "2753893.85",
+              "98275554.05"
+            ],
+            "603658": [
+              177,
+              "-297211057.82",
+              "505551452.60"
+            ],
+            "603659": [
+              133,
+              "-946918582.97",
+              "-387987849.22"
+            ],
+            "603699": [
+              165,
+              "-178571753.47",
+              "856846510.08"
+            ],
+            "603737": [
+              121,
+              "-142625377.61",
+              "446605345.46"
+            ],
+            "603786": [
+              152,
+              "-269246289.61",
+              "181313813.46"
+            ],
+            "603806": [
+              148,
+              "-89362570.72",
+              "771040343.74"
+            ],
+            "603899": [
+              140,
+              "-107504707.06",
+              "800779740.25"
+            ],
+            "688220": [
+              188,
+              "-470674114.66",
+              "126239609.65"
+            ],
+            "688278": [
+              186,
+              "-30672889.51",
+              "435605866.82"
+            ],
+            "688281": [
+              169,
+              "-68115504.75",
+              "109003233.68"
+            ],
+            "688301": [
+              184,
+              "-78555467.51",
+              "75319546.38"
+            ],
+            "688361": [
+              193,
+              "-746408526.18",
+              "-331699092.70"
+            ],
+            "688387": [
+              156,
+              "-112708749.75",
+              "-70080700.18"
+            ],
+            "688525": [
+              232,
+              "-10313927874.28",
+              "6516872332.72"
+            ],
+            "688702": [
+              143,
+              "-175200151.29",
+              "-109212433.26"
+            ],
+            "688772": [
+              180,
+              "-598899751.55",
+              "-1161200288.70"
+            ],
+            "688777": [
+              175,
+              "-267350588.70",
+              "202294877.58"
+            ],
+            "689009": [
+              127,
+              "677178056.60",
+              "1179781109.04"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "SC-JUHUA-GP-20261214",
+      "status": "待证",
+      "review_on": "2027-05-06",
+      "finding": "**明年预计能确认的合同收入增加了，总额却下降了。** 这次复查炬华三期半年报合并附注，按同一时点看已签但尚未全部履约的合同。下表是当时的公司预计，单位为亿元。\n\n| 截至 6 月末 | 未履约总额 | 其中预计次年确认 | 次年占比 |\n|---|---:|---:|---:|\n| 2024 | 13.71 | 8.22 | 60% |\n| 2025 | 13.12 | 2.62 | 20% |\n| 2026 | 11.46 | 6.87 | 60% |\n\n相较上年，预计次年确认额升 162.05%，未履约总额却降 12.65%。按 2025 年的 20% 分配，2026 年中对应金额只有 2.29 亿元。更强反例是 2024 年中的次年金额还高于本期，次年上半年计量毛利额却从 4.22 亿降至 3.12 亿元。公司整体、次年全年和具体分部的上半年不可直接换算。此表也早于秋季招标。\n\n**国网分批复算。** 按公告分项金额除以数量，A、B 只取智能电表，固定上年同批数量加权。总额另含其他产品。\n\n| 2026 年批次 | 确认总额（万元） | A 级万元 / 元每只 | B 级万元 / 元每只 | 固定组合单价同比 |\n|---|---:|---:|---:|---:|\n| 一 | 19,213.39 | 9,787.38 / 157.86 | 4,200.18 / 420.02 | +4.90% |\n| 二 | 21,384.30 | 11,075.18 / 170.26 | 4,373.92 / 397.63 | +22.82% |\n\n第二批常规设备只计一次。公司称 10 月 29 日获推荐，10 月 31 日披露，11 月 5 日确认。另编号融合终端 2,240.90 万元剔除。检索招标编号 0711-260TL11522018 并重试[国网公示](https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610290786249220_2018060501171107)仍仅获门户，无法独立确认买方发布时间。公司公告未补齐分批验收和同规格单件成本。2025 年材料占比 89.43% 是全表口径，内销确认还需交付、验收及收款条件等。",
+      "next": "先看年报履约、验收和成本，2027 年 9 月 1 日按半年报智慧计量与采集系统收入减成本，毛利额不超过 256,745,989.24 元则失败，口径无法还原则待数据",
+      "refs": [
+        "news-15fa4ce8703bef39",
+        "news-6cc04ef18a896ead",
+        "news-fe2d89ae05da1d49",
+        "news-90675eeda2f76c3a",
+        "news-47ba5a3ddbd13331",
+        "news-e09dba71878d7b99",
+        "news-608a7f4f9e3a2ab4",
+        "news-ade12de2601741f7"
+      ],
+      "audit": {
+        "columns": [
+          "期末",
+          "合并未履约总额_元",
+          "预计次年确认_元",
+          "PDF页",
+          "当期计量分部收入_元",
+          "当期计量分部成本_元",
+          "PDF页"
+        ],
+        "rows": [
+          [
+            "2024-06-30",
+            "1370720780.22",
+            "822432468.13",
+            126,
+            "815680432.46",
+            "393790414.49",
+            15
+          ],
+          [
+            "2025-06-30",
+            "1311710654.91",
+            "262342130.98",
+            111,
+            "709517412.96",
+            "397209487.03",
+            14
+          ],
+          [
+            "2026-06-30",
+            "1145766781.64",
+            "687460068.99",
+            114,
+            "565364020.20",
+            "308618030.96",
+            14
+          ]
+        ]
+      }
+    },
+    {
+      "id": "TECH-ASAN-20261216",
+      "status": "待证",
+      "review_on": "2027-03-15",
+      "finding": "**科技深读｜客户省下 600 小时，谁能收钱？** 12 月 17 日 OpenAI 披露 PerfectTed 的活动试饮流程。先用 ChatGPT 处理邮件，再用 API 读表单、推荐活动和配送数量，团队决定是否执行，最后用 Codex 对接仓库和物流。PerfectTed 报告整套自动化腾出约 600 小时。8.4 万多次是 2026 年全公司 ChatGPT 互动，不能拿来算每张申请省时。中英文稿合并为一个案例。\n\n**从客户侧能查到什么？** 官网活动页称填表需 3–5 分钟，这是申请人填表时间。顺着链接查到 Typeform 的公开表单，确有参与人数、冷藏条件和最晚送达日期。欢迎页提醒圣诞期间回复会变慢，急件走邮件。该提示说明人工环节值得查，无法证明模型表现或假期实际延误。官网及表单没有披露后台模型版本、测试环境、对照期、合格申请数、人工复核时长或合同成本。未找到独立的同任务前后评测。这里把 PerfectTed 当作客户自建流程的案例，未确认其采购 Asana。\n\n**对 Asana 的两种解释。** Zapier 已有把表单提交转成 Asana 任务的模板，简单搬运也能省时。若客户把规则和推荐留在自建系统，Asana 只接收任务，额外 AI 请求收入可能为零。相反，如果跨团队例外处理留在 Asana，可能形成付费量。按官网现行条款，假设 100 笔业务各产生一次成功且超出套餐的按需请求，增量标价合计 60 美元。若都在共享额度内则为零。失败、超时和取消不计费，仍可能消耗资源。\n\n**核对公司披露。** 12 月 1 日财报中，第三财季调整后毛利 1.93042 亿美元除以收入 2.19260 亿美元，约 88.04%，披露为 88.0%。10-Q 列季内第三方托管费同比多 220 万美元，AWS 剩余采购承诺 1.68 亿美元，部分第三方 Marketplace 采购可抵用，不能当作新增 AI 推理成本。12 月 17 日登记的 8-K 增加 1 亿美元回购授权，未给出新增 AI 订单或季度毛利。本次从 SEC 业绩附件核实数字，投资者关系网页重试仍受限。\n\n**行业判断题**　若两套方案都能把申请送进仓库系统，你会为哪一步单独买单？假如只对例外处理付费，会用每百单人工复核分钟数还是错发、漏发损失来定预算？",
+      "next": "按原卡首查截至 2027 年 1 月 31 日的第四财季。以首发非 GAAP 毛利率严格高于 87.0% 为通过条件，等于或低于则失败。另核增购额与任务量，4 月 15 日仍缺可比口径记待数据",
+      "refs": [
+        "news-a9e79e8ade0e8634",
+        "news-c8fde670af198ad8",
+        "news-6662573c31b364b2",
+        "news-761e694f2f56f02b",
+        "news-a27f07cc75bcbd16",
+        "news-f04a1cdebb67f7ff",
+        "news-745afe606d213978",
+        "news-010825b9a600e288"
+      ]
+    },
+    {
+      "id": "CSI-REL-20261210",
+      "status": "结项",
+      "review_on": null,
+      "finding": "**方向命中，领先幅度从上期的 0.552 收窄到 0.223 个百分点。** 冻结 12 月 10 日为起点，之后五个共同收盘为 11、14、15、16、17 日。腾讯快照和中证指数官网两列六个收盘逐一相符。中证500 从 6,561.45 到 6,536.21，收益 −0.3847%。沪深300 从 4,016.95 到 3,992.54，收益 −0.6077%。两项相减为 +0.2230 个百分点，严格大于零。两者都跌，单次相对方向正确不足以证明风格切换或扣费后获利。\n\n**另核黄金的截止日。** 已结项的 GOLD-REAL-20261210 截至美东 16 日仅为 2.81%。17 日十年期实际利率才达到 2.86%，GLD 收盘 339.19 美元，已在原窗口外。沿用昨天的未触发，不追加一次命中。",
+      "next": "本轮五日检验结束。",
+      "refs": [
+        "csi-relative-2026-12-17",
+        "news-4097b39772b30633",
+        "news-ac39a322412f6edb",
+        "real10-2026-12-17",
+        "gld-2026-12-17"
+      ],
+      "audit": {
+        "window": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17"
+        ],
+        "price_return_pct": [
+          "-0.3846710711809127555646998800",
+          "-0.6076749772837600667172855000"
+        ],
+        "spread_pp": "0.2230039061028473111525856200"
+      }
+    }
+  ],
+  "seen": [
+    "csi-relative-2026-12-17",
+    "gld-2026-12-17",
+    "news-010825b9a600e288",
+    "news-15fa4ce8703bef39",
+    "news-1908d4b44d849fd5",
+    "news-254fe72751b67c19",
+    "news-297804c941d40c1c",
+    "news-3269b14f0bc4d1a4",
+    "news-4097b39772b30633",
+    "news-479f335b146c7a7f",
+    "news-47ba5a3ddbd13331",
+    "news-4d924e06ca08a581",
+    "news-4e15380ee7ce05b5",
+    "news-4e8d7ac29fe69b03",
+    "news-59c24a47a525bb6e",
+    "news-5e3616c4926b2b80",
+    "news-608a7f4f9e3a2ab4",
+    "news-620dd4cd8a62a45f",
+    "news-6662573c31b364b2",
+    "news-67d240249d81997a",
+    "news-692cc69c23b8dcc3",
+    "news-6cc04ef18a896ead",
+    "news-716d09a45ee61345",
+    "news-71b7029500bd2742",
+    "news-745afe606d213978",
+    "news-761e694f2f56f02b",
+    "news-7be6526890edbc0d",
+    "news-8180dba282188de8",
+    "news-861f38f20eac6f11",
+    "news-87588e29dd0215bb",
+    "news-883a997330e34603",
+    "news-8facdea96897c871",
+    "news-90675eeda2f76c3a",
+    "news-9734f70b7f0add9f",
+    "news-a27f07cc75bcbd16",
+    "news-a4ae4f503e01bce6",
+    "news-a6ecff3a6ea5fbb1",
+    "news-a9e79e8ade0e8634",
+    "news-ac39a322412f6edb",
+    "news-ade12de2601741f7",
+    "news-b1d43579227c0c6d",
+    "news-b9e09e746230010f",
+    "news-c8fde670af198ad8",
+    "news-d32cf85db2b0145d",
+    "news-e09dba71878d7b99",
+    "news-e86aae62215a24bc",
+    "news-ef1e918c21f093f3",
+    "news-f04a1cdebb67f7ff",
+    "news-f1e2e3d84b1805b7",
+    "news-f8f7ea81059394f6",
+    "news-f9f16715c9fe8d89",
+    "news-fe2d89ae05da1d49",
+    "real10-2026-12-17"
+  ],
+  "evidence": {
+    "csi-relative-2026-12-17": {
+      "key": "csi-relative-2026-12-17",
+      "title": "中证500相对沪深300的价格收益",
+      "fact": "2026-12-17 收盘中证500 为 6536.21 点、沪深300 为 3992.54 点。5 个共同交易日（基日 2026-12-10）中证500 -0.38%、沪深300 -0.61%，差 +0.22 个百分点。20 个共同交易日（基日 2026-11-19）中证500 +4.55%、沪深300 +0.19%，差 +4.35 个百分点。",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000905,day,,,100,qfq",
+      "public_at": "2026-12-17T16:00:00+08:00",
+      "other_urls": [
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,100,qfq"
+      ],
+      "recent_closes_500_300": {
+        "2026-11-13": [
+          6465.49,
+          4016.29
+        ],
+        "2026-11-16": [
+          6297.18,
+          3979.8
+        ],
+        "2026-11-17": [
+          6283.01,
+          3976.46
+        ],
+        "2026-11-18": [
+          6282.22,
+          3983.77
+        ],
+        "2026-11-19": [
+          6251.96,
+          3984.84
+        ],
+        "2026-11-20": [
+          6006.08,
+          3954.57
+        ],
+        "2026-11-23": [
+          6128.99,
+          3958.29
+        ],
+        "2026-11-24": [
+          6112.43,
+          3963.82
+        ],
+        "2026-11-25": [
+          5890.41,
+          3898.24
+        ],
+        "2026-11-26": [
+          5863.34,
+          3900.55
+        ],
+        "2026-11-27": [
+          6313.63,
+          4063.06
+        ],
+        "2026-11-30": [
+          6572.73,
+          4114.32
+        ],
+        "2026-12-01": [
+          6496.36,
+          4082.27
+        ],
+        "2026-12-02": [
+          6572.84,
+          4076.09
+        ],
+        "2026-12-03": [
+          6594.31,
+          4059.93
+        ],
+        "2026-12-04": [
+          6415.04,
+          4005.79
+        ],
+        "2026-12-07": [
+          6354.94,
+          3994.11
+        ],
+        "2026-12-08": [
+          6523.39,
+          4013.84
+        ],
+        "2026-12-09": [
+          6494.16,
+          3995.85
+        ],
+        "2026-12-10": [
+          6561.45,
+          4016.95
+        ],
+        "2026-12-11": [
+          6486.88,
+          3989.75
+        ],
+        "2026-12-14": [
+          6522.5,
+          3998.25
+        ],
+        "2026-12-15": [
+          6556.75,
+          3991.33
+        ],
+        "2026-12-16": [
+          6562.12,
+          3995.2
+        ],
+        "2026-12-17": [
+          6536.21,
+          3992.54
+        ]
+      },
+      "source": "中证500与沪深300",
+      "previously_seen": false
+    },
+    "gld-2026-12-17": {
+      "key": "gld-2026-12-17",
+      "title": "GLD 美元收盘价",
+      "fact": "GLD 于 2026-12-17 收盘 339.19 美元，较 2026-12-10 的 338.14 美元变动 +0.31%。",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=3mo&interval=1d",
+      "public_at": "2026-12-17T16:15:00-05:00",
+      "other_urls": [],
+      "recent_closes_usd": {
+        "2026-11-12": 354.89,
+        "2026-11-13": 355.45,
+        "2026-11-16": 352.93,
+        "2026-11-17": 352.48,
+        "2026-11-18": 341.19,
+        "2026-11-19": 335.18,
+        "2026-11-20": 322.87,
+        "2026-11-23": 333.02,
+        "2026-11-24": 325.45,
+        "2026-11-25": 327.45,
+        "2026-11-27": 334.4,
+        "2026-11-30": 332.15,
+        "2026-12-01": 330.62,
+        "2026-12-02": 335.41,
+        "2026-12-03": 342.82,
+        "2026-12-04": 346.91,
+        "2026-12-07": 346.38,
+        "2026-12-08": 344.61,
+        "2026-12-09": 352.71,
+        "2026-12-10": 338.14,
+        "2026-12-11": 340.79,
+        "2026-12-14": 335.36,
+        "2026-12-15": 339.13,
+        "2026-12-16": 335.09,
+        "2026-12-17": 339.19
+      },
+      "source": "GLD 行情",
+      "previously_seen": false
+    },
+    "news-010825b9a600e288": {
+      "key": "news-010825b9a600e288",
+      "title": "Asana 8-K",
+      "fact": "12 月 15 日董事会增加 1 亿美元回购授权，额度从约 5,300 万美元升至约 1.53 亿美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/asan-20261215.htm",
+      "public_at": "2026-12-18T00:45:01+00:00",
+      "other_urls": [],
+      "source": "Asana 8-K",
+      "previously_seen": false
+    },
+    "news-15fa4ce8703bef39": {
+      "key": "news-15fa4ce8703bef39",
+      "title": "炬华 2024 半年报",
+      "fact": "合并附注第 126 页，未履约金额 13.7072 亿元，其中约 8.2243 亿元预计在 2025 年确认。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202408271639494446_1.pdf",
+      "public_at": "2024-08-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2024 半年报",
+      "previously_seen": false
+    },
+    "news-254fe72751b67c19": {
+      "key": "news-254fe72751b67c19",
+      "title": "上期回执",
+      "fact": "12 月 17 日首项复核列出两组固定代码、经营性应收与应付的带符号金额。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/hypotheses/daily/2026-12-17.json",
+      "public_at": "2026-12-17T09:19:32+08:00",
+      "other_urls": [],
+      "source": "上期回执",
+      "previously_seen": false
+    },
+    "news-3269b14f0bc4d1a4": {
+      "key": "news-3269b14f0bc4d1a4",
+      "title": "申万历史行业档案索引",
+      "fact": "行业压缩包的 SHA-256 以 6ffbbb60 开头，与原研究锁定版本一致。",
+      "url": "https://huggingface.co/api/datasets/kinokokkaa/ashare-shsz-market-data/tree/b6743cfbd45a92fa17c55e542c9a028688d4ecd1/data/sources",
+      "public_at": "2026-12-18T00:43:18+00:00",
+      "other_urls": [],
+      "source": "申万历史行业档案索引",
+      "previously_seen": false
+    },
+    "news-4097b39772b30633": {
+      "key": "news-4097b39772b30633",
+      "title": "中证指数 000905",
+      "fact": "12 月 10 日至 17 日共六个收盘，首尾 6,561.45、6,536.21。",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000905&startDate=20261210&endDate=20261217",
+      "public_at": "2026-12-18T00:47:12+00:00",
+      "other_urls": [],
+      "source": "中证指数 000905",
+      "previously_seen": false
+    },
+    "news-47ba5a3ddbd13331": {
+      "key": "news-47ba5a3ddbd13331",
+      "title": "炬华第一批确认",
+      "fact": "常规第一批共 9 包，金额 19,213.394497 万元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202605081822073792_1.pdf",
+      "public_at": "2026-05-08T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华第一批确认",
+      "previously_seen": false
+    },
+    "news-4d924e06ca08a581": {
+      "key": "news-4d924e06ca08a581",
+      "title": "先导智能半年报",
+      "fact": "第 128 页存货减少一栏列 −2,046,466,137.92 元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608280006758196_1.pdf",
+      "public_at": "2026-08-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "先导智能半年报",
+      "previously_seen": true
+    },
+    "news-59c24a47a525bb6e": {
+      "key": "news-59c24a47a525bb6e",
+      "title": "洪都航空 2024 年报",
+      "fact": "第 129 页合并范围相关披露不适用，未列独立的合并口径金额。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202503281648733212_1.pdf",
+      "public_at": "2025-03-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "洪都航空 2024 年报",
+      "previously_seen": true
+    },
+    "news-5e3616c4926b2b80": {
+      "key": "news-5e3616c4926b2b80",
+      "title": "三季报索引",
+      "fact": "三季报原件按 114 个代码逐一定位。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/q3-index.csv",
+      "public_at": "2026-12-13T00:30:55+08:00",
+      "other_urls": [],
+      "source": "三季报索引",
+      "previously_seen": true
+    },
+    "news-608a7f4f9e3a2ab4": {
+      "key": "news-608a7f4f9e3a2ab4",
+      "title": "炬华第二批确认",
+      "fact": "常规中标约 21,384.30 万元，合同履行期限以具体合同为准。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202611041831407922_1.pdf",
+      "public_at": "2026-11-05T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华第二批确认",
+      "previously_seen": true
+    },
+    "news-6662573c31b364b2": {
+      "key": "news-6662573c31b364b2",
+      "title": "客户公开活动表单",
+      "fact": "表单询问人数、冷藏条件及最迟送达日期，欢迎页提示圣诞假期回复变慢，急件改走邮件。",
+      "url": "https://pptqg9fa27k.typeform.com/to/betezi0Q",
+      "public_at": "2026-12-18T00:42:10+00:00",
+      "other_urls": [],
+      "source": "客户公开活动表单",
+      "previously_seen": false
+    },
+    "news-67d240249d81997a": {
+      "key": "news-67d240249d81997a",
+      "title": "原始财报面板",
+      "fact": "六个 5 月末各抽 120 家，记录当期行业、配额、代码哈希和首发报表。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/research/cash-value/filings.csv",
+      "public_at": "2026-12-17T09:19:32+08:00",
+      "other_urls": [],
+      "source": "原始财报面板",
+      "previously_seen": false
+    },
+    "news-692cc69c23b8dcc3": {
+      "key": "news-692cc69c23b8dcc3",
+      "title": "贝达药业三季报",
+      "fact": "第 7 页索引列 7 月 22 日的 2026 年半年度业绩预告。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202610281831127673_1.pdf",
+      "public_at": "2026-10-29T23:59:59+08:00",
+      "other_urls": [],
+      "source": "贝达药业三季报",
+      "previously_seen": true
+    },
+    "news-6cc04ef18a896ead": {
+      "key": "news-6cc04ef18a896ead",
+      "title": "炬华 2025 半年报",
+      "fact": "第 111 页，未履约金额 13.1171 亿元，其中约 2.6234 亿元预计在 2026 年确认。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202508271735395324_1.pdf",
+      "public_at": "2025-08-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2025 半年报",
+      "previously_seen": false
+    },
+    "news-71b7029500bd2742": {
+      "key": "news-71b7029500bd2742",
+      "title": "中航成飞 2024 年报",
+      "fact": "第 84、87 页的合并净利润为 113,451,526.96 元，经营净现金流为 −156,696,003.22 元。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202503271648322369_1.pdf",
+      "public_at": "2025-03-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "中航成飞 2024 年报",
+      "previously_seen": true
+    },
+    "news-745afe606d213978": {
+      "key": "news-745afe606d213978",
+      "title": "Asana 10-Q",
+      "fact": "10 月底 AWS 合同剩余承诺 1.68 亿美元，可计入部分 Marketplace 采购。季度第三方托管费同比增加 220 万美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076478/asan-20261031.htm",
+      "public_at": "2026-12-01T21:14:43+00:00",
+      "other_urls": [],
+      "source": "Asana 10-Q",
+      "previously_seen": true
+    },
+    "news-761e694f2f56f02b": {
+      "key": "news-761e694f2f56f02b",
+      "title": "Zapier 集成目录",
+      "fact": "公开模板可将 Typeform 的新提交转为 Asana 任务。",
+      "url": "https://zapier.com/apps/asana/integrations/typeform",
+      "public_at": "2026-12-18T00:45:32+00:00",
+      "other_urls": [],
+      "source": "Zapier 集成目录",
+      "previously_seen": false
+    },
+    "news-7be6526890edbc0d": {
+      "key": "news-7be6526890edbc0d",
+      "title": "候选草案",
+      "fact": "114 家均为 draft_unsealed。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/4b6764a1d28a5ea29d7933a99fcc52d89133329e/research/six-studies/06/candidates.csv",
+      "public_at": "2026-12-15T09:24:36+08:00",
+      "other_urls": [],
+      "source": "候选草案",
+      "previously_seen": true
+    },
+    "news-8180dba282188de8": {
+      "key": "news-8180dba282188de8",
+      "title": "美联储新闻稿",
+      "fact": "美东 12 月 17 日 15:30 公布拟调整二十多处门槛，意见期从联邦公报刊登起算 60 天。",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "public_at": "2026-12-17T20:30:00+00:00",
+      "other_urls": [],
+      "source": "美联储新闻稿",
+      "previously_seen": false
+    },
+    "news-861f38f20eac6f11": {
+      "key": "news-861f38f20eac6f11",
+      "title": "Qlib 固定版本清单",
+      "fact": "列出 cn_data.zip 的文件指纹和字节数，本轮从该版本读取中证500的成分区间。",
+      "url": "https://huggingface.co/api/datasets/joshuaxql/qlib_data/tree/ee0fa6b2299cb5e927d2df491888c84f6c9c027a",
+      "public_at": "2026-12-18T00:41:09+00:00",
+      "other_urls": [],
+      "source": "Qlib 固定版本清单",
+      "previously_seen": false
+    },
+    "news-883a997330e34603": {
+      "key": "news-883a997330e34603",
+      "title": "原研究与补核明细",
+      "fact": "首张卡 audit 载明两份单体年报、历史补核结果及 114 份三季报数字核验。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/e5f04f2dfe184248f9a51e2f92bb2e7708ff649f/research/hypotheses/daily/2026-12-14.json",
+      "public_at": "2026-12-14T09:29:45+08:00",
+      "other_urls": [],
+      "source": "原研究与补核明细",
+      "previously_seen": true
+    },
+    "news-8facdea96897c871": {
+      "key": "news-8facdea96897c871",
+      "title": "半年报来源表",
+      "fact": "12 月 16 日首项复核列出 114 家半年报原件、指纹、页码与实际余额。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/e89c4e1a930653a458e13537a010ae9851df5ed5/research/hypotheses/daily/2026-12-16.json",
+      "public_at": "2026-12-16T09:37:00+08:00",
+      "other_urls": [],
+      "source": "半年报来源表",
+      "previously_seen": true
+    },
+    "news-90675eeda2f76c3a": {
+      "key": "news-90675eeda2f76c3a",
+      "title": "分批价量表",
+      "fact": "按同批上年 A、B 数量加权复算单价，保留各批分项原件。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/60b1cb67dca311fe5f0b11d2f4397d756282a5f0/research/rounds/2026-12-13/meter.csv",
+      "public_at": "2026-12-13T00:30:55+08:00",
+      "other_urls": [],
+      "source": "分批价量表",
+      "previously_seen": true
+    },
+    "news-9734f70b7f0add9f": {
+      "key": "news-9734f70b7f0add9f",
+      "title": "原抽样程序",
+      "fact": "行业先各配一席，剩余按容量分摊，行业内按固定种子哈希排序。",
+      "url": "https://raw.githubusercontent.com/Guts-Blood/quant/a17543dc896c24078ee6fb894d3d88c15e52099d/experiments/cash_flow/filings.py",
+      "public_at": "2026-12-17T09:19:32+08:00",
+      "other_urls": [],
+      "source": "原抽样程序",
+      "previously_seen": false
+    },
+    "news-a27f07cc75bcbd16": {
+      "key": "news-a27f07cc75bcbd16",
+      "title": "Asana 官方计费说明",
+      "fact": "AI Teammates 和 Dash 共用请求池，成功任务按需每次 0.60 美元，失败、超时和取消不计费。",
+      "url": "https://asana.com/pricing",
+      "public_at": "2026-12-18T00:40:28+00:00",
+      "other_urls": [],
+      "source": "Asana 官方计费说明",
+      "previously_seen": true
+    },
+    "news-a4ae4f503e01bce6": {
+      "key": "news-a4ae4f503e01bce6",
+      "title": "Barr 理事异议",
+      "fact": "Barr 要求逐项实质审查，举例反对的是 Regulation XX 集中度例外门槛。",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a1.htm",
+      "public_at": "2026-12-17T20:30:00+00:00",
+      "other_urls": [],
+      "source": "Barr 理事异议",
+      "previously_seen": false
+    },
+    "news-a6ecff3a6ea5fbb1": {
+      "key": "news-a6ecff3a6ea5fbb1",
+      "title": "现行 12 CFR 225.14",
+      "fact": "截至 12 月 16 日的 (c)(6) 规定，累计口径包括申请前 12 个月依本条及 §225.23 获批的其他合格交易。",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-225/subpart-B/section-225.14",
+      "public_at": "2026-12-18T00:42:59+00:00",
+      "other_urls": [],
+      "source": "现行 12 CFR 225.14",
+      "previously_seen": false
+    },
+    "news-a9e79e8ade0e8634": {
+      "key": "news-a9e79e8ade0e8634",
+      "title": "OpenAI 客户案例",
+      "fact": "PerfectTed 称整体自动化为活动团队腾出约 600 小时。API 给出建议，团队决定是否执行，再对接仓储物流。",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "public_at": "2026-12-17T00:00:00+00:00",
+      "other_urls": [],
+      "source": "OpenAI 客户案例",
+      "previously_seen": false
+    },
+    "news-ac39a322412f6edb": {
+      "key": "news-ac39a322412f6edb",
+      "title": "中证指数 000300",
+      "fact": "同期沪深300 首尾 4,016.95、3,992.54。",
+      "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20261210&endDate=20261217",
+      "public_at": "2026-12-18T00:47:12+00:00",
+      "other_urls": [],
+      "source": "中证指数 000300",
+      "previously_seen": false
+    },
+    "news-ade12de2601741f7": {
+      "key": "news-ade12de2601741f7",
+      "title": "炬华 2025 年报",
+      "fact": "第 17 页成本构成表中材料小计占 89.43%。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821628789_1.pdf",
+      "public_at": "2026-04-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2025 年报",
+      "previously_seen": true
+    },
+    "news-b1d43579227c0c6d": {
+      "key": "news-b1d43579227c0c6d",
+      "title": "中航电测代码变更公告",
+      "fact": "2025 年 2 月 17 日起由 300114 改为 302132。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202502141643087427_1.pdf",
+      "public_at": "2025-02-15T23:59:59+08:00",
+      "other_urls": [],
+      "source": "中航电测代码变更公告",
+      "previously_seen": true
+    },
+    "news-c8fde670af198ad8": {
+      "key": "news-c8fde670af198ad8",
+      "title": "PerfectTed 活动申请页",
+      "fact": "客户官网提供三类试饮品申请入口，标注填表约 3 至 5 分钟。",
+      "url": "https://www.perfectted.com/pages/sample-an-event-with-us",
+      "public_at": "2026-12-18T00:41:08+00:00",
+      "other_urls": [],
+      "source": "PerfectTed 活动申请页",
+      "previously_seen": false
+    },
+    "news-d32cf85db2b0145d": {
+      "key": "news-d32cf85db2b0145d",
+      "title": "美联储 R-1912 提案",
+      "fact": "第 30、34、122 页和第 22 问涉及简化收购程序。拟将一般单笔风险加权资产上限从 75 亿美元升至 250 亿美元，保留 35% 累计限制。",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261217a2.pdf",
+      "public_at": "2026-12-17T20:30:00+00:00",
+      "other_urls": [],
+      "source": "美联储 R-1912 提案",
+      "previously_seen": false
+    },
+    "news-e09dba71878d7b99": {
+      "key": "news-e09dba71878d7b99",
+      "title": "炬华第二批候选",
+      "fact": "公司称 10 月 29 日获推荐，常规批 8 包，另有独立编号的融合终端。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202610301831234656_1.pdf",
+      "public_at": "2026-10-31T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华第二批候选",
+      "previously_seen": true
+    },
+    "news-ef1e918c21f093f3": {
+      "key": "news-ef1e918c21f093f3",
+      "title": "韶钢松山 2021 年报",
+      "fact": "第 113 页列纳入合并范围的子公司 0 户。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202204271561974670_1.pdf",
+      "public_at": "2022-04-28T23:59:59+08:00",
+      "other_urls": [],
+      "source": "韶钢松山 2021 年报",
+      "previously_seen": true
+    },
+    "news-f04a1cdebb67f7ff": {
+      "key": "news-f04a1cdebb67f7ff",
+      "title": "Asana 第三财季业绩附件",
+      "fact": "非 GAAP 毛利 1.93042 亿美元，非 GAAP 毛利率 88.0%。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+      "public_at": "2026-12-01T21:07:00+00:00",
+      "other_urls": [],
+      "source": "Asana 第三财季业绩附件",
+      "previously_seen": false
+    },
+    "news-f1e2e3d84b1805b7": {
+      "key": "news-f1e2e3d84b1805b7",
+      "title": "华美银行控股公司三季业绩",
+      "fact": "East West Bancorp 披露 9 月末初步风险加权资产 61,277 百万美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000048/ewbc9918k9302026.htm",
+      "public_at": "2026-10-20T20:04:23+00:00",
+      "other_urls": [],
+      "source": "华美银行控股公司三季业绩",
+      "previously_seen": false
+    },
+    "news-f8f7ea81059394f6": {
+      "key": "news-f8f7ea81059394f6",
+      "title": "BOK Financial 三季业绩",
+      "fact": "合并资本表列 9 月末风险加权资产 42,542,692 千美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/875357/000087535726000054/a20260930bokfex99.htm",
+      "public_at": "2026-10-19T20:06:52+00:00",
+      "other_urls": [],
+      "source": "BOK Financial 三季业绩",
+      "previously_seen": false
+    },
+    "news-f9f16715c9fe8d89": {
+      "key": "news-f9f16715c9fe8d89",
+      "title": "中公教育半年报",
+      "fact": "第 150 页补充资料中存货减少一行未列金额。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608260006752169_1.pdf",
+      "public_at": "2026-08-27T23:59:59+08:00",
+      "other_urls": [],
+      "source": "中公教育半年报",
+      "previously_seen": false
+    },
+    "news-fe2d89ae05da1d49": {
+      "key": "news-fe2d89ae05da1d49",
+      "title": "炬华 2026 半年报",
+      "fact": "第 114 页，未履约金额 11.4577 亿元，其中约 6.8746 亿元预计在 2027 年确认。第 83 页列内销验收等条件。",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608250006748971_1.pdf",
+      "public_at": "2026-08-26T23:59:59+08:00",
+      "other_urls": [],
+      "source": "炬华 2026 半年报",
+      "previously_seen": true
+    },
+    "real10-2026-12-17": {
+      "key": "real10-2026-12-17",
+      "title": "美国十年期实际利率",
+      "fact": "2026-12-17 美国十年期实际国债收益率 2.86%，较 2026-12-10 的 2.80% 变动 +6 基点。",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "public_at": "2026-12-17T20:43:12+00:00",
+      "other_urls": [],
+      "observation_day": "2026-12-17",
+      "recent_values_pct": {
+        "2026-11-12": 2.86,
+        "2026-11-13": 2.91,
+        "2026-11-16": 2.92,
+        "2026-11-17": 2.89,
+        "2026-11-18": 2.88,
+        "2026-11-19": 2.88,
+        "2026-11-20": 2.77,
+        "2026-11-23": 2.79,
+        "2026-11-24": 2.79,
+        "2026-11-25": 2.73,
+        "2026-11-27": 2.79,
+        "2026-11-30": 2.78,
+        "2026-12-01": 2.88,
+        "2026-12-02": 2.91,
+        "2026-12-03": 2.95,
+        "2026-12-04": 2.9,
+        "2026-12-07": 2.89,
+        "2026-12-08": 2.88,
+        "2026-12-09": 2.81,
+        "2026-12-10": 2.8,
+        "2026-12-11": 2.79,
+        "2026-12-14": 2.78,
+        "2026-12-15": 2.77,
+        "2026-12-16": 2.81,
+        "2026-12-17": 2.86
+      },
+      "source": "美国财政部实际利率",
+      "previously_seen": false
+    }
+  },
+  "sealed_at": "2026-12-18T00:51:34.087572+00:00"
+}
