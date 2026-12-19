@@ -1,5 +1,6 @@
 """Refresh the workbench from the research register and published result tables."""
 import argparse
+from datetime import date
 from html import escape
 import json
 from pathlib import Path
@@ -10,6 +11,7 @@ from . import hypothesis_daily, research_catalog
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "research/workbench.html"
 START = '<script type="application/json" id="dataset">'
+DAILY_PILOT = "research/hypotheses/pilot/README.md"
 
 # Source table (identified by its first column) and columns to show in the overview.
 TABLES = {
@@ -56,6 +58,18 @@ def result_table(key, docs):
             f'<tbody>{"".join(body)}</tbody></table></div>')
 
 
+def daily_archive(days):
+    """Include review-only issues too. The ledger only links first appearances."""
+    issues = []
+    for report in reversed(days):
+        if not report.get("sealed_at"):
+            continue
+        day = date.fromisoformat(report["day"]).isoformat()
+        issues.append({"day": day, "path": f"research/hypotheses/daily/{day}.md",
+                       "new": len(report["new"]), "reviews": len(report["reviews"])})
+    return issues
+
+
 def render():
     days = hypothesis_daily.history()
     base = hypothesis_daily.base_rows()
@@ -71,13 +85,16 @@ def render():
     for direction in plan.values():
         paths.update("research/" + direction[key] for key in ("page", "pilot"))
     paths.update(["research/forecasts/README.md", "research/archive/README.md", "research/archive/proposals/quarterly.md"])
+    paths.update({"research/hypotheses/daily/README.md", "research/hypotheses/daily/trial.md"})
     paths.update(path.relative_to(ROOT).as_posix()
                  for path in (ROOT / "research/agent-feedback").glob("*.md"))
     paths.update(re.findall(r'data-doc="([^"]+)"', before))
     paths.update(path for path, _, _ in TABLES.values())
-    latest_daily = f"research/hypotheses/daily/{days[-1]['day']}.md" if days else None
-    if latest_daily:
-        paths.add(latest_daily)
+    archive = daily_archive(days)
+    latest_daily = archive[0]["path"] if archive else None
+    paths.update(issue["path"] for issue in archive)
+    if (ROOT / DAILY_PILOT).is_file():
+        paths.add(DAILY_PILOT)
     docs = {path: (ROOT / path).read_text(encoding="utf-8") for path in sorted(paths)}
     docs["research/README.md"] = home
     for key in TABLES:
@@ -86,6 +103,7 @@ def render():
         _, suffix = section.split("<!-- /report-table -->", 1)
         before = prefix + start + result_table(key, docs) + "<!-- /report-table -->" + suffix
     data = json.dumps({"rows": rows, "docs": docs, "latest_daily": latest_daily,
+                       "daily_archive": archive,
                        "tracked": list(cases), "directions": plan}, ensure_ascii=False).replace("<", r"\u003c")
     updated = before + START + data + "</script>" + after
     return {PAGE.parent / "README.md": home, PAGE: updated}

@@ -4,6 +4,7 @@
 
 | 任务 | 必读资料 | 开始前确认 |
 |---|---|---|
+| 日报与按时点回放 | [采集和封存](../research/hypotheses/daily/README.md)、[隔离对照](../research/hypotheses/daily/trial.md)、[历史复算](../research/hypotheses/pilot/README.md) | 核对公开与采集时钟、原件版本、实绩首发和复核窗口。回放不得写入历史。 |
 | 日频因子、扫描 | [日频指南](RESEARCH.md)及本次配置，如[反转](../configs/reversal.toml)、[动量](../configs/momentum_grid.toml) | public 看当时已公开可用版本，observed 还要求已采集。还原股票池、标签与留出期，前收定数量，次日开盘撮合。 |
 | 11 点和 14 点窗口 | [窗口回放](BACKTEST.md) | 委托 known_at 早于目标窗口，检查五分钟线结束、T+1、价带、容量、费用与拒单。 |
 | 真实行情、恢复、更新 | [行情校验](MARKET_DATA.md)、[研究版本](MARKET_RESEARCH.md)、[快照清单](../configs/market-data/) | 校验 SHA-256 和行情、历史成分、执行表的共同覆盖。执行试点另读[验收命令](EXECUTION_PILOT.md)。 |

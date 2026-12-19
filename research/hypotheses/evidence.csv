@@ -4,3 +4,8 @@ NIST-PQC,标准定稿,2023-08-24,2026-12-10,NIST 公布 ML-KEM 的 FIPS 203 草�
 NIST-PQC,标准定稿,2024-08-13,2026-12-10,NIST 发布首批三项正式后量子密码标准。,https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
 NIST-PQC,产品采用,2025-02-11,2026-12-10,Go 团队宣布 Go 1.24 正式发布。,https://go.dev/blog/go1.24
 NIST-PQC,产品采用,2025-02-11,2026-12-10,Go 1.24 的 TLS 库在默认曲线配置下启用含 ML-KEM 的密钥交换。,https://go.dev/doc/go1.24
+FCST-003,预期版本,2026-12-15,2026-12-20,12 月 15 日公开预览列出美光 FY27Q1 营收预期 621.3 亿美元。为事后补读。,https://www.nasdaq.com/articles/unveiling-micron-mu-q1-outlook-wall-street-estimates-key-metrics
+FCST-003,预期版本,2026-12-16,2026-12-20,次日公开预览列出同季营收预期 623.9 亿美元。为事后补读。,https://www.nasdaq.com/articles/micron-best-high-growth-memory-chip-stock-q1-earnings-approach
+FCST-003,业绩发稿,2026-12-17,2026-12-20,美光 FY27Q1 营收 636.13 亿美元。公告时刻为上海 12 月 18 日 05:01。,https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html
+FCST-003,分项核验,2026-12-17,2026-12-20,上海 12 月 18 日 08:12 已有电话会摘要。NAND 收入和均价环比升而位元出货略降。,https://www.nasdaq.com/articles/micron-technology-q1-earnings-call-highlights
+FCST-003,时点反例,2026-12-18,2026-12-20,10-Q 在美东 17 日 19:07:14 被接收，申报日期为 18 日。未能证明上海 18 日 08:47 前已经公开。,https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.html

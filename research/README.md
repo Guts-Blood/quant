@@ -8,6 +8,8 @@
 
 现金兑现与未来经营现金流的关系值得继续验证。历史组合收益受少数大涨股影响，暂不据此增加策略权重。下一笔研究投入取决于两项结果，财报附注能否改善同题预测，以及客户采购数据能否领先供应商的披露。[证据与改判条件](FINDINGS.md) · [六项先导研究](six-studies/README.md)
 
+[12 月 20 日 · 日报先查什么？](hypotheses/pilot/README.md)　回看八期原档、五次财报后的价格反应和三组对照。[新版日报流程](hypotheses/daily/README.md) · [独立试跑方案](hypotheses/daily/trial.md)
+
 [12 月 19 日 · 金融 Agent 应该先查什么，何时停止？](agent-feedback/README.md)　用年报核查、采购公告和估值反推检验反馈环境。[顶会选读](agent-feedback/papers.md) · [四个公开项目审计](agent-feedback/liqinye.md)
 
 [12 月 13 日研究进展](rounds/2026-12-13/README.md)　补入 36 个公司年，核对 114 份三季报，复查电表采购价格。
@@ -31,7 +33,7 @@
 
 | 频率 | 你需要看的内容 | 让模型交付什么 |
 |---|---|---|
-| 每天 | [日报](hypotheses/daily/README.md) | 到期结果、改变判断的原件、仍缺的证据。允许零新增。 |
+| 每天 | [日报](hypotheses/daily/README.md) | 今天的变化、最强反例和下一步核查。到期必复核，允许零新增。 |
 | 每周 | [路线图](ROADMAP.md) | 排出最值得做的三个问题，注明机会成本、对照和停止条件。 |
 | 每月 | [核心结论](FINDINGS.md)及[前瞻回执](forecasts/README.md) | 哪些判断胜过基线，哪些失败或尚无法裁决。单列交易成本和实际仓位。 |
 | 每季 | [投资逻辑](THESIS.md)和[判断变更](CHANGELOG.md) | 从反方找出最脆弱的三个假设，设计可能推翻它们的实验。 |

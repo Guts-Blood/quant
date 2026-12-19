@@ -1,0 +1,47 @@
+version = "2026-12-19.1"
+# Closed sessions only. Early closes still count. Check annual notices before extending.
+# https://www.nyse.com/markets/hours-calendars
+# https://www.nasdaq.com/market-activity/stock-market-holiday-schedule
+[closed]
+2025 = ["01-01","01-09","01-20","02-17","04-18","05-26","06-19","07-04","09-01","11-27","12-25"]
+2026 = ["01-01","01-19","02-16","04-03","05-25","06-19","07-03","09-07","11-26","12-25"]
+2027 = ["01-01","01-18","02-15","03-26","05-31","06-18","07-05","09-06","11-25","12-24"]
+2028 = ["01-17","02-21","04-14","05-29","06-19","07-04","09-04","11-23","12-25"]
+
+# SEC CIK and research role. The Nasdaq calendar is NOT restricted to these symbols.
+# https://www.sec.gov/files/company_tickers.json
+[issuers]
+AVGO = [1730168, "定制芯片与网络"]
+CIEN = [936395, "光网络"]
+ORCL = [1341439, "云与算力采购"]
+JBL  = [898293, "制造与交付"]
+MU   = [723125, "存储"]
+NVDA = [1045810, "加速器与网络"]
+AMD  = [2488, "竞争加速器"]
+INTC = [50863, "处理器与代工"]
+MRVL = [1835632, "定制芯片与互联"]
+ANET = [1596532, "以太网交换机"]
+TSM  = [1046179, "晶圆代工"]
+ASML = [937966, "半导体设备"]
+DELL = [1571996, "服务器"]
+SMCI = [1375365, "服务器"]
+VRT  = [1674101, "供电与散热"]
+MSFT = [789019, "云与算力采购"]
+AMZN = [1018724, "云与自研芯片"]
+GOOGL = [1652044, "云与自研芯片"]
+META = [1326801, "算力采购与自研芯片"]
+CRWV = [1769628, "算力租赁"]
+
+[feeds]
+"客户 · AWS 机器学习" = ["AMZN", "https://aws.amazon.com/blogs/machine-learning/feed/"]
+"供应商 · NVIDIA" = ["NVDA", "https://blogs.nvidia.com/feed/"]
+
+# Nasdaq schedules are tentative. Add reviewed issuer announcements here.
+# A match requires a fresh copy of the named issuer release, with the cited text.
+[[confirmations]]
+symbol = "PAYX"
+date = "2026-12-22"
+time = "time-pre-market"
+public_at = "2026-12-08T09:15:00-05:00"
+url = "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html"
+quote = "release financial results for its fiscal 2027 second quarter ended November 30, 2026 on Tuesday, December 22, 2026, before the financial markets open"

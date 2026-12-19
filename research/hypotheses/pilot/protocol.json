@@ -1,0 +1,159 @@
+{
+  "base_commit": "1073f56986ae90faa482d6be0e1213204f0e9e9c",
+  "mode": "已查看历史，按公开时间重建，事后选例。未注册，无交易、无费用或收益。",
+  "asof": "2026-12-19T23:59:59+08:00",
+  "collected": "2026-12-20 Asia/Shanghai",
+  "reports": {
+    "2026-12-10": {
+      "commit": "a6bdab8c6fe6400dd61c8581c1bbd71c6d11ac9c",
+      "json_sha256": "d33a5c06f38cd53cf084e8db41757927727caff1caa3f33c1e2a45a79d0723ee",
+      "md_sha256": "35acef228c5ce6d868e9cde6b0ecdaad9d76aa6a9f4e503b042fe818ebd01662"
+    },
+    "2026-12-11": {
+      "commit": "004f2fc511c4686549bbd94e941fb3da935219f0",
+      "json_sha256": "32c48d0ba381f204ceac3950880709d8f20dcad31c9b8efae80ac5827ee28d7f",
+      "md_sha256": "729ca1652108b2479a73a472ad2ccbbfbe780847187912c8f2c86edff1cbb74f"
+    },
+    "2026-12-14": {
+      "commit": "e5f04f2dfe184248f9a51e2f92bb2e7708ff649f",
+      "json_sha256": "a2f29584790b944d75d72f415ab12f104839669d44909863e7e168c0afed0cf1",
+      "md_sha256": "a25df5fea1638e3c3c084acae56c194038ddf91333d41a6a6ec3583096ec6701"
+    },
+    "2026-12-15": {
+      "commit": "4b6764a1d28a5ea29d7933a99fcc52d89133329e",
+      "json_sha256": "11c3bb49b80d973cef60150ace37429453005af56e49f21e548a13070b0cc512",
+      "md_sha256": "128d0751a1bd72743462246235169e85583c3e15bc3339f34499dc18127f23f2"
+    },
+    "2026-12-16": {
+      "commit": "e89c4e1a930653a458e13537a010ae9851df5ed5",
+      "json_sha256": "490d5ae92ceaf1697b016d95958750b172c8a733a94cbd9e6ac287bc1422b993",
+      "md_sha256": "ff0d262292aabee3e29c2568ef1fc47b6b9f605e4f61a27a0e4d491e17653e5d"
+    },
+    "2026-12-17": {
+      "commit": "a17543dc896c24078ee6fb894d3d88c15e52099d",
+      "json_sha256": "4fbfadcdaf7d904d48a3d7b91a016f32f0a4bac805a5775570df84616c476536",
+      "md_sha256": "f42fb5024889bb8fc341ccbcac9c7cadd0fb54d7202c7f079818f7d0b9a233b8"
+    },
+    "2026-12-18": {
+      "commit": "3f4a3b4f5d9f1865674dfa28b4dfa6ea7d9572ad",
+      "json_sha256": "2abbed7b25849a4c92a15d86f85bb83c6cceb68df8d645ac27c64005be0738c1",
+      "md_sha256": "6d63921b75eb6fa3fdf78d381b0f483a2db8fbb456a09b6a35b2952d98bdb978"
+    },
+    "2026-12-19": {
+      "commit": "a53b252be90384883c505bcde5b434530ba2e0d7",
+      "json_sha256": "2b2d4ac1d3bedb144f6415397b5c3f36225a6cadfb395b5742a48c906e68ffc8",
+      "md_sha256": "73dcc5bb5a27338c7885eff21cd28f2aca7bb4c3b9a670d3c4d4b2ea6ab2d461"
+    }
+  },
+  "event_sources": {
+    "mu1ex": {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "sha256": "54bd436dcc294562d245efb8a931823754affc0d354cc5bcf43739a91ac84f7f"
+    },
+    "mupost4": {
+      "url": "https://www.nasdaq.com/articles/micron-technology-q1-earnings-call-highlights",
+      "sha256": "d47cb5deda99990f15becc834460d1b7d534f8dd5feed76ca4f7b732d92b5775"
+    },
+    "mupost5": {
+      "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-micron-mu-q1-earnings",
+      "sha256": "524da15982a6e1df7f7ff2194c0e4f6c29ffb0d08501c18c3e827f193ef06c3e"
+    },
+    "mu10q": {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "sha256": "c01e9c5ff504795d8c42ce29dbbfb49690b937370679ec1d6053fc891178a089"
+    }
+  },
+  "quarter_pairs": {
+    "first_target": "FY2022Q1",
+    "last_target": "FY2027Q3",
+    "lookback": 4,
+    "peer_weights": [
+      0,
+      0.25,
+      0.5,
+      1
+    ],
+    "clock": "8-K acceptance as proxy only, followed by first 08:30 Shanghai. Does not establish publication or receipt.",
+    "loss": "MAPE"
+  },
+  "cash": {
+    "asof": "2025-11-01T00:00:00+08:00",
+    "scope": "FY24 reliable=True in May 2025, exact agreement on both prior 9M amounts",
+    "event": "FY25 consolidated CFO > net profit > 0",
+    "quarter_proxy": "2025 9M + original FY24 - comparative 9M24",
+    "missing": "不填补，另列分母"
+  },
+  "dram": {
+    "index": "https://www.trendforce.com/presscenter/analysis?page=",
+    "start": "2026-07-01",
+    "end": "2026-12-17",
+    "clock": "23:59:59 Taipei date proxy",
+    "item": "DDR4 8G (1Gx8) 3200",
+    "weak_words": [
+      "weak",
+      "sluggish",
+      "wait-and-see",
+      "quiet",
+      "poor"
+    ],
+    "window": "adjacent weekdays, same quarter for t and t+1, no gap fill, flat is not down"
+  },
+  "inputs": {
+    "hypotheses/pilot/cash.csv": "45b828180b123562424e4d11957eac43a4aa3e3e4a90d0efc1afec02848fe63e",
+    "hypotheses/pilot/dram.csv": "7e2d1c74a58d3609a8e8f2f8fc8b37aa4b5dd3300c53452875df9cff63e09ce9",
+    "hypotheses/pilot/events.csv": "2de6115588a1e3bb205640d0000fc3add7c2a2934fe94d71d5fc52d1f94fb8c2",
+    "hypotheses/pilot/quarters.csv": "1f281de2c1e425295aa0a5cddee8b337d8013089050c6a7fba1a608d7f2f2880",
+    "cash-value/filings.csv": "18c4583274a3fabe8187b487a8e613b72debf49d3c04fb900b2252490e0cbf98",
+    "rounds/2026-12-13/followup.csv": "d50a04c45558ca9851f9839bff52d09b2eb8bf2f4e4a8a38a39a8205b01d6c88",
+    "hypotheses/pilot/reaction.csv": "069614668115c29d61d4a665ef0f4d254bd79119b2296cc46d191c8fca393ec6"
+  },
+  "reaction": {
+    "clock": "Company release followed by the first US regular open. Comparison starts at the first US regular open after the first qualifying report was sealed. Public-information reconstruction only.",
+    "us_sessions": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "sources": {
+      "AVGO": {
+        "release_est": "2026-12-09T16:15:00-05:00",
+        "release_url": "https://www.nasdaq.com/press-release/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and",
+        "prices_url": "https://api.nasdaq.com/api/quote/AVGO/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "bea45e8a634dfed8186f79ea04eb0eb6429bc20cb7dfa876c1f5cd85d3073974"
+      },
+      "CIEN": {
+        "release_est": "2026-12-10T07:00:00-05:00",
+        "release_url": "https://www.nasdaq.com/press-release/ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results-2026-12-10",
+        "prices_url": "https://api.nasdaq.com/api/quote/CIEN/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "8a3592ae36a6f366183f8824f1a85e2fcb8cab30904ddf71e3f1dcd46741c858"
+      },
+      "ORCL": {
+        "release_est": "2026-12-14T16:05:00-05:00",
+        "release_url": "https://www.nasdaq.com/press-release/oracle-announces-strong-q2-results-beating-revenue-guidance-nearly-1-billion-2026-12",
+        "prices_url": "https://api.nasdaq.com/api/quote/ORCL/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "0a3c3414c88f8d668bb09e5c68cf84c07e091f658d59cffb571a17a8a1761bd8"
+      },
+      "JBL": {
+        "release_est": "2026-12-16T07:30:00-05:00",
+        "release_url": "https://www.nasdaq.com/press-release/jabil-posts-first-quarter-results-2026-12-16",
+        "prices_url": "https://api.nasdaq.com/api/quote/JBL/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "8a53059ba1293e8775f3ac69bfccd5bea5fca2a578f5c729300c9090ca27e61c"
+      },
+      "MU": {
+        "release_est": "2026-12-17T16:01:00-05:00",
+        "release_url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html",
+        "prices_url": "https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "2198a496e2c0223b8a11c9973275089505c8c69b6259848559217ae3b52e83a9"
+      },
+      "QQQ": {
+        "prices_url": "https://api.nasdaq.com/api/quote/QQQ/historical?assetclass=etf&fromdate=2026-12-08&todate=2026-12-18&limit=20",
+        "prices_sha256": "e670e9183699ace2b33426d4cf3548b7397a754deb4f93fe4df44a9b71dbdb9c"
+      }
+    }
+  }
+}

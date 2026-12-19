@@ -3,10 +3,11 @@ import csv
 import hashlib
 import html
 import json
+import math
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, time as day_time
+from datetime import UTC, date, datetime, time as day_time, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -24,6 +25,7 @@ FEEDS = {
 }
 TREASURY = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value="
 TENCENT = "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={symbol},day,,,100,qfq"
+CSINDEX = "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode={code}&startDate={start:%Y%m%d}&endDate={end:%Y%m%d}"
 GLD = "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=3mo&interval=1d"
 REPO = "https://github.com/Guts-Blood/quant"
 MAX_BYTES = 5_000_000
@@ -49,7 +51,7 @@ def download(url, raw_dir):
         with NamedTemporaryFile(dir=raw_dir, delete=False) as temp:
             temp.write(content)
         Path(temp.name).replace(dest)
-    return content, {"url": url, "sha256": digest}
+    return content, {"url": url, "sha256": digest, "captured_at": datetime.now(UTC).isoformat()}
 
 
 def item(key, title, fact, url, when, *, other_urls=()):
@@ -138,6 +140,32 @@ def relative_returns(bodies, cutoff):
     for symbol, content in bodies:
         rows = json.loads(content)["data"][symbol]["day"]
         closes.append({date.fromisoformat(row[0]): float(row[2]) for row in rows})
+    return _relative_prices(closes, [TENCENT.format(symbol=s) for s, _ in bodies], cutoff)
+
+
+def _official_index_returns(get, cutoff):
+    # Always switch both price indexes together. Never use the H-series total returns.
+    local = cutoff.astimezone(SHANGHAI)
+    end = local.date() - timedelta(days=int(local.hour < 16))
+    closes, urls = [], []
+    for code in ("000905", "000300"):
+        url = CSINDEX.format(code=code, start=end - timedelta(days=100), end=end)
+        body = json.loads(get(url))
+        if body["success"] is not True:
+            raise ValueError(f"中证指数 {code} 返回错误")
+        series = {}
+        for row in body["data"]:
+            day = date.fromisoformat(row["tradeDate"])
+            price = float(row["close"])
+            if row["indexCode"] != code or day in series or not math.isfinite(price) or price <= 0:
+                raise ValueError(f"中证指数 {code} 代码、日期或收盘价无效")
+            series[day] = price
+        closes.append(series)
+        urls.append(url)
+    return _relative_prices(closes, urls, cutoff)
+
+
+def _relative_prices(closes, urls, cutoff):
     common = sorted(set(closes[0]) & set(closes[1]))
     # The vendor can return an intraday bar labelled with today's date.
     days = [day for day in common if datetime.combine(day, day_time(16), SHANGHAI) <= cutoff]
@@ -151,8 +179,7 @@ def relative_returns(bodies, cutoff):
         facts.append(f"{horizon} 个共同交易日（基日 {base}）中证500 {a:+.2f}%、沪深300 {b:+.2f}%，差 {a-b:+.2f} 个百分点")
     obs = item(f"csi-relative-{day}", "中证500相对沪深300的价格收益",
                f"{day} 收盘中证500 为 {closes[0][day]:.2f} 点、沪深300 为 {closes[1][day]:.2f} 点。" + "。".join(facts) + "。",
-               TENCENT.format(symbol=bodies[0][0]), datetime.combine(day, day_time(16), SHANGHAI),
-               other_urls=[TENCENT.format(symbol=bodies[1][0])])
+               urls[0], datetime.combine(day, day_time(16), SHANGHAI), other_urls=urls[1:])
     obs["recent_closes_500_300"] = {str(d): [closes[0][d], closes[1][d]] for d in days[-25:]}
     return [obs]
 
@@ -182,6 +209,7 @@ def collect_sources(cutoff, start, raw_dir):
 
     def collect(name):
         archive = []
+        notes = {}
 
         def get(url):
             content, receipt = download(url, raw_dir)
@@ -197,20 +225,27 @@ def collect_sources(cutoff, start, raw_dir):
                 urls = [TREASURY + str(number) for number in years]
                 records = real_yields([(url, get(url)) for url in urls], cutoff)
             elif name == "中证500与沪深300":
-                records = relative_returns([(s, get(TENCENT.format(symbol=s))) for s in ("sh000905", "sh000300")], cutoff)
+                try:
+                    bodies = [(s, get(TENCENT.format(symbol=s))) for s in ("sh000905", "sh000300")]
+                except OSError as exc:
+                    notes["fallback_reason"] = f"腾讯行情获取失败，改查中证指数公司两条价格指数。{exc}"[:250]
+                    records = _official_index_returns(get, cutoff)
+                else:
+                    records = relative_returns(bodies, cutoff)
             elif name == "GLD 行情":
                 records = gold_prices(get(GLD), cutoff)
             else:
                 records = local_receipts(cutoff)
             recent = [r for r in records if start < datetime.fromisoformat(r["public_at"]) <= cutoff
                       and ("observation_day" not in r or date.fromisoformat(r["observation_day"]) >= start.date())]
+            captured = datetime.now(UTC).isoformat()
             for record in recent:
-                record["source"] = name
+                record.update(source=name, captured_at=captured, archives=archive, **notes)
             latest = max((datetime.fromisoformat(r["public_at"]) for r in records), default=None)
             return {"source": name, "status": "ok", "latest": latest.isoformat() if latest else None,
-                    "count": len(recent), "archives": archive}, recent
+                    "count": len(recent), "archives": archive, **notes}, recent
         except (OSError, ValueError, KeyError, IndexError, TypeError, ET.ParseError) as exc:
-            return {"source": name, "status": "error", "reason": str(exc)[:250], "archives": archive}, []
+            return {"source": name, "status": "error", "reason": str(exc)[:250], "archives": archive, **notes}, []
 
     with ThreadPoolExecutor(max_workers=len(names)) as pool:
         results = list(pool.map(collect, names))
