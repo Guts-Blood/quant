@@ -6,6 +6,7 @@
 |---|---|---|
 | CF | [cash_flow](cash_flow/) 下的 filings、actions、panel、replay、attribution、diagnostics、figure | `cash_value_*` 继续兼容。旧脚本可能写入已发布目录，复算应使用隔离工作区，回放可用 `--out outputs/replay`。 |
 | FCST | [forecasting](forecasting/) 负责预测、裁决、评分 | [历史基线](six_studies/forecast.py)只读指定的 Git 提交。独立预测流程见[登记说明](../research/forecasts/README.md)。 |
+| FCST | [agent_feedback](agent_feedback/) 离线核查查询顺序、外部项目和合成对照 | [复算命令](../research/agent-feedback/experiments.md)只读已公开的研究材料，不登记概率。 |
 | EXP | [expectations.pilot](expectations/pilot.py) | `pilot_dcf` 继续兼容。保留会对自身源码计算哈希的 [shortlist_dcf](shortlist_dcf.py)。 |
 | SC | [supply_chain.grid](supply_chain/grid.py) | `six_studies.grid` 保持可用。复算的是供应商披露历史，只能核验给定价格与金额。 |
 | TECH | [technology](technology/) 下的 sue、preann 及对应的报告脚本 | `tech_sue`、`tech_preann` 与原报告命令继续兼容。两个数据构建脚本保留冻结配置指向的原路径。 |

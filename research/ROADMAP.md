@@ -1,6 +1,6 @@
 # 研究路线图
 
-[首页](README.md) · [核心结论](FINDINGS.md)　｜　2026-12-13 更新
+[首页](README.md) · [核心结论](FINDINGS.md)　｜　2026-12-19 核对进度
 
 本页决定当前投入与顺序。比例代表研究时间预算。每周优先比较能改变判断的问题，复核日期以实际跟踪记录为准。历史提案保留当时的研究意图。
 
@@ -8,12 +8,14 @@
 
 | 方向 | 状态 | 投入 | 下一步 | 推进或停止条件 |
 |---|---|---|---|---|
-| [CF](directions/cash-flow.md) | NOW | 25% | 追踪剩余 137 个公司年，先复核 14 份解析未通过的原件 | 退出样本也有结果或原因，再比较基线 |
-| [FCST](directions/forecasting.md) | NOW | 25% | 核对 114 份三季报数字与附注，补查 33 家历史数据 | 两项配对 Brier 均改善才扩样 |
+| [CF](directions/cash-flow.md) | NOW | 25% | 核对 553 对可比结果的现金归属和资本开支，保留两份单体不可比 | 在未用财年复验并报告分组差异 |
+| [FCST](directions/forecasting.md) | NOW | 25% | 逐项人工核验 114 家候选材料和隔离输入包，按时封存首报 | 两项配对 Brier 均改善才扩样 |
 | [SC](directions/supply-chain.md) | NOW | 30% | 核对买方全量标包、材料成本与交付节奏 | 若无披露领先，停止提前预测 |
 | [EXP](directions/implied-expectations.md) | NEXT | 10% | 独立预测封存后再做反向估值 | 检查结论翻转与无解情景 |
 | [TECH](directions/technology.md) | WATCH | 5% | 跟踪技术验收与付费方 | 有新增合同或工时再更新收入判断 |
 | [TAIL](directions/tail-returns.md) | WATCH | 5% | 分期归因，预留新样本 | 两端命中与费后结果均需复验 |
+
+[12 月 19 日复核](hypotheses/daily/2026-12-19.md)已归类原面板缺口。按[FCST-002](agent-feedback/README.md)设计独立查证实验，现有优先级、时间预算和 FCST-001 协议保持不变。
 
 ## 时间和依赖
 

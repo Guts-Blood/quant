@@ -71,6 +71,8 @@ def render():
     for direction in plan.values():
         paths.update("research/" + direction[key] for key in ("page", "pilot"))
     paths.update(["research/forecasts/README.md", "research/archive/README.md", "research/archive/proposals/quarterly.md"])
+    paths.update(path.relative_to(ROOT).as_posix()
+                 for path in (ROOT / "research/agent-feedback").glob("*.md"))
     paths.update(re.findall(r'data-doc="([^"]+)"', before))
     paths.update(path for path, _, _ in TABLES.values())
     latest_daily = f"research/hypotheses/daily/{days[-1]['day']}.md" if days else None

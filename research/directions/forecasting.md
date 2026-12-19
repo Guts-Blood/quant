@@ -10,4 +10,8 @@ FCST-001 拟判断首发年报中经营现金流净额是否大于合并净利�
 
 **研究入口**　[12 月 13 日核验](../rounds/2026-12-13/README.md) · [预测登记与评分](../forecasts/README.md) · [候选草案](../six-studies/06/candidates.csv) · [历史基线](../six-studies/06/receipt.json)
 
+## 哪一次查证值得付出时间？
+
+[FCST-002 研究报告](../agent-feedback/README.md)比较查证顺序，区分信息获取、概率判断和执行结果。[已看历史的复算](../agent-feedback/experiments.md)只为设计下一次实验。前瞻检验应保留全量分母并记录耗时、超时和拒答，不改变 FCST-001 的首报评分。
+
 运行 `python -m experiments.research_workbench --direction FCST` 看关联旧编号和历史阶段。优先级以路线图为准。独立预测或盲裁只接收限定材料。
